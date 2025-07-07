@@ -1,0 +1,38 @@
+{
+  "id" : "53229ad9-9224-4a53-a6fe-2c28546250ec",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL247869"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"289826\",\"vnaam\":\"Filip\",\"anaam\":\"Vanstraelen\",\"sGebDat\":\"05-04-1966\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1217\"],\"orgStam3\":[\"1637\"],\"orgLMS3\":[\"BVBLAL, 05-01-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"05-01-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"08-05-2002\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1298\",\"orgNaam\":\"Runkster Bb Dames\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"21-09-2010\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1087\",\"orgNaam\":\"Hasselt BT\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"30-06-2020\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL247869\",\"type\":1,\"guid\":\"BVBL247869\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "53229ad9-9224-4a53-a6fe-2c28546250ec",
+  "persistent" : true,
+  "insertionIndex" : 3062
+}

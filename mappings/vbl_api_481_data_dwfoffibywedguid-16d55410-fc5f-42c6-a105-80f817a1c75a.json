@@ -1,0 +1,31 @@
+{
+  "id" : "16d55410-fc5f-42c6-a105-80f817a1c75a",
+  "name" : "vbl_api_481_data_dwfoffibywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfOffiByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"na\",\"WQVer\":\"ddc1.1\",\"WedGUID\":\"BVBL24259110ANHSE21BGC\",\"CRUD\":\"R\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"Offs\":[{\"RelGUID\":\"BVBL38351\",\"AccountInfo\":\"thijs10114@gmail.com\",\"RelNr\":\"\",\"Naam\":\"Erik Willocx\",\"Functie\":\"1e\",\"Opmerking\":null,\"Vergoeding\":\"25.00\",\"Reiskosten\":\"18.00\"},{\"RelGUID\":\"BVBL14253\",\"AccountInfo\":\"raphaelmatthijs@telenet.be\",\"RelNr\":\"\",\"Naam\":\"Guy Minnekens\",\"Functie\":\"2e\",\"Opmerking\":null,\"Vergoeding\":\"25.00\",\"Reiskosten\":\"5.00\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"3e\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":\"BVBL713605\",\"AccountInfo\":\"ybecke2001@gmail.com\",\"RelNr\":null,\"Naam\":\"Sammy Helsen\",\"Functie\":\"Score\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL706329\",\"AccountInfo\":\"thijs10114@gmail.com\",\"RelNr\":null,\"Naam\":\"Wynston Cielen\",\"Functie\":\"Time\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL665228\",\"AccountInfo\":\"thijs10114@gmail.com\",\"RelNr\":\"665235\",\"Naam\":\"Alejandro Rodrigo Tamparillas\",\"Functie\":\"24sec\",\"Opmerking\":\"\",\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Comm\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null}],\"Key\":\"9BVBL24259110ANHSE21BGC\",\"Type\":9,\"GUID\":\"BVBL24259110ANHSE21BGC\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "16d55410-fc5f-42c6-a105-80f817a1c75a",
+  "persistent" : true,
+  "insertionIndex" : 833
+}

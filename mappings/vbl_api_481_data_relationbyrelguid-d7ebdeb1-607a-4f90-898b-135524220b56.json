@@ -1,0 +1,41 @@
+{
+  "id" : "d7ebdeb1-607a-4f90-898b-135524220b56",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL661778"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"661785\",\"vnaam\":\"Sofie\",\"anaam\":\"Verbruggen\",\"sGebDat\":\"23-02-1979\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1102\"],\"orgStam3\":[\"1068\"],\"orgLMS3\":[\"BVBLAL, 10-11-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1102\",\"orgNaam\":\"Geranimo Bornem Basket\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"10-11-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1102\",\"orgNaam\":\"Geranimo Bornem Basket\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"09-09-2013\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1108\",\"orgNaam\":\"Panters Baasrode\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"26-09-2014\",\"datTotM\":\"09-11-2022\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL661778\",\"type\":1,\"guid\":\"BVBL661778\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d7ebdeb1-607a-4f90-898b-135524220b56",
+  "persistent" : true,
+  "scenarioName" : "scenario-4-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-4-VBL_API_481-data-RelationByrelGuid-5",
+  "newScenarioState" : "scenario-4-VBL_API_481-data-RelationByrelGuid-6",
+  "insertionIndex" : 166
+}

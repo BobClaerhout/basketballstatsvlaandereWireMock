@@ -1,0 +1,33 @@
+{
+  "id" : "51608a70-e7cf-4f9c-8071-7f2bbf361d00",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1432IBE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1432IBE09\",\"teamThuisGUID\":\"BVBL1196G14  1\",\"teamThuisNaam\":\"Dynamo Bertem G14 A\",\"teamThuisKleur\":\"#0000cd\",\"teamUitGUID\":\"BVBL1053G14  1\",\"teamUitNaam\":\"2B|SAFE Tienen G14 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"12-01-2025\",\"jsDTCode\":1736681400000,\"accommGUID\":\"BVBL660056\",\"accommodatieDoc\":{\"naam\":\"Sportzaal Verona\",\"adres\":{\"straat\":\"Dorpstraat\",\"huisNr\":\"259\",\"huisNrToev\":null,\"postcode\":\"3061\",\"plaats\":\"Leefdaal\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660056\",\"type\":5,\"guid\":\"BVBL660056\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1432I\",\"pouleNaam\":\"U14 Niveau 3 R2 I\",\"gespeeld\":\"G\",\"uitslag\":\" 77- 45\",\"beginTijd\":\"11.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20130101\",\"sMaxGebDat\":\"20141231\",\"speelNivo\":721430},\"sDatMut\":\"12-01-2025 12:52\",\"key\":\"4BVBL24259170ING1432IBE\",\"type\":4,\"guid\":\"BVBL24259170ING1432IBE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:23 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "51608a70-e7cf-4f9c-8071-7f2bbf361d00",
+  "persistent" : true,
+  "insertionIndex" : 5766
+}

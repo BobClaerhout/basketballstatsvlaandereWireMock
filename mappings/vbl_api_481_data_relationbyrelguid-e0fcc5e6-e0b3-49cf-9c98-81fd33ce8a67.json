@@ -1,0 +1,41 @@
+{
+  "id" : "e0fcc5e6-e0b3-49cf-9c98-81fd33ce8a67",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL165929"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"113805\",\"vnaam\":\"Johan\",\"anaam\":\"Peeters\",\"sGebDat\":\"28-09-1971\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1173\"],\"orgStam3\":[\"1422\"],\"orgLMS3\":[\"BVBLAL, 11-09-2006\"],\"lms\":[{\"orgGuid\":\"BVBL1173\",\"orgNaam\":\"Basket Willebroek\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"11-09-2006\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1245\",\"orgNaam\":\"Scheppers BC Mechelen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"24-09-1981\",\"datTotM\":\"30-06-2000\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL165929\",\"type\":1,\"guid\":\"BVBL165929\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:25 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e0fcc5e6-e0b3-49cf-9c98-81fd33ce8a67",
+  "persistent" : true,
+  "scenarioName" : "scenario-35-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-35-VBL_API_481-data-RelationByrelGuid-7",
+  "newScenarioState" : "scenario-35-VBL_API_481-data-RelationByrelGuid-8",
+  "insertionIndex" : 58
+}

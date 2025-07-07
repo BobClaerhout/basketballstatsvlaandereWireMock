@@ -1,0 +1,34 @@
+{
+  "id" : "7208654b-92db-48d3-aeb0-9648053d408d",
+  "name" : "vbl_api_481_data_dwfoffibywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfOffiByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"na\",\"WQVer\":\"ddc1.1\",\"WedGUID\":\"BVBL24259140ING08PE7BG\",\"CRUD\":\"R\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"Offs\":[{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"1e\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"2e\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"3e\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Score\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Time\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"24sec\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Comm\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null}],\"Key\":\"9BVBL24259140ING08PE7BG\",\"Type\":9,\"GUID\":\"BVBL24259140ING08PE7BG\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:37 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7208654b-92db-48d3-aeb0-9648053d408d",
+  "persistent" : true,
+  "scenarioName" : "scenario-585-VBL_API_481-data-DwfOffiByWedGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-585-VBL_API_481-data-DwfOffiByWedGuid-2",
+  "insertionIndex" : 3426
+}

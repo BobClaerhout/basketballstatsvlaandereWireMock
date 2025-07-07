@@ -1,0 +1,41 @@
+{
+  "id" : "c7e5473d-a5f3-41bc-9c1e-917713902b20",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL618185"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"618186\",\"vnaam\":\"Rudi\",\"anaam\":\"Reyns\",\"sGebDat\":\"04-11-1965\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1104\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1197\"],\"orgStam3\":[\"1526\"],\"orgLMS3\":[\"BVBLSL, 27-11-2018\"],\"lms\":[{\"orgGuid\":\"BVBL1197\",\"orgNaam\":\"Koninklijke Basics Melsele-Beveren\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"27-11-2018\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1197\",\"orgNaam\":\"Koninklijke Basics Melsele-Beveren\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"27-09-2005\",\"datTotM\":\"26-11-2018\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"03/755.52.92\",\"email\":\"reynsrudi@skynet.be\",\"key\":\"1BVBL618185\",\"type\":1,\"guid\":\"BVBL618185\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:16 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c7e5473d-a5f3-41bc-9c1e-917713902b20",
+  "persistent" : true,
+  "scenarioName" : "scenario-49-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-49-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-49-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 416
+}

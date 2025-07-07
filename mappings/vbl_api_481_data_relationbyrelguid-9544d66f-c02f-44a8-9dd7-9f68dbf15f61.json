@@ -1,0 +1,38 @@
+{
+  "id" : "9544d66f-c02f-44a8-9dd7-9f68dbf15f61",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL607787"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"607787\",\"vnaam\":\"Ruben\",\"anaam\":\"Engelbos\",\"sGebDat\":\"11-08-1988\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1163\"],\"orgStam3\":[\"1372\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1027\",\"orgNaam\":\"Kon Sint-Truidense Basketbal (KSTBB)\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-10-2003\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2006\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMASTC\",\"sKMDatInv\":\"23-08-2024\",\"sKMDatEind\":\"23-08-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1163J18  1\",\"naam\":\"L.S.V. Basket Landen J18 A\",\"info\":\"Coach\",\"speelNivo\":641830}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL607787\",\"type\":1,\"guid\":\"BVBL607787\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9544d66f-c02f-44a8-9dd7-9f68dbf15f61",
+  "persistent" : true,
+  "insertionIndex" : 2838
+}

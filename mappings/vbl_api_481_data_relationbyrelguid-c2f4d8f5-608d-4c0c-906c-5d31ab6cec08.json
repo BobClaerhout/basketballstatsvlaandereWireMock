@@ -1,0 +1,40 @@
+{
+  "id" : "c2f4d8f5-608d-4c0c-906c-5d31ab6cec08",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL131975"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"168807\",\"vnaam\":\"Hugo\",\"anaam\":\"Willems\",\"sGebDat\":\"13-04-1968\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1968\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1184\"],\"orgStam3\":[\"1468\"],\"orgLMS3\":[\"BVBLSL, 23-12-1980\"],\"lms\":[{\"orgGuid\":\"BVBL1184\",\"orgNaam\":\"KBBC Eksaarde\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"23-12-1980\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"09/346 56 03\",\"email\":\"willems.hugo@telenet.be\",\"key\":\"1BVBL131975\",\"type\":1,\"guid\":\"BVBL131975\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:16 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c2f4d8f5-608d-4c0c-906c-5d31ab6cec08",
+  "persistent" : true,
+  "scenarioName" : "scenario-88-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-88-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 401
+}

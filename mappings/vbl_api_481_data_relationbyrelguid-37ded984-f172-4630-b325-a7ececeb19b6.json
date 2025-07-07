@@ -1,0 +1,40 @@
+{
+  "id" : "37ded984-f172-4630-b325-a7ececeb19b6",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL705256"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"705256\",\"vnaam\":\"Iljo\",\"anaam\":\"Berden\",\"sGebDat\":\"26-11-2008\",\"mvo\":\"M\",\"cat\":\"J18\",\"pincode\":\"1126\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1116\"],\"orgStam3\":[\"1170\"],\"orgLMS3\":[\"BVBLSL, 07-01-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1116\",\"orgNaam\":\"B.C. Gems Diepenbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-01-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1116J18  1\",\"naam\":\"B.C. Gems Diepenbeek J18 A\",\"info\":\"Speler\",\"speelNivo\":641830}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"jurgen951@hotmail.com\",\"key\":\"1BVBL705256\",\"type\":1,\"guid\":\"BVBL705256\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:12 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "37ded984-f172-4630-b325-a7ececeb19b6",
+  "persistent" : true,
+  "scenarioName" : "scenario-217-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-217-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 1550
+}

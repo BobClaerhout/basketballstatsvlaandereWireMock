@@ -1,0 +1,36 @@
+{
+  "id" : "86930020-8fa1-4a25-817c-6c416d3741f7",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259100LAHSE21CBG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"LAHSE21CBG03\",\"teamThuisGUID\":\"BVBL1217HSE  1\",\"teamThuisNaam\":\"Hades Kiewit BBC HSE A\",\"teamThuisKleur\":\"#00ff00\",\"teamUitGUID\":\"BVBL1053HSE  1\",\"teamUitNaam\":\"2B|SAFE Tienen HSE A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"21-09-2024\",\"jsDTCode\":1726951500000,\"accommGUID\":\"BVBL100637\",\"accommodatieDoc\":{\"naam\":\"Kiewit\",\"adres\":{\"straat\":\"Tulpinstraat\",\"huisNr\":\"40\",\"huisNrToev\":null,\"postcode\":\"3500\",\"plaats\":\"Hasselt\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100637\",\"type\":5,\"guid\":\"BVBL100637\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259100LAHSE21C\",\"pouleNaam\":\"2e Landelijke Heren B \",\"gespeeld\":\"G\",\"uitslag\":\" 75- 73\",\"beginTijd\":\"20.45\",\"wedOff\":[\"Franky Verdurmen\",\"Michiel Houben\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":520},\"sDatMut\":\"21-09-2024 22:42\",\"key\":\"4BVBL24259100LAHSE21CBG\",\"type\":4,\"guid\":\"BVBL24259100LAHSE21CBG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:28 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "86930020-8fa1-4a25-817c-6c416d3741f7",
+  "persistent" : true,
+  "scenarioName" : "scenario-460-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-460-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 5606
+}

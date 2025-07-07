@@ -1,0 +1,41 @@
+{
+  "id" : "2a5a6626-05a2-4d3e-9e0f-61b912ad882e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL666353"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"666360\",\"vnaam\":\"Toon\",\"anaam\":\"De Cuyper\",\"sGebDat\":\"13-10-2000\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1013\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1208\"],\"orgStam3\":[\"1604\"],\"orgLMS3\":[\"BVBLSL, 27-03-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1208\",\"orgNaam\":\"BBC Putte\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"27-03-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1208HSE  2\",\"naam\":\"BBC Putte HSE B\",\"info\":\"Speler\",\"speelNivo\":1400}],\"macthesAccepted\":null,\"telefoon\":\"0491/32 23 26\",\"email\":\"decuyper-toon@hotmail.com\",\"key\":\"1BVBL666353\",\"type\":1,\"guid\":\"BVBL666353\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:08 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2a5a6626-05a2-4d3e-9e0f-61b912ad882e",
+  "persistent" : true,
+  "scenarioName" : "scenario-257-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-257-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2669
+}

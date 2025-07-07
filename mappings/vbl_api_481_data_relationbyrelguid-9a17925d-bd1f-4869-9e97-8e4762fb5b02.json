@@ -1,0 +1,41 @@
+{
+  "id" : "9a17925d-bd1f-4869-9e97-8e4762fb5b02",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL707703"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"707703\",\"vnaam\":\"Christine\",\"anaam\":\"Keldermans\",\"sGebDat\":\"23-05-1977\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1167\"],\"orgStam3\":[\"1389\"],\"orgLMS3\":[\"BVBLAL, 19-09-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1167\",\"orgNaam\":\"Rucon Gembo Koninklijke basketbalclub Borgerhout\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"19-09-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL707703\",\"type\":1,\"guid\":\"BVBL707703\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9a17925d-bd1f-4869-9e97-8e4762fb5b02",
+  "persistent" : true,
+  "scenarioName" : "scenario-252-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-252-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2868
+}

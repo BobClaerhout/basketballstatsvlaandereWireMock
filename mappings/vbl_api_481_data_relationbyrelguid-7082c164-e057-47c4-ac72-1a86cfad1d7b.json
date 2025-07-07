@@ -1,0 +1,40 @@
+{
+  "id" : "7082c164-e057-47c4-ac72-1a86cfad1d7b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL651108"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"651113\",\"vnaam\":\"Niel\",\"anaam\":\"Asselman\",\"sGebDat\":\"16-04-2007\",\"mvo\":\"M\",\"cat\":\"J18\",\"pincode\":\"2007\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1255\"],\"orgStam3\":[\"1888\"],\"orgLMS3\":[\"BVBLSL, 19-09-2011\"],\"lms\":[{\"orgGuid\":\"BVBL1255\",\"orgNaam\":\"GSG Aarschot\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"19-09-2011\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"15-05-2023\",\"sKMDatEind\":\"15-05-2023\"}],\"teams\":[{\"teamGuid\":\"BVBL1255J18  1\",\"naam\":\"GSG Aarschot J18 A\",\"info\":\"Speler\",\"speelNivo\":641810},{\"teamGuid\":\"BVBL1255J16  3\",\"naam\":\"GSG Aarschot J16 C\",\"info\":\"Coach\",\"speelNivo\":681630},{\"teamGuid\":\"BVBL1255J16  2\",\"naam\":\"GSG Aarschot J16 B\",\"info\":\"Assistent\",\"speelNivo\":681630}],\"macthesAccepted\":null,\"telefoon\":\"0486239209\",\"email\":\"niel.asselman@gmail.com\",\"key\":\"1BVBL651108\",\"type\":1,\"guid\":\"BVBL651108\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:15 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7082c164-e057-47c4-ac72-1a86cfad1d7b",
+  "persistent" : true,
+  "scenarioName" : "scenario-543-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-543-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2525
+}

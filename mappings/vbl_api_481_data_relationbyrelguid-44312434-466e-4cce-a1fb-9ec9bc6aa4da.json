@@ -1,0 +1,40 @@
+{
+  "id" : "44312434-466e-4cce-a1fb-9ec9bc6aa4da",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL651771"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"651776\",\"vnaam\":\"Tibo\",\"anaam\":\"Van Camp\",\"sGebDat\":\"29-07-2002\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1181\"],\"orgStam3\":[\"1454\"],\"orgLMS3\":[\"BVBLSL, 01-07-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1181\",\"orgNaam\":\"BBC Makeba Mariaburg Brasschaat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1277\",\"orgNaam\":\"BC Cobras Schoten-Brasschaat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"29-09-2011\",\"datTotM\":\"30-06-2016\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1181HSE  2\",\"naam\":\"BBC Makeba Mariaburg Brasschaat HSE B\",\"info\":\"Speler\",\"speelNivo\":1300}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL651771\",\"type\":1,\"guid\":\"BVBL651771\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:25 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "44312434-466e-4cce-a1fb-9ec9bc6aa4da",
+  "persistent" : true,
+  "scenarioName" : "scenario-41-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-41-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 74
+}

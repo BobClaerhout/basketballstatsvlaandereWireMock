@@ -1,0 +1,40 @@
+{
+  "id" : "95595223-f3e0-43ac-93df-08733517c53a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL136165"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"143718\",\"vnaam\":\"Marcel\",\"anaam\":\"Van Britsom\",\"sGebDat\":\"28-03-1966\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1257\"],\"orgStam3\":[\"1896\"],\"orgLMS3\":[\"BVBLAL, 07-03-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1257\",\"orgNaam\":\"BC Grimbergen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"07-03-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1193\",\"orgNaam\":\"US Connect Temse\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"18-10-1982\",\"datTotM\":\"01-07-1993\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL136165\",\"type\":1,\"guid\":\"BVBL136165\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:16 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "95595223-f3e0-43ac-93df-08733517c53a",
+  "persistent" : true,
+  "scenarioName" : "scenario-537-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-537-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2497
+}

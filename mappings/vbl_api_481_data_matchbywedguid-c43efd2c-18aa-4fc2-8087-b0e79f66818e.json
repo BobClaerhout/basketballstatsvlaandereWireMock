@@ -1,0 +1,33 @@
+{
+  "id" : "c43efd2c-18aa-4fc2-8087-b0e79f66818e",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1032HED"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1032HED10\",\"teamThuisGUID\":\"BVBL1087G10  1\",\"teamThuisNaam\":\"Hasselt BT G10 A\",\"teamThuisKleur\":\"#000000\",\"teamUitGUID\":\"BVBL1053G10  1\",\"teamUitNaam\":\"2B|SAFE Tienen G10 A\",\"teamUitKleur\":\"#ffff00\",\"datumString\":\"19-01-2025\",\"jsDTCode\":1737288000000,\"accommGUID\":\"BVBL100617\",\"accommodatieDoc\":{\"naam\":\"Stedelijke sportschuur Kuringen\",\"adres\":{\"straat\":\"Grote Baan\",\"huisNr\":\"171\",\"huisNrToev\":null,\"postcode\":\"3511\",\"plaats\":\"Kuringen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100617\",\"type\":5,\"guid\":\"BVBL100617\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1032H\",\"pouleNaam\":\"U10 Niveau 3 R2 H\",\"gespeeld\":\"G\",\"uitslag\":\"  1-  1\",\"beginTijd\":\"12.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":8,\"duurPeriode\":300,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":99,\"aantSpelerOpVeld\":4,\"scores\":\"12\",\"aantOfficials\":2,\"dwfPdf\":\"U10\",\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":0,\"minLeeftijd\":5,\"sMinGebDat\":\"20150101\",\"sMaxGebDat\":\"20181231\",\"speelNivo\":801030},\"sDatMut\":\"19-01-2025 13:30\",\"key\":\"4BVBL24259170ING1032HED\",\"type\":4,\"guid\":\"BVBL24259170ING1032HED\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:23 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c43efd2c-18aa-4fc2-8087-b0e79f66818e",
+  "persistent" : true,
+  "insertionIndex" : 5780
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "4822a4e7-7cba-4bfd-961b-97019c220361",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL166415"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"81575\",\"vnaam\":\"Marc\",\"anaam\":\"Jossa\",\"sGebDat\":\"01-06-1962\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1217\"],\"orgStam3\":[\"1637\"],\"orgLMS3\":[\"BVBLAL, 27-08-2013\"],\"lms\":[{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"27-08-2013\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1246\",\"orgNaam\":\"CUVA Houthalen-Helchteren\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1980\",\"datTotM\":\"30-06-2000\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL166415\",\"type\":1,\"guid\":\"BVBL166415\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:05 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "4822a4e7-7cba-4bfd-961b-97019c220361",
+  "persistent" : true,
+  "insertionIndex" : 1582
+}

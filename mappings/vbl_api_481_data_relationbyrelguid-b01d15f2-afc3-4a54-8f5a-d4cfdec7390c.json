@@ -1,0 +1,40 @@
+{
+  "id" : "b01d15f2-afc3-4a54-8f5a-d4cfdec7390c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL160642"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"16205\",\"vnaam\":\"Paul\",\"anaam\":\"Broeckx\",\"sGebDat\":\"04-05-1954\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"4590\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1196\"],\"orgStam3\":[\"1519\"],\"orgLMS3\":[\"BVBLSL, 25-10-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"25-10-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1322\",\"orgNaam\":\"Notre Dame Blue Tigers Leuven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"20-09-1990\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1238\",\"orgNaam\":\"Toyota Wouters Diest\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2001\",\"commStatus\":null},{\"orgGuid\":\"BVBL1299\",\"orgNaam\":\"BC Streek Inn Vilvoorde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2001\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"30-06-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL1447\",\"orgNaam\":\"Hageland United\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"30-06-2023\",\"commStatus\":null},{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"14-07-2023\",\"datTotM\":\"24-10-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0475920692\",\"email\":\"paul.broeckx4@gmail.com\",\"key\":\"1BVBL160642\",\"type\":1,\"guid\":\"BVBL160642\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:12 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b01d15f2-afc3-4a54-8f5a-d4cfdec7390c",
+  "persistent" : true,
+  "scenarioName" : "scenario-212-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-212-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 1538
+}

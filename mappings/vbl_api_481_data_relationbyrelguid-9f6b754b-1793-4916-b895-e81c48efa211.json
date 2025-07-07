@@ -1,0 +1,38 @@
+{
+  "id" : "9f6b754b-1793-4916-b895-e81c48efa211",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL670919"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"670926\",\"vnaam\":\"Thomas\",\"anaam\":\"Vanermen\",\"sGebDat\":\"25-05-2001\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1087\"],\"orgStam3\":[\"936\"],\"orgLMS3\":[\"BVBLAL, 24-08-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1087\",\"orgNaam\":\"Hasselt BT\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"24-08-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1087\",\"orgNaam\":\"Hasselt BT\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"08-12-2014\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL670919\",\"type\":1,\"guid\":\"BVBL670919\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:43 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9f6b754b-1793-4916-b895-e81c48efa211",
+  "persistent" : true,
+  "insertionIndex" : 3206
+}

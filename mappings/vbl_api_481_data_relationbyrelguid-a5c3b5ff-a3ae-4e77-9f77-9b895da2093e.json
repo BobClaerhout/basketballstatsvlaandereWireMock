@@ -1,0 +1,40 @@
+{
+  "id" : "a5c3b5ff-a3ae-4e77-9f77-9b895da2093e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL157408"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"18116\",\"vnaam\":\"Peter\",\"anaam\":\"Buyse\",\"sGebDat\":\"19-10-1960\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"2512\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1021\"],\"orgStam3\":[\"244\"],\"orgLMS3\":[\"BVBLSL, 01-10-2007\"],\"lms\":[{\"orgGuid\":\"BVBL1021\",\"orgNaam\":\"B.B.C. Zele\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-10-2007\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1234\",\"orgNaam\":\"Royal Tigers Evergem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1980\",\"datTotM\":\"30-06-2003\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"+32(0)475/94.39.95\",\"email\":\"peterbuyse@telenet.be\",\"key\":\"1BVBL157408\",\"type\":1,\"guid\":\"BVBL157408\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a5c3b5ff-a3ae-4e77-9f77-9b895da2093e",
+  "persistent" : true,
+  "scenarioName" : "scenario-151-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-151-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 623
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "50c5ee80-e914-4afd-9559-5f84f8bf47e8",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL723807"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"723807\",\"vnaam\":\"Manasse\",\"anaam\":\"Mampuia\",\"sGebDat\":\"14-06-2009\",\"mvo\":\"V\",\"cat\":\"M16\",\"pincode\":\"0614\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1232\"],\"orgStam3\":[\"1696\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1232\",\"orgNaam\":\"BC Asse-Ternat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1349\",\"orgNaam\":\"Merchtem Eagles\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-03-2019\",\"datTotM\":\"30-06-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL1291\",\"orgNaam\":\"BC Opwijk\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1232M16  2\",\"naam\":\"BC Asse-Ternat M16 B\",\"info\":\"Speler\",\"speelNivo\":681630}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"mampuiamanassee@gmail.com\",\"key\":\"1BVBL723807\",\"type\":1,\"guid\":\"BVBL723807\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "50c5ee80-e914-4afd-9559-5f84f8bf47e8",
+  "persistent" : true,
+  "insertionIndex" : 3069
+}

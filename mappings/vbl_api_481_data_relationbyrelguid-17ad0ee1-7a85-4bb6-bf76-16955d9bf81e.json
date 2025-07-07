@@ -1,0 +1,41 @@
+{
+  "id" : "17ad0ee1-7a85-4bb6-bf76-16955d9bf81e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL61695"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"158465\",\"vnaam\":\"Tom\",\"anaam\":\"Van Terheyden\",\"sGebDat\":\"02-11-1980\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"7063\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1225\"],\"orgStam3\":[\"1674\"],\"orgLMS3\":[\"BVBLSL, 01-07-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1225\",\"orgNaam\":\"Basketbalclub Campinia Dessel-Retie\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1189\",\"orgNaam\":\"Oxaco BBC Boechout\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"28-08-1989\",\"datTotM\":\"30-06-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1077\",\"orgNaam\":\"Eligio BBC Deurne\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1997\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1181\",\"orgNaam\":\"BBC Makeba Mariaburg Brasschaat\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"27-01-2009\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1152\",\"orgNaam\":\"KBBC T&T Turnhout\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"03-12-2014\",\"datTotM\":\"30-06-2016\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"014/72.66.97\",\"email\":\"tom.van.terheyden@telenet.be\",\"key\":\"1BVBL61695\",\"type\":1,\"guid\":\"BVBL61695\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:57 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "17ad0ee1-7a85-4bb6-bf76-16955d9bf81e",
+  "persistent" : true,
+  "scenarioName" : "scenario-46-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-46-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2774
+}

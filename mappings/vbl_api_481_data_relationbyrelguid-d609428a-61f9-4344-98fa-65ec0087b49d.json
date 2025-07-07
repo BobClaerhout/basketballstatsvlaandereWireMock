@@ -1,0 +1,41 @@
+{
+  "id" : "d609428a-61f9-4344-98fa-65ec0087b49d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL218930"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"159055\",\"vnaam\":\"Tom\",\"anaam\":\"Van Wassenbergh\",\"sGebDat\":\"02-06-1977\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0602\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1054\"],\"orgStam3\":[\"667\"],\"orgLMS3\":[\"BVBLSL, 23-08-2010\"],\"lms\":[{\"orgGuid\":\"BVBL1054\",\"orgNaam\":\"BBC Lokeren\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"23-08-2010\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1197\",\"orgNaam\":\"Koninklijke Basics Melsele-Beveren\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1991\",\"datTotM\":\"30-06-1996\",\"commStatus\":null},{\"orgGuid\":\"BVBL1399\",\"orgNaam\":\"BBC Wase Bizons - Ovl\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"09-09-1998\",\"datTotM\":\"30-06-2001\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1054J21  1\",\"naam\":\"BBC Lokeren J21 A\",\"info\":\"Coach\",\"speelNivo\":582130}],\"macthesAccepted\":null,\"telefoon\":\"0477/57.39.65\",\"email\":\"tommmmvw@gmail.com\",\"key\":\"1BVBL218930\",\"type\":1,\"guid\":\"BVBL218930\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d609428a-61f9-4344-98fa-65ec0087b49d",
+  "persistent" : true,
+  "scenarioName" : "scenario-96-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-96-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 610
+}

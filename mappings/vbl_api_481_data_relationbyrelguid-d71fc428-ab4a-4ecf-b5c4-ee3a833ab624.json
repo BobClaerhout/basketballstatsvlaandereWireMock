@@ -1,0 +1,41 @@
+{
+  "id" : "d71fc428-ab4a-4ecf-b5c4-ee3a833ab624",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL713333"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"713333\",\"vnaam\":\"Gert\",\"anaam\":\"Van Dam\",\"sGebDat\":\"23-10-1972\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1505\"],\"orgStam3\":[\"5039\"],\"orgLMS3\":[\"BVBLAL, 12-09-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1505\",\"orgNaam\":\"Phantoms Basket Boom\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"12-09-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL713333\",\"type\":1,\"guid\":\"BVBL713333\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:17 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d71fc428-ab4a-4ecf-b5c4-ee3a833ab624",
+  "persistent" : true,
+  "scenarioName" : "scenario-13-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-13-VBL_API_481-data-RelationByrelGuid-3",
+  "newScenarioState" : "scenario-13-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 358
+}

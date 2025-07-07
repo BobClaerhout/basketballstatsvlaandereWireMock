@@ -1,0 +1,41 @@
+{
+  "id" : "265e5f91-ffb4-4faf-abe0-87a44e8b7097",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL604100"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"604100\",\"vnaam\":\"Wouter\",\"anaam\":\"Meynendonckx\",\"sGebDat\":\"25-12-1996\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1225\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1186\"],\"orgStam3\":[\"1477\"],\"orgLMS3\":[\"BVBLSL, 19-11-2002\"],\"lms\":[{\"orgGuid\":\"BVBL1186\",\"orgNaam\":\"KBBC Okido Arendonk\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"19-11-2002\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0479138846\",\"email\":\"meynendonckx.w@gmail.com\",\"key\":\"1BVBL604100\",\"type\":1,\"guid\":\"BVBL604100\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "265e5f91-ffb4-4faf-abe0-87a44e8b7097",
+  "persistent" : true,
+  "scenarioName" : "scenario-533-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-533-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2899
+}

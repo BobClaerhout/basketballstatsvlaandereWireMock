@@ -1,0 +1,41 @@
+{
+  "id" : "fd7d49cb-d1b4-4c80-bbd8-64bf37f1ba22",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL652093"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"652098\",\"vnaam\":\"Zita\",\"anaam\":\"Claes\",\"sGebDat\":\"11-08-2006\",\"mvo\":\"V\",\"cat\":\"M19\",\"pincode\":\"0811\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1058\"],\"orgStam3\":[\"723\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1058\",\"orgNaam\":\"Insurea Kontich Wolves\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1306\",\"orgNaam\":\"Basket Stabroek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"05-10-2011\",\"datTotM\":\"30-06-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL1277\",\"orgNaam\":\"BC Cobras Schoten-Brasschaat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"19-06-2023\",\"sKMDatEind\":\"19-06-2023\"}],\"teams\":[{\"teamGuid\":\"BVBL1058M19  1\",\"naam\":\"Insurea Kontich Wolves M19 A\",\"info\":\"Speler\",\"speelNivo\":621930},{\"teamGuid\":\"BVBL1277G12  2\",\"naam\":\"BC Cobras Schoten-Brasschaat G12 B\",\"info\":\"Coach\",\"speelNivo\":761240},{\"teamGuid\":\"BVBL1277M12  1\",\"naam\":\"BC Cobras Schoten-Brasschaat M12 A\",\"info\":\"Coach\",\"speelNivo\":-1}],\"macthesAccepted\":null,\"telefoon\":\"0497/743627\",\"email\":\"sam.lin@telenet.be\",\"key\":\"1BVBL652093\",\"type\":1,\"guid\":\"BVBL652093\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "fd7d49cb-d1b4-4c80-bbd8-64bf37f1ba22",
+  "persistent" : true,
+  "scenarioName" : "scenario-61-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-61-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 619
+}

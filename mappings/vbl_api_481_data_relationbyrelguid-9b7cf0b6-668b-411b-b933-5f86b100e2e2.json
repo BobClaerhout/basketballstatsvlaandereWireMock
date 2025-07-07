@@ -1,0 +1,41 @@
+{
+  "id" : "9b7cf0b6-668b-411b-b933-5f86b100e2e2",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL86478"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"133755\",\"vnaam\":\"Eric\",\"anaam\":\"Sonnet\",\"sGebDat\":\"25-02-1965\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"2929\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1451\"],\"orgStam3\":[\"5021\"],\"orgLMS3\":[\"BVBLSL, 01-07-2020\"],\"lms\":[{\"orgGuid\":\"BVBL1451\",\"orgNaam\":\"Molenbeek Rebels Basketball\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"06-07-1983\",\"datTotM\":\"30-06-1994\",\"commStatus\":null},{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1389\",\"orgNaam\":\"Bazel Sobabee@Den Dulpop\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1047\",\"orgNaam\":\"Koninklijke BBC Scheldejeugd Temse\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1197\",\"orgNaam\":\"Koninklijke Basics Melsele-Beveren\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1389\",\"orgNaam\":\"Bazel Sobabee@Den Dulpop\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2020\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0473856450\",\"email\":\"salvia23@skynet.be\",\"key\":\"1BVBL86478\",\"type\":1,\"guid\":\"BVBL86478\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9b7cf0b6-668b-411b-b933-5f86b100e2e2",
+  "persistent" : true,
+  "scenarioName" : "scenario-119-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-119-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2717
+}

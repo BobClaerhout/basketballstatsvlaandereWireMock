@@ -1,0 +1,40 @@
+{
+  "id" : "99946832-363d-4240-b493-1fbace1be7ce",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL183199"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"123319\",\"vnaam\":\"Tom\",\"anaam\":\"Robberechts\",\"sGebDat\":\"06-03-1975\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1155\"],\"orgStam3\":[\"1349\"],\"orgLMS3\":[\"BVBLAL, 09-09-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1155\",\"orgNaam\":\"Bct Overijse\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"09-09-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1281\",\"orgNaam\":\"BBC Hoeilaart\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"30-01-1992\",\"datTotM\":\"30-06-2002\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL183199\",\"type\":1,\"guid\":\"BVBL183199\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:12 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "99946832-363d-4240-b493-1fbace1be7ce",
+  "persistent" : true,
+  "scenarioName" : "scenario-582-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-582-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2629
+}

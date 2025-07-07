@@ -1,0 +1,41 @@
+{
+  "id" : "86e3c5b2-8ef5-45c1-9789-4f6d50b630c4",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL195791"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"30471\",\"vnaam\":\"Johny\",\"anaam\":\"Daniels\",\"sGebDat\":\"02-05-1967\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0267\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1049\"],\"orgStam3\":[\"570\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1049\",\"orgNaam\":\"Orly Hasselt\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1146\",\"orgNaam\":\"Peer BBC vzw\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1980\",\"datTotM\":\"30-06-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1311\",\"orgNaam\":\"BBC Kajoba Zolder\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1998\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1118\",\"orgNaam\":\"Cosmo Genk BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1146\",\"orgNaam\":\"Peer BBC vzw\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1118\",\"orgNaam\":\"Cosmo Genk BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1160\",\"orgNaam\":\"Alken BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATBVTS\",\"sKMDatInv\":\"01-01-1999\",\"sKMDatEind\":\"01-01-1999\"}],\"teams\":[{\"teamGuid\":\"BVBL1049G14  1\",\"naam\":\"Orly Hasselt G14 A\",\"info\":\"Coach\",\"speelNivo\":721440},{\"teamGuid\":\"BVBL1049G12  1\",\"naam\":\"Orly Hasselt G12 A\",\"info\":\"Coach\",\"speelNivo\":761240},{\"teamGuid\":\"BVBL1049G10  1\",\"naam\":\"Orly Hasselt G10 A\",\"info\":\"Coach\",\"speelNivo\":801040}],\"macthesAccepted\":null,\"telefoon\":\"0476/82.87.16\",\"email\":\"merlijn-2000@hotmail.com\",\"key\":\"1BVBL195791\",\"type\":1,\"guid\":\"BVBL195791\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "86e3c5b2-8ef5-45c1-9789-4f6d50b630c4",
+  "persistent" : true,
+  "scenarioName" : "scenario-536-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-536-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2922
+}

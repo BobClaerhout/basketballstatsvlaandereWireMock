@@ -1,0 +1,41 @@
+{
+  "id" : "96a573b9-5b44-4235-894a-165986c0ac51",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL715511"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"715511\",\"vnaam\":\"Thor\",\"anaam\":\"Staes\",\"sGebDat\":\"03-01-2010\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":\"0103\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLSL, 18-10-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"18-10-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1053J16  1\",\"naam\":\"2B|SAFE Tienen J16 A\",\"info\":\"Speler\",\"speelNivo\":681620}],\"macthesAccepted\":null,\"telefoon\":\"0477643014\",\"email\":\"liesbet_veroeveren@hotmail.com\",\"key\":\"1BVBL715511\",\"type\":1,\"guid\":\"BVBL715511\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:38 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "96a573b9-5b44-4235-894a-165986c0ac51",
+  "persistent" : true,
+  "scenarioName" : "scenario-176-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-176-VBL_API_481-data-RelationByrelGuid-19",
+  "newScenarioState" : "scenario-176-VBL_API_481-data-RelationByrelGuid-20",
+  "insertionIndex" : 1922
+}

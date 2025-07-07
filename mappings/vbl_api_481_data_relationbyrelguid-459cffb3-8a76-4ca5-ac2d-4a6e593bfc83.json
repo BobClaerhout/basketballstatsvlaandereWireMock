@@ -1,0 +1,38 @@
+{
+  "id" : "459cffb3-8a76-4ca5-ac2d-4a6e593bfc83",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL662798"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"662805\",\"vnaam\":\"Stijn\",\"anaam\":\"Van den Abeele\",\"sGebDat\":\"27-04-2000\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1424\"],\"orgStam3\":[\"2610\"],\"orgLMS3\":[\"BVBLSL, 25-09-2013\"],\"lms\":[{\"orgGuid\":\"BVBL1424\",\"orgNaam\":\"Boortmeerbeek & Berg Bulldogs\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"25-09-2013\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1424HSE  2\",\"naam\":\"Boortmeerbeek & Berg Bulldogs HSE B\",\"info\":\"Speler\",\"speelNivo\":1300}],\"macthesAccepted\":null,\"telefoon\":\"0471425071\",\"email\":\"stijn.vandenabeele@bbbulldogs.be\",\"key\":\"1BVBL662798\",\"type\":1,\"guid\":\"BVBL662798\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:49 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "459cffb3-8a76-4ca5-ac2d-4a6e593bfc83",
+  "persistent" : true,
+  "insertionIndex" : 3020
+}

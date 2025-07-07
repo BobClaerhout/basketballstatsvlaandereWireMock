@@ -1,0 +1,38 @@
+{
+  "id" : "953692b0-a36f-40c6-a605-69c8d7c7ff50",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL662820"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"662827\",\"vnaam\":\"Trui\",\"anaam\":\"De Coninck\",\"sGebDat\":\"08-05-1974\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1102\"],\"orgStam3\":[\"1068\"],\"orgLMS3\":[\"BVBLAL, 26-09-2013\"],\"lms\":[{\"orgGuid\":\"BVBL1102\",\"orgNaam\":\"Geranimo Bornem Basket\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"26-09-2013\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL662820\",\"type\":1,\"guid\":\"BVBL662820\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "953692b0-a36f-40c6-a605-69c8d7c7ff50",
+  "persistent" : true,
+  "insertionIndex" : 572
+}

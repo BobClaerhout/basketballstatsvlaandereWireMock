@@ -1,0 +1,38 @@
+{
+  "id" : "ef3543a2-1228-481f-8f71-a60073317b0e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL198197"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"126923\",\"vnaam\":\"Annelies\",\"anaam\":\"Salmon\",\"sGebDat\":\"17-11-1979\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1130\"],\"orgStam3\":[\"1221\"],\"orgLMS3\":[\"BVBLAL, 13-01-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-01-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1318\",\"orgNaam\":\"Damesbasket Zonhoven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"19-09-1991\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"30-06-2019\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL198197\",\"type\":1,\"guid\":\"BVBL198197\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:49 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ef3543a2-1228-481f-8f71-a60073317b0e",
+  "persistent" : true,
+  "insertionIndex" : 3023
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "02a9f03b-e3be-440c-9220-5a364277642d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL152593"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"117893\",\"vnaam\":\"Johnny\",\"anaam\":\"Poelmans\",\"sGebDat\":\"10-03-1955\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1003\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1223\"],\"orgStam3\":[\"1665\"],\"orgLMS3\":[\"BVBLSL, 29-07-1994\"],\"lms\":[{\"orgGuid\":\"BVBL1223\",\"orgNaam\":\"Nieuwerkerken\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"29-07-1994\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"011/68.40.50\",\"email\":\"johnnypoelmans@telenet.be\",\"key\":\"1BVBL152593\",\"type\":1,\"guid\":\"BVBL152593\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:15 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "02a9f03b-e3be-440c-9220-5a364277642d",
+  "persistent" : true,
+  "scenarioName" : "scenario-501-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-501-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-501-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 2531
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "34e8ce10-8771-4fea-bac1-4c0c17c65bb4",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL603129"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"603129\",\"vnaam\":\"David\",\"anaam\":\"Ideler\",\"sGebDat\":\"24-07-1992\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1107\"],\"orgStam3\":[\"1114\"],\"orgLMS3\":[\"BVBLSL, 25-08-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1107\",\"orgNaam\":\"Basket Club Groot Dilbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"25-08-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1072\",\"orgNaam\":\"Scarlet Vilvoorde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"14-10-2002\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1257\",\"orgNaam\":\"BC Grimbergen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1107\",\"orgNaam\":\"Basket Club Groot Dilbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"14-09-2011\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1107\",\"orgNaam\":\"Basket Club Groot Dilbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"26-10-2018\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1107\",\"orgNaam\":\"Basket Club Groot Dilbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-01-2022\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1107HSE  2\",\"naam\":\"Basket Club Groot Dilbeek HSE B\",\"info\":\"Speler\",\"speelNivo\":1200}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL603129\",\"type\":1,\"guid\":\"BVBL603129\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:45 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "34e8ce10-8771-4fea-bac1-4c0c17c65bb4",
+  "persistent" : true,
+  "insertionIndex" : 3138
+}

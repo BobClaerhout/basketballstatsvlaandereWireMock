@@ -1,0 +1,38 @@
+{
+  "id" : "a2993673-d1ad-4846-a2ad-d1bfced13232",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL725934"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"725934\",\"vnaam\":\"Anja\",\"anaam\":\"Dupont\",\"sGebDat\":\"21-05-1975\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1223\"],\"orgStam3\":[\"1665\"],\"orgLMS3\":[\"BVBLAL, 10-09-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1223\",\"orgNaam\":\"Nieuwerkerken\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"10-09-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL725934\",\"type\":1,\"guid\":\"BVBL725934\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a2993673-d1ad-4846-a2ad-d1bfced13232",
+  "persistent" : true,
+  "insertionIndex" : 2754
+}

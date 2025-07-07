@@ -1,0 +1,38 @@
+{
+  "id" : "7dfdff28-c817-45e1-b6ad-acf8e9b8573f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL654709"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"654715\",\"vnaam\":\"Yarne\",\"anaam\":\"Claeys\",\"sGebDat\":\"08-11-2004\",\"mvo\":\"M\",\"cat\":\"J21\",\"pincode\":\"4468\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1294\"],\"orgStam3\":[\"2174\"],\"orgLMS3\":[\"BVBLSL, 06-02-2012\"],\"lms\":[{\"orgGuid\":\"BVBL1294\",\"orgNaam\":\"BasKet Tongeren\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"06-02-2012\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1294J21  1\",\"naam\":\"BasKet Tongeren J21 A\",\"info\":\"Speler\",\"speelNivo\":582120}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL654709\",\"type\":1,\"guid\":\"BVBL654709\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:02 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7dfdff28-c817-45e1-b6ad-acf8e9b8573f",
+  "persistent" : true,
+  "insertionIndex" : 1590
+}

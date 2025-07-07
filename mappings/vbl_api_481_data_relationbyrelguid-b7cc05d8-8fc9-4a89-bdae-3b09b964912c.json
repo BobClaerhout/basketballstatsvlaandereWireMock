@@ -1,0 +1,41 @@
+{
+  "id" : "b7cc05d8-8fc9-4a89-bdae-3b09b964912c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL632043"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"632046\",\"vnaam\":\"Hugo\",\"anaam\":\"Adriaenssens\",\"sGebDat\":\"27-06-1965\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1306\"],\"orgStam3\":[\"2219\"],\"orgLMS3\":[\"BVBLAL, 02-07-2008\"],\"lms\":[{\"orgGuid\":\"BVBL1306\",\"orgNaam\":\"Basket Stabroek\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"02-07-2008\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL632043\",\"type\":1,\"guid\":\"BVBL632043\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b7cc05d8-8fc9-4a89-bdae-3b09b964912c",
+  "persistent" : true,
+  "scenarioName" : "scenario-39-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-39-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 659
+}

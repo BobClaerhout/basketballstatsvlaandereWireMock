@@ -1,0 +1,33 @@
+{
+  "id" : "e3b5eb6a-21ad-4781-bbcf-727944ca7d4e",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1042FAD"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1042FAD04\",\"teamThuisGUID\":\"BVBL1406G10  1\",\"teamThuisNaam\":\"Dino Brussels G10 A\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1053G10  2\",\"teamUitNaam\":\"2B|SAFE Tienen G10 B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"29-03-2025\",\"jsDTCode\":1743267600000,\"accommGUID\":\"BVBL500168\",\"accommodatieDoc\":{\"naam\":\"Sporthal Emanuel Hiel\",\"adres\":{\"straat\":\"Freesiadreef\",\"huisNr\":\"7\",\"huisNrToev\":null,\"postcode\":\"1030\",\"plaats\":\"Schaarbeek\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL500168\",\"type\":5,\"guid\":\"BVBL500168\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1042F\",\"pouleNaam\":\"U10 Niveau 4 R2 B17\",\"gespeeld\":\"G\",\"uitslag\":\"  1-  1\",\"beginTijd\":\"17.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":8,\"duurPeriode\":300,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":99,\"aantSpelerOpVeld\":4,\"scores\":\"12\",\"aantOfficials\":2,\"dwfPdf\":\"U10\",\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":0,\"minLeeftijd\":5,\"sMinGebDat\":\"20150101\",\"sMaxGebDat\":\"20181231\",\"speelNivo\":801040},\"sDatMut\":\"29-03-2025 18:18\",\"key\":\"4BVBL24259170ING1042FAD\",\"type\":4,\"guid\":\"BVBL24259170ING1042FAD\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e3b5eb6a-21ad-4781-bbcf-727944ca7d4e",
+  "persistent" : true,
+  "insertionIndex" : 5894
+}

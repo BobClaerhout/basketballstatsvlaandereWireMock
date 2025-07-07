@@ -1,0 +1,33 @@
+{
+  "id" : "7e3673f4-9b52-4a5b-b2ae-57b5f33adcec",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BME"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BME06\",\"teamThuisGUID\":\"BVBL1173HSE  2\",\"teamThuisNaam\":\"Basket Willebroek HSE B\",\"teamThuisKleur\":\"#000000\",\"teamUitGUID\":\"BVBL1167HSE  4\",\"teamUitNaam\":\"Rucon Gembo Borgerhout HSE D\",\"teamUitKleur\":\"#00ff00\",\"datumString\":\"26-10-2024\",\"jsDTCode\":1729965600000,\"accommGUID\":\"BVBL100570\",\"accommodatieDoc\":{\"naam\":\"Sporthal de Schalk\",\"adres\":{\"straat\":\"Stadionlaan\",\"huisNr\":\"2\",\"huisNrToev\":null,\"postcode\":\"2830\",\"plaats\":\"Willebroek\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL100570\",\"type\":5,\"guid\":\"BVBL100570\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 84- 53\",\"beginTijd\":\"18.00\",\"wedOff\":[\"Dirk De Groof\",\"Dirk Dom\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"26-10-2024 19:32\",\"key\":\"4BVBL24259110ANHSE21BME\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BME\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:24 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7e3673f4-9b52-4a5b-b2ae-57b5f33adcec",
+  "persistent" : true,
+  "insertionIndex" : 1263
+}

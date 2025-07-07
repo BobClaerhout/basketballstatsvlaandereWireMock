@@ -1,0 +1,38 @@
+{
+  "id" : "def2a199-c45e-4704-9313-353fdba44d53",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL48692"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"151631\",\"vnaam\":\"Jo\",\"anaam\":\"Van Effen\",\"sGebDat\":\"29-12-1978\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLAL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1064\",\"orgNaam\":\"Vastiau Basket Leuven - Brt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"03-05-1990\",\"datTotM\":\"30-06-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1998\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"03-10-2016\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"22-01-2024\",\"commStatus\":null},{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"23-01-2024\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL48692\",\"type\":1,\"guid\":\"BVBL48692\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "def2a199-c45e-4704-9313-353fdba44d53",
+  "persistent" : true,
+  "insertionIndex" : 1525
+}

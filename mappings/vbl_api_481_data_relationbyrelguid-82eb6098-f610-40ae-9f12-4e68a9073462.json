@@ -1,0 +1,38 @@
+{
+  "id" : "82eb6098-f610-40ae-9f12-4e68a9073462",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL760250"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"760250\",\"vnaam\":\"Wolfgang\",\"anaam\":\"D'haese\",\"sGebDat\":\"04-04-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1141\"],\"orgStam3\":[\"1277\"],\"orgLMS3\":[\"BVBLAL, 14-01-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1141\",\"orgNaam\":\"BBC Olympia Denderleeuw\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"14-01-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL760250\",\"type\":1,\"guid\":\"BVBL760250\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "82eb6098-f610-40ae-9f12-4e68a9073462",
+  "persistent" : true,
+  "insertionIndex" : 2934
+}

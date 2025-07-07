@@ -1,0 +1,33 @@
+{
+  "id" : "161a04af-7420-442b-bbe8-7a7d20e47cef",
+  "name" : "vbl_api_481_data_dwfoffibywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfOffiByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"na\",\"WQVer\":\"ddc1.1\",\"WedGUID\":\"BVBL24259170INJ2141EED\",\"CRUD\":\"R\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"Offs\":[{\"RelGUID\":\"BVBL152435\",\"AccountInfo\":\"phhuon@hotmail.com\",\"RelNr\":\"\",\"Naam\":\"Marc Boonen\",\"Functie\":\"1e\",\"Opmerking\":null,\"Vergoeding\":\"20.00\",\"Reiskosten\":\"17.00\"},{\"RelGUID\":\"BVBL611652\",\"AccountInfo\":\"phhuon@hotmail.com\",\"RelNr\":\"\",\"Naam\":\"Victor Van Iersel\",\"Functie\":\"2e\",\"Opmerking\":null,\"Vergoeding\":\"20.00\",\"Reiskosten\":\"23.00\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"3e\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":\"BVBL712474\",\"AccountInfo\":\"nelson.delossantos0421@gmail.com\",\"RelNr\":null,\"Naam\":\"Emile Dupriez\",\"Functie\":\"Score\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL665942\",\"AccountInfo\":\"phhuon@hotmail.com\",\"RelNr\":null,\"Naam\":\"Olivier Berode\",\"Functie\":\"Time\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL48512\",\"AccountInfo\":\"phhuon@hotmail.com\",\"RelNr\":null,\"Naam\":\"Philippe Huon\",\"Functie\":\"24sec\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Comm\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null}],\"Key\":\"9BVBL24259170INJ2141EED\",\"Type\":9,\"GUID\":\"BVBL24259170INJ2141EED\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "161a04af-7420-442b-bbe8-7a7d20e47cef",
+  "persistent" : true,
+  "scenarioName" : "scenario-303-VBL_API_481-data-DwfOffiByWedGuid",
+  "requiredScenarioState" : "scenario-303-VBL_API_481-data-DwfOffiByWedGuid-2",
+  "insertionIndex" : 1716
+}

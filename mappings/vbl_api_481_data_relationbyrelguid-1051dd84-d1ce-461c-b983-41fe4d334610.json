@@ -1,0 +1,41 @@
+{
+  "id" : "1051dd84-d1ce-461c-b983-41fe4d334610",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL704368"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"704368\",\"vnaam\":\"Tibe\",\"anaam\":\"Vereecken\",\"sGebDat\":\"09-02-2010\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1125\"],\"orgStam3\":[\"1210\"],\"orgLMS3\":[\"BVBLSL, 01-07-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1424\",\"orgNaam\":\"Boortmeerbeek & Berg Bulldogs\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"09-11-2015\",\"datTotM\":\"30-06-2021\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1125J16  1\",\"naam\":\"Stella Artois Leuven Bears J16 A\",\"info\":\"Speler\",\"speelNivo\":681610}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"d.vereecken@gmail.com\",\"key\":\"1BVBL704368\",\"type\":1,\"guid\":\"BVBL704368\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "1051dd84-d1ce-461c-b983-41fe4d334610",
+  "persistent" : true,
+  "scenarioName" : "scenario-493-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-493-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-493-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 2601
+}

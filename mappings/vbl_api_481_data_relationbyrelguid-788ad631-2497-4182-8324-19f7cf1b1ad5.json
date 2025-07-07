@@ -1,0 +1,38 @@
+{
+  "id" : "788ad631-2497-4182-8324-19f7cf1b1ad5",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL757148"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"757148\",\"vnaam\":\"Sara\",\"anaam\":\"Kumps\",\"sGebDat\":\"17-12-1982\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1196\"],\"orgStam3\":[\"1519\"],\"orgLMS3\":[\"BVBLAL, 28-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"28-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL757148\",\"type\":1,\"guid\":\"BVBL757148\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:57 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "788ad631-2497-4182-8324-19f7cf1b1ad5",
+  "persistent" : true,
+  "insertionIndex" : 1648
+}

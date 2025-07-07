@@ -1,0 +1,41 @@
+{
+  "id" : "36d56e84-499d-406c-b46a-25bc94e9056c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL48484"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"70311\",\"vnaam\":\"Koen\",\"anaam\":\"Gijsenberg\",\"sGebDat\":\"07-11-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1990\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"09-12-2004\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"08-08-2006\",\"datTotM\":\"30-06-2022\",\"commStatus\":null},{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1053J18  2\",\"naam\":\"2B|SAFE Tienen J18 B\",\"info\":\"Coach\",\"speelNivo\":641840},{\"teamGuid\":\"BVBL1053J21  1\",\"naam\":\"2B|SAFE Tienen J21 A\",\"info\":\"Coach\",\"speelNivo\":582130},{\"teamGuid\":\"BVBL1053HSE  3\",\"naam\":\"2B|SAFE Tienen HSE R\",\"info\":\"Coach\",\"speelNivo\":-1}],\"macthesAccepted\":null,\"telefoon\":\"+32475898610\",\"email\":\"koen@marijkemues.be\",\"key\":\"1BVBL48484\",\"type\":1,\"guid\":\"BVBL48484\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "36d56e84-499d-406c-b46a-25bc94e9056c",
+  "persistent" : true,
+  "scenarioName" : "scenario-171-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-171-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-171-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 2590
+}

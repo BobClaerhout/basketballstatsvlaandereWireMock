@@ -1,0 +1,38 @@
+{
+  "id" : "6ff91d1d-3f53-46a9-8890-df04a6df01ca",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL226662"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"268625\",\"vnaam\":\"Peter\",\"anaam\":\"Janssen\",\"sGebDat\":\"08-05-1985\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1116\"],\"orgStam3\":[\"1170\"],\"orgLMS3\":[\"BVBLSL, 22-09-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1116\",\"orgNaam\":\"B.C. Gems Diepenbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"22-09-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1105\",\"orgNaam\":\"Basket Bree\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-09-2000\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1348\",\"orgNaam\":\"Black Sheep Diepenbeek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"23-09-2013\",\"datTotM\":\"30-06-2015\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL226662\",\"type\":1,\"guid\":\"BVBL226662\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "6ff91d1d-3f53-46a9-8890-df04a6df01ca",
+  "persistent" : true,
+  "insertionIndex" : 2916
+}

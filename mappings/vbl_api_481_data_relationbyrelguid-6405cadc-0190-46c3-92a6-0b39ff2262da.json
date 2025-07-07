@@ -1,0 +1,41 @@
+{
+  "id" : "6405cadc-0190-46c3-92a6-0b39ff2262da",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL43061"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"161558\",\"vnaam\":\"Thomas\",\"anaam\":\"Verhamme\",\"sGebDat\":\"19-02-1974\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1317\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1424\"],\"orgStam3\":[\"2610\"],\"orgLMS3\":[\"BVBLSL, 15-10-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1424\",\"orgNaam\":\"Boortmeerbeek & Berg Bulldogs\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"15-10-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1046\",\"orgNaam\":\"KBBC DMVD Wikings Kortrijk\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"05-09-1994\",\"datTotM\":\"01-07-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1424\",\"orgNaam\":\"Boortmeerbeek & Berg Bulldogs\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"02-07-2018\",\"datTotM\":\"14-10-2019\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0476 80 00 45\",\"email\":\"thomas.verhamme@gmail.com\",\"key\":\"1BVBL43061\",\"type\":1,\"guid\":\"BVBL43061\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "6405cadc-0190-46c3-92a6-0b39ff2262da",
+  "persistent" : true,
+  "scenarioName" : "scenario-560-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-560-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3072
+}

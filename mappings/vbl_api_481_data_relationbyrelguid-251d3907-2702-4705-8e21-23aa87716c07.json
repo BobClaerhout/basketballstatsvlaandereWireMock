@@ -1,0 +1,40 @@
+{
+  "id" : "251d3907-2702-4705-8e21-23aa87716c07",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL55479"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"80739\",\"vnaam\":\"Bart\",\"anaam\":\"Jeanquart\",\"sGebDat\":\"04-05-1982\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1449\"],\"orgStam3\":[\"5017\"],\"orgLMS3\":[\"BVBLAL, 29-08-2020\"],\"lms\":[{\"orgGuid\":\"BVBL1449\",\"orgNaam\":\"Bavi Vilvoorde\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"29-08-2020\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-10-1990\",\"datTotM\":\"01-09-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1064\",\"orgNaam\":\"Vastiau Basket Leuven - Brt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-09-1997\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1308\",\"orgNaam\":\"Triton Leuven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1442\",\"orgNaam\":\"Fenics Leuven BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-08-2004\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1442\",\"orgNaam\":\"Fenics Leuven BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"21-08-2006\",\"datTotM\":\"30-06-2008\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL55479\",\"type\":1,\"guid\":\"BVBL55479\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:15 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "251d3907-2702-4705-8e21-23aa87716c07",
+  "persistent" : true,
+  "scenarioName" : "scenario-547-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-547-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2534
+}

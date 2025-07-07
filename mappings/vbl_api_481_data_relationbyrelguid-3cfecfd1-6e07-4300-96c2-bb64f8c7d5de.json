@@ -1,0 +1,38 @@
+{
+  "id" : "3cfecfd1-6e07-4300-96c2-bb64f8c7d5de",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL220601"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"262580\",\"vnaam\":\"Toon\",\"anaam\":\"Van Acker\",\"sGebDat\":\"19-12-1993\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1219\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1404\"],\"orgStam3\":[\"2575\"],\"orgLMS3\":[\"BVBLSL, 01-07-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1404\",\"orgNaam\":\"BBC Hotshots Destelbergen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1161\",\"orgNaam\":\"KBBC Bavi Gent\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"27-12-1999\",\"datTotM\":\"30-06-2014\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"09/258.09.43\",\"email\":\"toon_van_acker@hotmail.com\",\"key\":\"1BVBL220601\",\"type\":1,\"guid\":\"BVBL220601\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:43 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "3cfecfd1-6e07-4300-96c2-bb64f8c7d5de",
+  "persistent" : true,
+  "insertionIndex" : 3234
+}

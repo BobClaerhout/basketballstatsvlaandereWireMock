@@ -1,0 +1,40 @@
+{
+  "id" : "d289fcda-efda-4605-af89-7b4f6d6f9f24",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL93462"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"132798\",\"vnaam\":\"Jean\",\"anaam\":\"Smets\",\"sGebDat\":\"12-12-1952\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1212\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1309\"],\"orgStam3\":[\"2238\"],\"orgLMS3\":[\"BVBLSL, 01-07-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1309\",\"orgNaam\":\"Kangoeroes Basket Mechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1055\",\"orgNaam\":\"vzw Boom Basketbal Club\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1994\",\"datTotM\":\"30-06-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1122\",\"orgNaam\":\"Basketbalclub Sint-Amands vzw\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1998\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1133\",\"orgNaam\":\"Sint Jan Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"23-10-2003\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1216\",\"orgNaam\":\"BBC Schelle\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"30-06-2017\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0485507784\",\"email\":\"jeantjesmets@live.be\",\"key\":\"1BVBL93462\",\"type\":1,\"guid\":\"BVBL93462\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:25 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d289fcda-efda-4605-af89-7b4f6d6f9f24",
+  "persistent" : true,
+  "scenarioName" : "scenario-42-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-42-VBL_API_481-data-RelationByrelGuid-6",
+  "insertionIndex" : 77
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "3796eee7-03c0-4a31-8c65-cc3c30f80102",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL671747"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"671754\",\"vnaam\":\"Tamara\",\"anaam\":\"Lemmens\",\"sGebDat\":\"13-01-1989\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1306\"],\"orgStam3\":[\"2219\"],\"orgLMS3\":[\"BVBLAL, 09-09-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1306\",\"orgNaam\":\"Basket Stabroek\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"09-09-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1229\",\"orgNaam\":\"Olicsa Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"03-03-2015\",\"datTotM\":\"30-06-2019\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL671747\",\"type\":1,\"guid\":\"BVBL671747\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "3796eee7-03c0-4a31-8c65-cc3c30f80102",
+  "persistent" : true,
+  "scenarioName" : "scenario-113-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-113-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 663
+}

@@ -1,0 +1,26 @@
+{
+  "id" : "e418cc94-24a5-4f13-9340-fc20d78ebb75",
+  "name" : "vbl_api_481_data_dwfoffibywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfOffiByWedGuid",
+    "method" : "OPTIONS"
+  },
+  "response" : {
+    "status" : 200,
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Access-Control-Allow-Origin" : "*",
+      "Access-Control-Allow-Methods" : "GET, POST, PUT",
+      "Access-Control-Max-Age" : "1728000",
+      "Date" : "Fri, 16 May 2025 20:50:23 GMT",
+      "Access-Control-Allow-Headers" : [ "Content-Type, Accept, authorization", "Content-Type, Accept, ssoBearer" ],
+      "X-Powered-By" : "ASP.NET"
+    }
+  },
+  "uuid" : "e418cc94-24a5-4f13-9340-fc20d78ebb75",
+  "persistent" : true,
+  "scenarioName" : "scenario-586-VBL_API_481-data-DwfOffiByWedGuid",
+  "requiredScenarioState" : "scenario-586-VBL_API_481-data-DwfOffiByWedGuid-59",
+  "newScenarioState" : "scenario-586-VBL_API_481-data-DwfOffiByWedGuid-60",
+  "insertionIndex" : 3966
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "de96a499-8aed-48f1-9b08-f497b1b36452",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL726155"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"726155\",\"vnaam\":\"Jaad\",\"anaam\":\"El Akel\",\"sGebDat\":\"06-04-2008\",\"mvo\":\"V\",\"cat\":\"M19\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1451\"],\"orgStam3\":[\"5021\"],\"orgLMS3\":[\"BVBLSL, 13-09-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1451\",\"orgNaam\":\"Molenbeek Rebels Basketball\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"13-09-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAS2C\",\"sKMDatInv\":\"20-04-2024\",\"sKMDatEind\":\"20-04-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1451M19  1\",\"naam\":\"Molenbeek Rebels Basketball M19 A\",\"info\":\"Speler\",\"speelNivo\":621920}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL726155\",\"type\":1,\"guid\":\"BVBL726155\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "de96a499-8aed-48f1-9b08-f497b1b36452",
+  "persistent" : true,
+  "insertionIndex" : 2802
+}

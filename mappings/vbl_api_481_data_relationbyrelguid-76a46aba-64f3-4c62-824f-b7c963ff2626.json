@@ -1,0 +1,41 @@
+{
+  "id" : "76a46aba-64f3-4c62-824f-b7c963ff2626",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL619650"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"619651\",\"vnaam\":\"Karl\",\"anaam\":\"Decambray\",\"sGebDat\":\"10-01-1975\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0110\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1447\"],\"orgStam3\":[\"5015\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1447\",\"orgNaam\":\"Hageland United\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1442\",\"orgNaam\":\"Fenics Leuven BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"27-10-2005\",\"datTotM\":\"30-06-2022\",\"commStatus\":null},{\"orgGuid\":\"BVBL1449\",\"orgNaam\":\"Bavi Vilvoorde\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-1995\",\"sKMDatEind\":\"01-01-1995\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1447J16  2\",\"naam\":\"Hageland United J16 B\",\"info\":\"Coach\",\"speelNivo\":681640}],\"macthesAccepted\":null,\"telefoon\":\"0477/98.10.62\",\"email\":\"karl@decambray.be\",\"key\":\"1BVBL619650\",\"type\":1,\"guid\":\"BVBL619650\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:33 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "76a46aba-64f3-4c62-824f-b7c963ff2626",
+  "persistent" : true,
+  "scenarioName" : "scenario-146-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-146-VBL_API_481-data-RelationByrelGuid-7",
+  "newScenarioState" : "scenario-146-VBL_API_481-data-RelationByrelGuid-8",
+  "insertionIndex" : 2050
+}

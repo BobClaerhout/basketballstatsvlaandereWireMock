@@ -1,0 +1,38 @@
+{
+  "id" : "c9f64fe1-4be4-4598-a260-bb9aa9c62354",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL750075"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"750075\",\"vnaam\":\"Rob\",\"anaam\":\"Reumers\",\"sGebDat\":\"08-11-1972\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1130\"],\"orgStam3\":[\"1221\"],\"orgLMS3\":[\"BVBLAL, 13-11-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-11-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL750075\",\"type\":1,\"guid\":\"BVBL750075\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c9f64fe1-4be4-4598-a260-bb9aa9c62354",
+  "persistent" : true,
+  "insertionIndex" : 2839
+}

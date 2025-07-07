@@ -1,0 +1,38 @@
+{
+  "id" : "d0991acd-79dc-43b8-b8c0-3104faa60869",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL756349"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"756349\",\"vnaam\":\"Alde\",\"anaam\":\"Verhaert\",\"sGebDat\":\"29-01-1977\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1104\"],\"orgStam3\":[\"1086\"],\"orgLMS3\":[\"BVBLAL, 22-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1104\",\"orgNaam\":\"BBC Optima Tessenderlo\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"22-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL756349\",\"type\":1,\"guid\":\"BVBL756349\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d0991acd-79dc-43b8-b8c0-3104faa60869",
+  "persistent" : true,
+  "insertionIndex" : 1516
+}

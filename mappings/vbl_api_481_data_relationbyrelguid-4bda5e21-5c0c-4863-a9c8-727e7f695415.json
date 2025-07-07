@@ -1,0 +1,41 @@
+{
+  "id" : "4bda5e21-5c0c-4863-a9c8-727e7f695415",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL757858"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"757858\",\"vnaam\":\"Sami\",\"anaam\":\"Al\",\"sGebDat\":\"12-01-1991\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0112\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1232\"],\"orgStam3\":[\"1696\"],\"orgLMS3\":[\"BVBLSL, 09-10-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1232\",\"orgNaam\":\"BC Asse-Ternat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"09-10-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0479119774\",\"email\":\"sami_al23@yahoo.fr \",\"key\":\"1BVBL757858\",\"type\":1,\"guid\":\"BVBL757858\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "4bda5e21-5c0c-4863-a9c8-727e7f695415",
+  "persistent" : true,
+  "scenarioName" : "scenario-62-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-62-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2800
+}

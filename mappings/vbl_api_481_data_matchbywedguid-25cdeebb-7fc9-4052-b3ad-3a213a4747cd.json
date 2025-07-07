@@ -1,0 +1,33 @@
+{
+  "id" : "25cdeebb-7fc9-4052-b3ad-3a213a4747cd",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BJE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BJE12\",\"teamThuisGUID\":\"BVBL1505HSE  3\",\"teamThuisNaam\":\"Phantoms Basket Boom HSE C\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1167HSE  4\",\"teamUitNaam\":\"Rucon Gembo Borgerhout HSE D\",\"teamUitKleur\":\"#00ff00\",\"datumString\":\"01-03-2025\",\"jsDTCode\":1740844800000,\"accommGUID\":\"BVBL600009\",\"accommodatieDoc\":{\"naam\":\"Braxhall\",\"adres\":{\"straat\":\"Kapelstraat\",\"huisNr\":\"143\",\"huisNrToev\":null,\"postcode\":\"2850\",\"plaats\":\"Boom\",\"land\":\"BE\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL600009\",\"type\":5,\"guid\":\"BVBL600009\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 78- 67\",\"beginTijd\":\"16.00\",\"wedOff\":[\"David Verstrepen\",\"Kushtrim Shoshaj\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"01-03-2025 17:21\",\"key\":\"4BVBL24259110ANHSE21BJE\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BJE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "25cdeebb-7fc9-4052-b3ad-3a213a4747cd",
+  "persistent" : true,
+  "insertionIndex" : 1372
+}

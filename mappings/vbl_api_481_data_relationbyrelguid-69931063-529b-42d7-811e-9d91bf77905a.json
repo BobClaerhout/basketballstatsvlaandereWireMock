@@ -1,0 +1,38 @@
+{
+  "id" : "69931063-529b-42d7-811e-9d91bf77905a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL654082"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"654088\",\"vnaam\":\"Emmanuel\",\"anaam\":\"Aggeman\",\"sGebDat\":\"27-04-2005\",\"mvo\":\"M\",\"cat\":\"J21\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1188\"],\"orgStam3\":[\"1483\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1354\",\"orgNaam\":\"BBC Musketiers Wommelgem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"08-12-2011\",\"datTotM\":\"15-11-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1271\",\"orgNaam\":\"BBC Lyra Nila Nijlen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"16-11-2016\",\"datTotM\":\"30-06-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1271\",\"orgNaam\":\"BBC Lyra Nila Nijlen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-03-2018\",\"datTotM\":\"20-01-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1080\",\"orgNaam\":\"Koninklijke Herentalse BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"21-01-2020\",\"datTotM\":\"30-06-2022\",\"commStatus\":null},{\"orgGuid\":\"BVBL1458\",\"orgNaam\":\"Elite Academy Antwerp\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1188J21  1\",\"naam\":\"Nieuw Brabo Antwerpen J21 A\",\"info\":\"Speler\",\"speelNivo\":582110}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL654082\",\"type\":1,\"guid\":\"BVBL654082\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "69931063-529b-42d7-811e-9d91bf77905a",
+  "persistent" : true,
+  "insertionIndex" : 775
+}

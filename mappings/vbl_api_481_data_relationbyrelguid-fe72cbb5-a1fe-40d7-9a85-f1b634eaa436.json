@@ -1,0 +1,40 @@
+{
+  "id" : "fe72cbb5-a1fe-40d7-9a85-f1b634eaa436",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL110770"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"65908\",\"vnaam\":\"Jos\",\"anaam\":\"Gilot\",\"sGebDat\":\"12-07-1954\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0712\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1152\"],\"orgStam3\":[\"1324\"],\"orgLMS3\":[\"BVBLSL, 01-07-1980\"],\"lms\":[{\"orgGuid\":\"BVBL1152\",\"orgNaam\":\"KBBC T&T Turnhout\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-1980\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATAVTS\",\"sKMDatInv\":\"01-01-1979\",\"sKMDatEind\":\"01-01-1979\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0495/93 24 57\",\"email\":\"jos.gilot@skynet.be\",\"key\":\"1BVBL110770\",\"type\":1,\"guid\":\"BVBL110770\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:16 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "fe72cbb5-a1fe-40d7-9a85-f1b634eaa436",
+  "persistent" : true,
+  "scenarioName" : "scenario-86-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-86-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 399
+}

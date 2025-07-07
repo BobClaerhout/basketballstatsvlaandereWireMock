@@ -1,0 +1,41 @@
+{
+  "id" : "f33fe8a3-db48-4afb-b745-377f36102d4e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL38351"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"169084\",\"vnaam\":\"Erik\",\"anaam\":\"Willocx\",\"sGebDat\":\"19-04-1964\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1904\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1108\"],\"orgStam3\":[\"1123\"],\"orgLMS3\":[\"BVBLSL, 01-07-2013\"],\"lms\":[{\"orgGuid\":\"BVBL1108\",\"orgNaam\":\"Panters Baasrode\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1041\",\"orgNaam\":\"Koninklijke BBC Dendermonde/ov\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-07-1987\",\"datTotM\":\"30-06-2001\",\"commStatus\":null},{\"orgGuid\":\"BVBL1201\",\"orgNaam\":\"Onderons Grembergen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2001\",\"datTotM\":\"30-06-2013\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-2007\",\"sKMDatEind\":\"01-01-2007\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"052 22 14 39\",\"email\":\"erik.willocx@telenet.be\",\"key\":\"1BVBL38351\",\"type\":1,\"guid\":\"BVBL38351\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f33fe8a3-db48-4afb-b745-377f36102d4e",
+  "persistent" : true,
+  "scenarioName" : "scenario-10-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-10-VBL_API_481-data-RelationByrelGuid-4",
+  "newScenarioState" : "scenario-10-VBL_API_481-data-RelationByrelGuid-5",
+  "insertionIndex" : 307
+}

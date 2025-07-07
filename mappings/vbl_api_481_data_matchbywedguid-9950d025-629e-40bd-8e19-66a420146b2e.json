@@ -1,0 +1,33 @@
+{
+  "id" : "9950d025-629e-40bd-8e19-66a420146b2e",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ2132LBE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ2132LBE07\",\"teamThuisGUID\":\"BVBL1053J21  1\",\"teamThuisNaam\":\"2B|SAFE Tienen J21 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1146J21  1\",\"teamUitNaam\":\"Peer BBC vzw J21 A\",\"teamUitKleur\":null,\"datumString\":\"03-05-2025\",\"jsDTCode\":1746270000000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ2132L\",\"pouleNaam\":\"U21 Niveau 3 R2 L\",\"gespeeld\":\"G\",\"uitslag\":\" 35- 70\",\"beginTijd\":\"11.00\",\"wedOff\":[\"Gunther Sablon\",\"Thijs Hermans\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20070101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":582130},\"sDatMut\":\"03-05-2025 12:41\",\"key\":\"4BVBL24259170INJ2132LBE\",\"type\":4,\"guid\":\"BVBL24259170INJ2132LBE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9950d025-629e-40bd-8e19-66a420146b2e",
+  "persistent" : true,
+  "insertionIndex" : 5940
+}

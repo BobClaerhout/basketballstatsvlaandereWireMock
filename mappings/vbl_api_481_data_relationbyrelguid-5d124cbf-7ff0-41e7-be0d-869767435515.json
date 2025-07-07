@@ -1,0 +1,40 @@
+{
+  "id" : "5d124cbf-7ff0-41e7-be0d-869767435515",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL659902"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"659908\",\"vnaam\":\"Arnd\",\"anaam\":\"Moens\",\"sGebDat\":\"27-04-2005\",\"mvo\":\"M\",\"cat\":\"J21\",\"pincode\":\"1519\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1446\"],\"orgStam3\":[\"5014\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1446\",\"orgNaam\":\"BBC Feniks Futuria Gent\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1120\",\"orgNaam\":\"MODU Destelbergen-Lochristi\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"18-12-2012\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1226\",\"orgNaam\":\"Gent-Oost Eagles\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"+32478029662\",\"email\":\"arnd.moens@icloud.com\",\"key\":\"1BVBL659902\",\"type\":1,\"guid\":\"BVBL659902\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:15 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5d124cbf-7ff0-41e7-be0d-869767435515",
+  "persistent" : true,
+  "scenarioName" : "scenario-115-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-115-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 450
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "27f61ab3-f162-41fd-9292-be7882dec728",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL665228"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"665235\",\"vnaam\":\"Alejandro\",\"anaam\":\"Rodrigo Tamparillas\",\"sGebDat\":\"28-12-2008\",\"mvo\":\"M\",\"cat\":\"J18\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1229\"],\"orgStam3\":[\"1686\"],\"orgLMS3\":[\"BVBLSL, 29-11-2013\"],\"lms\":[{\"orgGuid\":\"BVBL1229\",\"orgNaam\":\"Olicsa Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"29-11-2013\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1229J18  1\",\"naam\":\"Olicsa Antwerpen J18 A\",\"info\":\"Speler\",\"speelNivo\":641820}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"Alex.rodrigot@icloud.com\",\"key\":\"1BVBL665228\",\"type\":1,\"guid\":\"BVBL665228\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:01 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "27f61ab3-f162-41fd-9292-be7882dec728",
+  "persistent" : true,
+  "insertionIndex" : 566
+}

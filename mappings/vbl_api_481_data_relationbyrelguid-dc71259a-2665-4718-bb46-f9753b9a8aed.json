@@ -1,0 +1,38 @@
+{
+  "id" : "dc71259a-2665-4718-bb46-f9753b9a8aed",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL55538"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"227277\",\"vnaam\":\"Frans\",\"anaam\":\"Mommen\",\"sGebDat\":\"22-02-1960\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1322\"],\"orgStam3\":[\"2294\"],\"orgLMS3\":[\"BVBLAL, 07-10-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1322\",\"orgNaam\":\"Notre Dame Blue Tigers Leuven\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"07-10-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1064\",\"orgNaam\":\"Vastiau Basket Leuven - Brt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-10-1997\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2014\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL55538\",\"type\":1,\"guid\":\"BVBL55538\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "dc71259a-2665-4718-bb46-f9753b9a8aed",
+  "persistent" : true,
+  "insertionIndex" : 2848
+}

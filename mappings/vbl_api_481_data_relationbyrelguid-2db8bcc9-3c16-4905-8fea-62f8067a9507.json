@@ -1,0 +1,40 @@
+{
+  "id" : "2db8bcc9-3c16-4905-8fea-62f8067a9507",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL641100"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"641104\",\"vnaam\":\"Wouter\",\"anaam\":\"Huybreghts\",\"sGebDat\":\"18-10-1999\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1181\"],\"orgStam3\":[\"1454\"],\"orgLMS3\":[\"BVBLSL, 13-10-2009\"],\"lms\":[{\"orgGuid\":\"BVBL1181\",\"orgNaam\":\"BBC Makeba Mariaburg Brasschaat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"13-10-2009\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1181HSE  2\",\"naam\":\"BBC Makeba Mariaburg Brasschaat HSE B\",\"info\":\"Speler\",\"speelNivo\":1300}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL641100\",\"type\":1,\"guid\":\"BVBL641100\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2db8bcc9-3c16-4905-8fea-62f8067a9507",
+  "persistent" : true,
+  "scenarioName" : "scenario-72-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-72-VBL_API_481-data-RelationByrelGuid-6",
+  "insertionIndex" : 207
+}

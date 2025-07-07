@@ -1,0 +1,38 @@
+{
+  "id" : "ebb115f4-ff24-4f5b-a9a5-52a22b2bc620",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL710824"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"710824\",\"vnaam\":\"Amalia\",\"anaam\":\"Giroulle\",\"sGebDat\":\"09-11-2012\",\"mvo\":\"V\",\"cat\":\"M14\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1149\"],\"orgStam3\":[\"1310\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1149\",\"orgNaam\":\"Titans Basketball Bonheiden\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-12-2016\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1424\",\"orgNaam\":\"Boortmeerbeek & Berg Bulldogs\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"02-08-2021\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1149M14  1\",\"naam\":\"Titans Basketball Bonheiden M14 A\",\"info\":\"Speler\",\"speelNivo\":721420}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL710824\",\"type\":1,\"guid\":\"BVBL710824\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ebb115f4-ff24-4f5b-a9a5-52a22b2bc620",
+  "persistent" : true,
+  "insertionIndex" : 2901
+}

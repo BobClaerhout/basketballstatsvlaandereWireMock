@@ -1,0 +1,38 @@
+{
+  "id" : "535c0f79-896a-4530-b968-cd7c95cdb16e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL740295"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"740295\",\"vnaam\":\"Gérald\",\"anaam\":\"Duby\",\"sGebDat\":\"29-10-1977\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1155\"],\"orgStam3\":[\"1349\"],\"orgLMS3\":[\"BVBLAL, 19-10-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1155\",\"orgNaam\":\"Bct Overijse\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"19-10-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL740295\",\"type\":1,\"guid\":\"BVBL740295\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:45 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "535c0f79-896a-4530-b968-cd7c95cdb16e",
+  "persistent" : true,
+  "insertionIndex" : 3163
+}

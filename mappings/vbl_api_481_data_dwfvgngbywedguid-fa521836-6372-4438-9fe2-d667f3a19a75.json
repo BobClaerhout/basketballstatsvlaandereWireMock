@@ -1,0 +1,26 @@
+{
+  "id" : "fa521836-6372-4438-9fe2-d667f3a19a75",
+  "name" : "vbl_api_481_data_dwfvgngbywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfVgngByWedGuid",
+    "method" : "OPTIONS"
+  },
+  "response" : {
+    "status" : 200,
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Access-Control-Allow-Origin" : "*",
+      "Access-Control-Allow-Methods" : "GET, POST, PUT",
+      "Access-Control-Max-Age" : "1728000",
+      "Date" : "Fri, 16 May 2025 20:48:55 GMT",
+      "Access-Control-Allow-Headers" : [ "Content-Type, Accept, authorization", "Content-Type, Accept, ssoBearer" ],
+      "X-Powered-By" : "ASP.NET"
+    }
+  },
+  "uuid" : "fa521836-6372-4438-9fe2-d667f3a19a75",
+  "persistent" : true,
+  "scenarioName" : "scenario-588-VBL_API_481-data-DwfVgngByWedGuid",
+  "requiredScenarioState" : "scenario-588-VBL_API_481-data-DwfVgngByWedGuid-5",
+  "newScenarioState" : "scenario-588-VBL_API_481-data-DwfVgngByWedGuid-6",
+  "insertionIndex" : 4794
+}

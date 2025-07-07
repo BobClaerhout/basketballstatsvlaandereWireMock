@@ -1,0 +1,41 @@
+{
+  "id" : "efb9ff6c-b5fd-4790-ace3-f834ac335a07",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL50952"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"138584\",\"vnaam\":\"Ronny\",\"anaam\":\"Theunis\",\"sGebDat\":\"04-10-1968\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1505\"],\"orgStam3\":[\"5039\"],\"orgLMS3\":[\"BVBLAL, 01-07-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1505\",\"orgNaam\":\"Phantoms Basket Boom\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1055\",\"orgNaam\":\"vzw Boom Basketbal Club\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"19-01-1989\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1309\",\"orgNaam\":\"Kangoeroes Basket Mechelen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"30-06-2019\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL50952\",\"type\":1,\"guid\":\"BVBL50952\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "efb9ff6c-b5fd-4790-ace3-f834ac335a07",
+  "persistent" : true,
+  "scenarioName" : "scenario-5-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-5-VBL_API_481-data-RelationByrelGuid-10",
+  "newScenarioState" : "scenario-5-VBL_API_481-data-RelationByrelGuid-11",
+  "insertionIndex" : 290
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "a62ab250-41f9-49d2-9dc5-f0e922cc6907",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1641UEA"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1641UEA05\",\"teamThuisGUID\":\"BVBL1053J16  2\",\"teamThuisNaam\":\"2B|SAFE Tienen J16 B\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1049J16  1\",\"teamUitNaam\":\"Orly Hasselt J16 A\",\"teamUitKleur\":\"#0000ff\",\"datumString\":\"06-10-2024\",\"jsDTCode\":1728221400000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1641U\",\"pouleNaam\":\"U16 Niveau 4 U\",\"gespeeld\":\"G\",\"uitslag\":\" 75- 57\",\"beginTijd\":\"13.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"06-10-2024 15:10\",\"key\":\"4BVBL24259170INJ1641UEA\",\"type\":4,\"guid\":\"BVBL24259170INJ1641UEA\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:27 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a62ab250-41f9-49d2-9dc5-f0e922cc6907",
+  "persistent" : true,
+  "insertionIndex" : 5645
+}

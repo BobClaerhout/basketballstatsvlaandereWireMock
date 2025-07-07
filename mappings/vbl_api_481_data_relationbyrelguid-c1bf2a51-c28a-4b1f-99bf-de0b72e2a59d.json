@@ -1,0 +1,38 @@
+{
+  "id" : "c1bf2a51-c28a-4b1f-99bf-de0b72e2a59d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL763569"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"763569\",\"vnaam\":\"Sylvie\",\"anaam\":\"Cochet\",\"sGebDat\":\"12-09-1978\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1125\"],\"orgStam3\":[\"1210\"],\"orgLMS3\":[\"BVBLAL, 09-09-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"09-09-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL763569\",\"type\":1,\"guid\":\"BVBL763569\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:52 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c1bf2a51-c28a-4b1f-99bf-de0b72e2a59d",
+  "persistent" : true,
+  "insertionIndex" : 2977
+}

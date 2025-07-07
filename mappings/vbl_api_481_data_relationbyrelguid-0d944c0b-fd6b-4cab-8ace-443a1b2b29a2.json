@@ -1,0 +1,38 @@
+{
+  "id" : "0d944c0b-fd6b-4cab-8ace-443a1b2b29a2",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL661169"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"661176\",\"vnaam\":\"Koen\",\"anaam\":\"Geerts\",\"sGebDat\":\"15-02-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1251\"],\"orgStam3\":[\"1852\"],\"orgLMS3\":[\"BVBLSL, 07-07-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1251\",\"orgNaam\":\"BBC Geel\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-07-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1251\",\"orgNaam\":\"BBC Geel\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"21-08-2013\",\"datTotM\":\"06-07-2017\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0498/35.46.30\",\"email\":\"koen.geerts2@telenet.be\",\"key\":\"1BVBL661169\",\"type\":1,\"guid\":\"BVBL661169\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:43 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0d944c0b-fd6b-4cab-8ace-443a1b2b29a2",
+  "persistent" : true,
+  "insertionIndex" : 3227
+}

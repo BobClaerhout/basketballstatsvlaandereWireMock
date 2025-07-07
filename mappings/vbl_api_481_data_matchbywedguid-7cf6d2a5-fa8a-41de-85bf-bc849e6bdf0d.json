@@ -1,0 +1,33 @@
+{
+  "id" : "7cf6d2a5-fa8a-41de-85bf-bc849e6bdf0d",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1642HHE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1642HHE01\",\"teamThuisGUID\":\"BVBL1447J16  2\",\"teamThuisNaam\":\"Hageland United J16 B\",\"teamThuisKleur\":null,\"teamUitGUID\":\"BVBL1053J16  2\",\"teamUitNaam\":\"2B|SAFE Tienen J16 B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"27-04-2025\",\"jsDTCode\":1745746200000,\"accommGUID\":\"BVBL500419\",\"accommodatieDoc\":{\"naam\":\"Sport'o'droom\",\"adres\":{\"straat\":\"Kerkomsesteenweg\",\"huisNr\":\"49\",\"huisNrToev\":null,\"postcode\":\"3370\",\"plaats\":\"Boutersem\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL500419\",\"type\":5,\"guid\":\"BVBL500419\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1642H\",\"pouleNaam\":\"U16 Niveau 4 R2 H\",\"gespeeld\":\"G\",\"uitslag\":\" 63- 60\",\"beginTijd\":\"09.30\",\"wedOff\":[\"Bregt Janssens\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"27-04-2025 11:25\",\"key\":\"4BVBL24259170INJ1642HHE\",\"type\":4,\"guid\":\"BVBL24259170INJ1642HHE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7cf6d2a5-fa8a-41de-85bf-bc849e6bdf0d",
+  "persistent" : true,
+  "insertionIndex" : 5931
+}

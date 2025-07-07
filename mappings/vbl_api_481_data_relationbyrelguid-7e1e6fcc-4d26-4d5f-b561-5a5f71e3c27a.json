@@ -1,0 +1,38 @@
+{
+  "id" : "7e1e6fcc-4d26-4d5f-b561-5a5f71e3c27a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL738048"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"738048\",\"vnaam\":\"Sven\",\"anaam\":\"Goetkint\",\"sGebDat\":\"09-08-1979\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1437\"],\"orgStam3\":[\"5005\"],\"orgLMS3\":[\"BVBLAL, 19-09-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"19-09-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0497101601\",\"email\":\"sven.goetkint@vub.be\",\"key\":\"1BVBL738048\",\"type\":1,\"guid\":\"BVBL738048\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7e1e6fcc-4d26-4d5f-b561-5a5f71e3c27a",
+  "persistent" : true,
+  "insertionIndex" : 2856
+}

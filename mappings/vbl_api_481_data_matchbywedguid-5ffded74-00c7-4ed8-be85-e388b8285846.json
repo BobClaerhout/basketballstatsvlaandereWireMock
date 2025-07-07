@@ -1,0 +1,33 @@
+{
+  "id" : "5ffded74-00c7-4ed8-be85-e388b8285846",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BMN"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BMN18\",\"teamThuisGUID\":\"BVBL1173HSE  2\",\"teamThuisNaam\":\"Basket Willebroek HSE B\",\"teamThuisKleur\":\"#000000\",\"teamUitGUID\":\"BVBL1188HSE  2\",\"teamUitNaam\":\"Nieuw Brabo Antwerpen HSE B\",\"teamUitKleur\":\"#0000ff\",\"datumString\":\"27-03-2025\",\"jsDTCode\":1743107400000,\"accommGUID\":\"BVBL660086\",\"accommodatieDoc\":{\"naam\":\"Huis van de Vrije Tijd\",\"adres\":{\"straat\":\"Stadionlaan\",\"huisNr\":\"2\",\"huisNrToev\":null,\"postcode\":\"2830\",\"plaats\":\"Willebroek\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL660086\",\"type\":5,\"guid\":\"BVBL660086\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 88- 54\",\"beginTijd\":\"20.30\",\"wedOff\":[\"Bert Vermeiren\",\"Philippe Smetcoren\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"27-03-2025 22:13\",\"key\":\"4BVBL24259110ANHSE21BMN\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BMN\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5ffded74-00c7-4ed8-be85-e388b8285846",
+  "persistent" : true,
+  "insertionIndex" : 1386
+}

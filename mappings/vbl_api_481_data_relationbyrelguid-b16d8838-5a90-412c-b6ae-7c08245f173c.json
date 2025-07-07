@@ -1,0 +1,41 @@
+{
+  "id" : "b16d8838-5a90-412c-b6ae-7c08245f173c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL613090"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"613090\",\"vnaam\":\"Marnick\",\"anaam\":\"Verding\",\"sGebDat\":\"16-07-1998\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0716\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1190\"],\"orgStam3\":[\"1485\"],\"orgLMS3\":[\"BVBLSL, 01-07-2015\"],\"lms\":[{\"orgGuid\":\"BVBL1190\",\"orgNaam\":\"Bilzerse BC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2015\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1087\",\"orgNaam\":\"Hasselt BT\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"30-09-2004\",\"datTotM\":\"30-06-2007\",\"commStatus\":null},{\"orgGuid\":\"BVBL1267\",\"orgNaam\":\"Stevoort BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2007\",\"datTotM\":\"03-09-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1160\",\"orgNaam\":\"Alken BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"04-09-2008\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1116\",\"orgNaam\":\"B.C. Gems Diepenbeek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"31-08-2009\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1190\",\"orgNaam\":\"Bilzerse BC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2011\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2015\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"03-09-2019\",\"sKMDatEind\":\"03-09-2019\"}],\"teams\":[{\"teamGuid\":\"BVBL1190G14  1\",\"naam\":\"Bilzerse BC G14 A\",\"info\":\"Coach\",\"speelNivo\":721440},{\"teamGuid\":\"BVBL1190M14  1\",\"naam\":\"Bilzerse BC M14 A\",\"info\":\"Coach\",\"speelNivo\":721430},{\"teamGuid\":\"BVBL1190J16  2\",\"naam\":\"Bilzerse BC J16 B\",\"info\":\"Coach\",\"speelNivo\":681640}],\"macthesAccepted\":null,\"telefoon\":\"+32493849262\",\"email\":\"marnick.verding@gmail.com\",\"key\":\"1BVBL613090\",\"type\":1,\"guid\":\"BVBL613090\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:33 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b16d8838-5a90-412c-b6ae-7c08245f173c",
+  "persistent" : true,
+  "scenarioName" : "scenario-232-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-232-VBL_API_481-data-RelationByrelGuid-3",
+  "newScenarioState" : "scenario-232-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 2052
+}

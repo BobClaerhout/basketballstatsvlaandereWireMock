@@ -1,0 +1,40 @@
+{
+  "id" : "7aae1a04-75e6-4bef-9e4a-600dbeb8dbe5",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL46122"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"234216\",\"vnaam\":\"Francis\",\"anaam\":\"Kouemou\",\"sGebDat\":\"10-03-1972\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0610\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1185\"],\"orgStam3\":[\"1476\"],\"orgLMS3\":[\"BVBLSL, 01-07-2012\"],\"lms\":[{\"orgGuid\":\"BVBL1185\",\"orgNaam\":\"BBC Alsemberg\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1050\",\"orgNaam\":\"Strombeek BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"30-03-1998\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1182\",\"orgNaam\":\"BC Kraainem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1299\",\"orgNaam\":\"BC Streek Inn Vilvoorde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2007\",\"commStatus\":null},{\"orgGuid\":\"BVBL1050\",\"orgNaam\":\"Strombeek BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2007\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1299\",\"orgNaam\":\"BC Streek Inn Vilvoorde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1050\",\"orgNaam\":\"Strombeek BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2011\",\"datTotM\":\"30-06-2012\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-07-2007\",\"sKMDatEind\":\"01-07-2007\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0473/340960\",\"email\":\"franciskouemou@hotmail.com\",\"key\":\"1BVBL46122\",\"type\":1,\"guid\":\"BVBL46122\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7aae1a04-75e6-4bef-9e4a-600dbeb8dbe5",
+  "persistent" : true,
+  "scenarioName" : "scenario-148-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-148-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 599
+}

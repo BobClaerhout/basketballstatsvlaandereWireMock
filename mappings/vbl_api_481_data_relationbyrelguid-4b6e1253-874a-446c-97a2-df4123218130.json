@@ -1,0 +1,38 @@
+{
+  "id" : "4b6e1253-874a-446c-97a2-df4123218130",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL214080"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"195054\",\"vnaam\":\"Sofie\",\"anaam\":\"Vanden Broeck\",\"sGebDat\":\"18-05-1978\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1255\"],\"orgStam3\":[\"1888\"],\"orgLMS3\":[\"BVBLAL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1255\",\"orgNaam\":\"GSG Aarschot\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1375\",\"orgNaam\":\"Titans Basketball Keerbergen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"12-09-1995\",\"datTotM\":\"01-07-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1375\",\"orgNaam\":\"Titans Basketball Keerbergen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"17-11-1999\",\"datTotM\":\"30-06-2022\",\"commStatus\":null},{\"orgGuid\":\"BVBL1375\",\"orgNaam\":\"Titans Basketball Keerbergen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-2005\",\"sKMDatEind\":\"01-01-2005\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1255M14  1\",\"naam\":\"GSG Aarschot M14 A\",\"info\":\"Coach\",\"speelNivo\":721430}],\"macthesAccepted\":null,\"telefoon\":\"046965897\",\"email\":\"secretaris@gsga.be\",\"key\":\"1BVBL214080\",\"type\":1,\"guid\":\"BVBL214080\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:57 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "4b6e1253-874a-446c-97a2-df4123218130",
+  "persistent" : true,
+  "insertionIndex" : 2786
+}

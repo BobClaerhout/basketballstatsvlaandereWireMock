@@ -1,0 +1,40 @@
+{
+  "id" : "50034b9e-468c-45f9-ac77-59b060d0c704",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL200356"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"36539\",\"vnaam\":\"Kevin\",\"anaam\":\"De Groof\",\"sGebDat\":\"06-03-1981\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0603\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1271\"],\"orgStam3\":[\"2002\"],\"orgLMS3\":[\"BVBLSL, 01-07-2018\"],\"lms\":[{\"orgGuid\":\"BVBL1271\",\"orgNaam\":\"BBC Lyra Nila Nijlen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1195\",\"orgNaam\":\"Guco Lier\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"18-11-1992\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1271\",\"orgNaam\":\"BBC Lyra Nila Nijlen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"30-06-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1231\",\"orgNaam\":\"BBC Berlaar\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1997\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1324\",\"orgNaam\":\"Spartacus SCK Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1011\",\"orgNaam\":\"BBC Lier\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2000\",\"datTotM\":\"30-06-2001\",\"commStatus\":null},{\"orgGuid\":\"BVBL1077\",\"orgNaam\":\"Eligio BBC Deurne\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2001\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1012\",\"orgNaam\":\"Sikkens Rubo Niel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1153\",\"orgNaam\":\"Jong Edegem BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1231\",\"orgNaam\":\"BBC Berlaar\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"12-09-2012\",\"datTotM\":\"30-06-2015\",\"commStatus\":null},{\"orgGuid\":\"BVBL1354\",\"orgNaam\":\"BBC Musketiers Wommelgem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2015\",\"datTotM\":\"30-06-2018\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0496/ 43 05 63\",\"email\":\"kevin.de.groof@hotmail.be\",\"key\":\"1BVBL200356\",\"type\":1,\"guid\":\"BVBL200356\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:14 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "50034b9e-468c-45f9-ac77-59b060d0c704",
+  "persistent" : true,
+  "scenarioName" : "scenario-125-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-125-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 472
+}

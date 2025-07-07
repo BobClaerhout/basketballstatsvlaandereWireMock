@@ -1,0 +1,41 @@
+{
+  "id" : "74d182eb-042e-4363-aef4-116cc41b1cf7",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL643234"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"643238\",\"vnaam\":\"Evgeny\",\"anaam\":\"Sankin\",\"sGebDat\":\"21-08-1995\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0821\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1092\"],\"orgStam3\":[\"978\"],\"orgLMS3\":[\"BVBLSL, 27-01-2010\"],\"lms\":[{\"orgGuid\":\"BVBL1092\",\"orgNaam\":\"Basket Malle\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"27-01-2010\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0471/22 62 89\",\"email\":\"evgeny.sankin@gmail.com\",\"key\":\"1BVBL643234\",\"type\":1,\"guid\":\"BVBL643234\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "74d182eb-042e-4363-aef4-116cc41b1cf7",
+  "persistent" : true,
+  "scenarioName" : "scenario-140-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-140-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 773
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "c69b1e64-bb18-43ba-8281-a040aad4b412",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1642OGA"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1642OGA13\",\"teamThuisGUID\":\"BVBL1053J16  3\",\"teamThuisNaam\":\"2B|SAFE Tienen J16 C\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1217J16  2\",\"teamUitNaam\":\"Hades Kiewit BBC J16 B\",\"teamUitKleur\":\"#00ff00\",\"datumString\":\"09-02-2025\",\"jsDTCode\":1739100600000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1642O\",\"pouleNaam\":\"U16 Niveau 4 R2 O\",\"gespeeld\":\"G\",\"uitslag\":\" 43- 72\",\"beginTijd\":\"11.30\",\"wedOff\":[\"Inge Kenis\",\"Olivier Berode\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"09-02-2025 13:21\",\"key\":\"4BVBL24259170INJ1642OGA\",\"type\":4,\"guid\":\"BVBL24259170INJ1642OGA\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c69b1e64-bb18-43ba-8281-a040aad4b412",
+  "persistent" : true,
+  "insertionIndex" : 5811
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "04532ebc-9a93-47e7-9037-bdc991fe7dcf",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : ""
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:28 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "04532ebc-9a93-47e7-9037-bdc991fe7dcf",
+  "persistent" : true,
+  "scenarioName" : "scenario-150-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-150-VBL_API_481-data-RelationByrelGuid-4",
+  "newScenarioState" : "scenario-150-VBL_API_481-data-RelationByrelGuid-5",
+  "insertionIndex" : 2223
+}

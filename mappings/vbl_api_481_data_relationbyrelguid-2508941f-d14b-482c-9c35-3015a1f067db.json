@@ -1,0 +1,38 @@
+{
+  "id" : "2508941f-d14b-482c-9c35-3015a1f067db",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24646"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"203119\",\"vnaam\":\"Milan\",\"anaam\":\"Boeykens\",\"sGebDat\":\"19-07-1989\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1959\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1257\"],\"orgStam3\":[\"1896\"],\"orgLMS3\":[\"BVBLSL, 01-07-2020\"],\"lms\":[{\"orgGuid\":\"BVBL1257\",\"orgNaam\":\"BC Grimbergen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1047\",\"orgNaam\":\"Koninklijke BBC Scheldejeugd Temse\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"11-08-2015\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1023\",\"orgNaam\":\"BBC Willebroek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"12-12-1995\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1139\",\"orgNaam\":\"Aartselaar BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1133\",\"orgNaam\":\"Sint Jan Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1309\",\"orgNaam\":\"Kangoeroes Basket Mechelen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2006\",\"datTotM\":\"30-06-2007\",\"commStatus\":null},{\"orgGuid\":\"BVBL1402\",\"orgNaam\":\"Vriendenhof Walem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2007\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1380\",\"orgNaam\":\"Edegemse Basketbalclub\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1107\",\"orgNaam\":\"Basket Club Groot Dilbeek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2010\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1321\",\"orgNaam\":\"BBC Coveco Niel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2011\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1291\",\"orgNaam\":\"BC Opwijk\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"30-06-2015\",\"commStatus\":null},{\"orgGuid\":\"BVBL1306\",\"orgNaam\":\"Basket Stabroek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"30-06-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1389\",\"orgNaam\":\"Bazel Sobabee@Den Dulpop\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1192\",\"orgNaam\":\"Soba Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2020\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-09-2013\",\"sKMDatEind\":\"01-09-2013\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0486/947902\",\"email\":\"milan.boeykens@hotmail.com\",\"key\":\"1BVBL24646\",\"type\":1,\"guid\":\"BVBL24646\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2508941f-d14b-482c-9c35-3015a1f067db",
+  "persistent" : true,
+  "insertionIndex" : 2881
+}

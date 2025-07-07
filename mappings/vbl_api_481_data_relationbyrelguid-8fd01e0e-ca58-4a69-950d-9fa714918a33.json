@@ -1,0 +1,40 @@
+{
+  "id" : "8fd01e0e-ca58-4a69-950d-9fa714918a33",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL632062"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"632065\",\"vnaam\":\"Jo\",\"anaam\":\"Van den Bruele\",\"sGebDat\":\"09-07-1970\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"3078\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1416\"],\"orgStam3\":[\"2598\"],\"orgLMS3\":[\"BVBLSL, 01-07-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1416\",\"orgNaam\":\"KYD Kortenberg Young Devils\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1416\",\"orgNaam\":\"KYD Kortenberg Young Devils\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"02-07-2008\",\"datTotM\":\"30-06-2017\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0495/03 91 49\",\"email\":\"jo@anjajo.be\",\"key\":\"1BVBL632062\",\"type\":1,\"guid\":\"BVBL632062\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "8fd01e0e-ca58-4a69-950d-9fa714918a33",
+  "persistent" : true,
+  "scenarioName" : "scenario-241-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-241-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 1606
+}

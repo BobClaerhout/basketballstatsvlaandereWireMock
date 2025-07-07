@@ -1,0 +1,33 @@
+{
+  "id" : "488ac65b-e9b6-49bd-b9ba-659269660d67",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE91RFG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE91RFG08\",\"teamThuisGUID\":\"BVBL1424HSE  3\",\"teamThuisNaam\":\"Boortmeerbeek & Berg Bulldogs HSE C\",\"teamThuisKleur\":\"#000080\",\"teamUitGUID\":\"BVBL1053HSE  3\",\"teamUitNaam\":\"2B|SAFE Tienen HSE R\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"09-11-2024\",\"jsDTCode\":1731186000000,\"accommGUID\":\"BVBL100400\",\"accommodatieDoc\":{\"naam\":\"Sporthal Boortmeerbeek\",\"adres\":{\"straat\":\"Sportveldweg\",\"huisNr\":\"6\",\"huisNrToev\":null,\"postcode\":\"3190\",\"plaats\":\"Boortmeerbeek\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100400\",\"type\":5,\"guid\":\"BVBL100400\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE91R\",\"pouleNaam\":\"Recreatie Heren Vlaams-Brabant\",\"gespeeld\":\"G\",\"uitslag\":\" 20-  0  BFOR\",\"beginTijd\":\"21.00\",\"wedOff\":[\"Joeri Ceulemans\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"N\",\"maxSpelersAndereCat\":12,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"07-11-2024 13:24\",\"key\":\"4BVBL24259140VBHSE91RFG\",\"type\":4,\"guid\":\"BVBL24259140VBHSE91RFG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:26 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "488ac65b-e9b6-49bd-b9ba-659269660d67",
+  "persistent" : true,
+  "insertionIndex" : 5680
+}

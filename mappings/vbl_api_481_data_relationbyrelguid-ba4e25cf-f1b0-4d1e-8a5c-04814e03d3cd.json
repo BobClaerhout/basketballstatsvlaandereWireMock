@@ -1,0 +1,38 @@
+{
+  "id" : "ba4e25cf-f1b0-4d1e-8a5c-04814e03d3cd",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL193456"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"79504\",\"vnaam\":\"Henri\",\"anaam\":\"Jaeken\",\"sGebDat\":\"06-07-1951\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0706\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1379\"],\"orgStam3\":[\"2498\"],\"orgLMS3\":[\"BVBLSL, 19-09-2005\"],\"lms\":[{\"orgGuid\":\"BVBL1379\",\"orgNaam\":\"BBC As\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"19-09-2005\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1305\",\"orgNaam\":\"BBC Houthalen 84\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"26-03-1993\",\"datTotM\":\"30-06-2005\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"089/38.38.35\",\"email\":\"henri.jaeken@telenet.be\",\"key\":\"1BVBL193456\",\"type\":1,\"guid\":\"BVBL193456\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:49 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ba4e25cf-f1b0-4d1e-8a5c-04814e03d3cd",
+  "persistent" : true,
+  "insertionIndex" : 3033
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "623137a8-eea8-4086-ade0-1a81eaa5a38a",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BFB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BFB22\",\"teamThuisGUID\":\"BVBL1006HSE  2\",\"teamThuisNaam\":\"Mercurius BBC Berchem HSE B\",\"teamThuisKleur\":\"#800080\",\"teamUitGUID\":\"BVBL1434HSE  1\",\"teamUitNaam\":\"Willibies Antwerpen HSE A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"16-03-2025\",\"jsDTCode\":1742145300000,\"accommGUID\":\"BVBL500230\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Fort VIII\",\"adres\":{\"straat\":\"Hoofdfrontweg\",\"huisNr\":\"9\",\"huisNrToev\":null,\"postcode\":\"2660\",\"plaats\":\"Hoboken\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL500230\",\"type\":5,\"guid\":\"BVBL500230\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 64- 66\",\"beginTijd\":\"17.15\",\"wedOff\":[\"Guy Minnekens\",\"Lukas Pieters\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"16-03-2025 19:02\",\"key\":\"4BVBL24259110ANHSE21BFB\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BFB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "623137a8-eea8-4086-ade0-1a81eaa5a38a",
+  "persistent" : true,
+  "insertionIndex" : 1378
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "3080fc25-853c-4695-a14f-c9ce2550bdca",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL156147"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"193256\",\"vnaam\":\"Ewaut\",\"anaam\":\"Kissel\",\"sGebDat\":\"01-12-1987\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLAL, 24-09-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"24-09-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1232\",\"orgNaam\":\"BC Asse-Ternat\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"29-08-1995\",\"datTotM\":\"30-06-2007\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL156147\",\"type\":1,\"guid\":\"BVBL156147\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "3080fc25-853c-4695-a14f-c9ce2550bdca",
+  "persistent" : true,
+  "insertionIndex" : 2827
+}

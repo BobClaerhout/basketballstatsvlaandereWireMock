@@ -1,0 +1,33 @@
+{
+  "id" : "0c2376ed-2ccb-48ce-b95b-6b2951450e54",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140ING08PE7BJ"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING08PE7BJ01\",\"teamThuisGUID\":\"BVBL1053G08  2\",\"teamThuisNaam\":\"2B|SAFE Tienen G08 B\",\"teamThuisKleur\":null,\"teamUitGUID\":\"BVBL1255G08  2\",\"teamUitNaam\":\"GSG Aarschot G08 B\",\"teamUitKleur\":null,\"datumString\":\"04-01-2025\",\"jsDTCode\":1735981800000,\"accommGUID\":\"BVBL100137\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 2\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100137\",\"type\":5,\"guid\":\"BVBL100137\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140ING08PE7\",\"pouleNaam\":\"Vlaams-Brabant peanuts event 10 TIENEN\",\"gespeeld\":\"G\",\"uitslag\":\"  1-  1\",\"beginTijd\":\"09.10\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":0,\"duurPeriode\":0,\"duurTO\":0,\"aantTO\":2,\"maxAantFoutenPeriode\":0,\"aantSpelerOpVeld\":0,\"scores\":\"123\",\"aantOfficials\":0,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":null,\"sDatMut\":\"04-01-2025 11:38\",\"key\":\"4BVBL24259140ING08PE7BJ\",\"type\":4,\"guid\":\"BVBL24259140ING08PE7BJ\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:23 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0c2376ed-2ccb-48ce-b95b-6b2951450e54",
+  "persistent" : true,
+  "insertionIndex" : 5749
+}

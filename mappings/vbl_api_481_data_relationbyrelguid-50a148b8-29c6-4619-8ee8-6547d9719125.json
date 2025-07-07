@@ -1,0 +1,41 @@
+{
+  "id" : "50a148b8-29c6-4619-8ee8-6547d9719125",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL48373"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"3948\",\"vnaam\":\"Eddy\",\"anaam\":\"Backeljauw\",\"sGebDat\":\"07-04-1959\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLAL, 01-07-1990\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-1990\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0495284627\",\"email\":\"eddy.backeljauw@telenet.be\",\"key\":\"1BVBL48373\",\"type\":1,\"guid\":\"BVBL48373\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:16 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "50a148b8-29c6-4619-8ee8-6547d9719125",
+  "persistent" : true,
+  "scenarioName" : "scenario-172-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-172-VBL_API_481-data-RelationByrelGuid-6",
+  "newScenarioState" : "scenario-172-VBL_API_481-data-RelationByrelGuid-7",
+  "insertionIndex" : 2495
+}

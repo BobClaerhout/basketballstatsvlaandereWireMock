@@ -1,0 +1,36 @@
+{
+  "id" : "e67f2755-2d56-4b91-826b-45dd7a72cf94",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE91RGD"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE91RGD04\",\"teamThuisGUID\":\"BVBL1053HSE  3\",\"teamThuisNaam\":\"2B|SAFE Tienen HSE R\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1299HSE  2\",\"teamUitNaam\":\"BC Streek Inn Vilvoorde HSE R\",\"teamUitKleur\":null,\"datumString\":\"28-09-2024\",\"jsDTCode\":1727541000000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE91R\",\"pouleNaam\":\"Recreatie Heren Vlaams-Brabant\",\"gespeeld\":\"G\",\"uitslag\":\" 99- 42\",\"beginTijd\":\"16.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"N\",\"maxSpelersAndereCat\":12,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"28-09-2024 18:03\",\"key\":\"4BVBL24259140VBHSE91RGD\",\"type\":4,\"guid\":\"BVBL24259140VBHSE91RGD\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:28 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e67f2755-2d56-4b91-826b-45dd7a72cf94",
+  "persistent" : true,
+  "scenarioName" : "scenario-478-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-478-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 5622
+}

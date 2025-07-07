@@ -1,0 +1,31 @@
+{
+  "id" : "da278d2b-f065-48ab-88ea-2abfda82bcc1",
+  "name" : "vbl_api_481_data_dwfvgngbywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfVgngByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"Basic NTdmOTg2NTgtOTMxMy00ODhkLTgyZjctMDZiOWJhNmJlNjliOnB3YTp1NjQ=\",\"WQVer\":\"v.5b\",\"WedGUID\":\"BVBL24259140ING08PE7AE\",\"CRUD\":\"R\",\"RelNr\":\"v.5b\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"userList\":\"\",\"GebNis\":[],\"Key\":\"10BVBL24259140ING08PE7AE\",\"Type\":10,\"GUID\":\"BVBL24259140ING08PE7AE\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:49:50 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "da278d2b-f065-48ab-88ea-2abfda82bcc1",
+  "persistent" : true,
+  "insertionIndex" : 4199
+}

@@ -1,0 +1,31 @@
+{
+  "id" : "bf40a0fa-c85b-4a04-a43c-ad4c46e4b3f6",
+  "name" : "vbl_api_481_data_dwfoffibywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfOffiByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"na\",\"WQVer\":\"ddc1.1\",\"WedGUID\":\"BVBL24259100LAHSE21CJG\",\"CRUD\":\"R\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"Offs\":[{\"RelGUID\":\"BVBL239259\",\"AccountInfo\":\"idwin.delahaut@telenet.be\",\"RelNr\":\"\",\"Naam\":\"Yannick Dufromont\",\"Functie\":\"1e\",\"Opmerking\":null,\"Vergoeding\":\"30.00\",\"Reiskosten\":\"52.00\"},{\"RelGUID\":\"BVBL642478\",\"AccountInfo\":\"idwin.delahaut@telenet.be\",\"RelNr\":\"\",\"Naam\":\"Michiel Houben\",\"Functie\":\"2e\",\"Opmerking\":null,\"Vergoeding\":\"30.00\",\"Reiskosten\":\"81.00\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"3e\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":\"BVBL48373\",\"AccountInfo\":\"eddy.backeljauw@telenet.be\",\"RelNr\":null,\"Naam\":\"Eddy Backeljauw\",\"Functie\":\"Score\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL133931\",\"AccountInfo\":\"idwin.delahaut@telenet.be\",\"RelNr\":null,\"Naam\":\"Idwin Delahaut\",\"Functie\":\"Time\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL652409\",\"AccountInfo\":\"idwin.delahaut@telenet.be\",\"RelNr\":null,\"Naam\":\"Marleen Clerinx\",\"Functie\":\"24sec\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Comm\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null}],\"Key\":\"9BVBL24259100LAHSE21CJG\",\"Type\":9,\"GUID\":\"BVBL24259100LAHSE21CJG\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:33 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "bf40a0fa-c85b-4a04-a43c-ad4c46e4b3f6",
+  "persistent" : true,
+  "insertionIndex" : 3596
+}

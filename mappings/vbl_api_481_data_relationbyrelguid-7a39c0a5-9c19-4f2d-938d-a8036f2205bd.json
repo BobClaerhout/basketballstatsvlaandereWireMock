@@ -1,0 +1,38 @@
+{
+  "id" : "7a39c0a5-9c19-4f2d-938d-a8036f2205bd",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL666700"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"666707\",\"vnaam\":\"Yarne\",\"anaam\":\"Zwakhoven\",\"sGebDat\":\"19-10-2007\",\"mvo\":\"M\",\"cat\":\"J18\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1255\"],\"orgStam3\":[\"1888\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1255\",\"orgNaam\":\"GSG Aarschot\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"29-07-2014\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1255J18  2\",\"naam\":\"GSG Aarschot J18 B\",\"info\":\"Speler\",\"speelNivo\":641830}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL666700\",\"type\":1,\"guid\":\"BVBL666700\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7a39c0a5-9c19-4f2d-938d-a8036f2205bd",
+  "persistent" : true,
+  "insertionIndex" : 3085
+}

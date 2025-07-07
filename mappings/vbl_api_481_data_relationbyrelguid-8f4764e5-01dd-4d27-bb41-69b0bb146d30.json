@@ -1,0 +1,38 @@
+{
+  "id" : "8f4764e5-01dd-4d27-bb41-69b0bb146d30",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL756076"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"756076\",\"vnaam\":\"Cherazad\",\"anaam\":\"El Karaoui\",\"sGebDat\":\"09-10-2006\",\"mvo\":\"V\",\"cat\":\"M19\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1559\"],\"orgStam3\":[\"5065\"],\"orgLMS3\":[\"BVBLSL, 20-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1559\",\"orgNaam\":\"BC Polaris Brussel\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"20-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL756076\",\"type\":1,\"guid\":\"BVBL756076\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "8f4764e5-01dd-4d27-bb41-69b0bb146d30",
+  "persistent" : true,
+  "insertionIndex" : 3067
+}

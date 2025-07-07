@@ -1,0 +1,38 @@
+{
+  "id" : "55d86358-d72a-4a0e-b296-fd6c9137bdfe",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL701018"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"701018\",\"vnaam\":\"Daan\",\"anaam\":\"Van de Velde\",\"sGebDat\":\"28-05-2010\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":\"7466\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1142\"],\"orgStam3\":[\"1278\"],\"orgLMS3\":[\"BVBLSL, 07-09-2015\"],\"lms\":[{\"orgGuid\":\"BVBL1142\",\"orgNaam\":\"KBBC Sparta Laarne\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-09-2015\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1142J16  2\",\"naam\":\"KBBC Sparta Laarne J16 B\",\"info\":\"Speler\",\"speelNivo\":681640}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"daanvandevelde2010@gmail.com\",\"key\":\"1BVBL701018\",\"type\":1,\"guid\":\"BVBL701018\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "55d86358-d72a-4a0e-b296-fd6c9137bdfe",
+  "persistent" : true,
+  "insertionIndex" : 2936
+}

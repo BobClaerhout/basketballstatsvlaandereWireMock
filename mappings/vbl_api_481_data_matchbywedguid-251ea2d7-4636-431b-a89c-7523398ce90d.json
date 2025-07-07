@@ -1,0 +1,36 @@
+{
+  "id" : "251ea2d7-4636-431b-a89c-7523398ce90d",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1041GBA"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1041GBA03\",\"teamThuisGUID\":\"BVBL1053G10  2\",\"teamThuisNaam\":\"2B|SAFE Tienen G10 B\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1049G10  1\",\"teamUitNaam\":\"Orly Hasselt G10 A\",\"teamUitKleur\":\"#0000ff\",\"datumString\":\"21-09-2024\",\"jsDTCode\":1726929000000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1041G\",\"pouleNaam\":\"U10 Niveau 4 B17\",\"gespeeld\":\"G\",\"uitslag\":\"  1-  1\",\"beginTijd\":\"14.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":8,\"duurPeriode\":300,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":99,\"aantSpelerOpVeld\":4,\"scores\":\"12\",\"aantOfficials\":2,\"dwfPdf\":\"U10\",\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":0,\"minLeeftijd\":5,\"sMinGebDat\":\"20150101\",\"sMaxGebDat\":\"20181231\",\"speelNivo\":801040},\"sDatMut\":\"21-09-2024 15:58\",\"key\":\"4BVBL24259170ING1041GBA\",\"type\":4,\"guid\":\"BVBL24259170ING1041GBA\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:28 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "251ea2d7-4636-431b-a89c-7523398ce90d",
+  "persistent" : true,
+  "scenarioName" : "scenario-463-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-463-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 5608
+}

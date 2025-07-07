@@ -1,0 +1,38 @@
+{
+  "id" : "3b8afae5-98b2-449f-8a16-d2792cec99dd",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL29883"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"115553\",\"vnaam\":\"Roland\",\"anaam\":\"Picavet\",\"sGebDat\":\"01-03-1951\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0301\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1032\"],\"orgStam3\":[\"314\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1032\",\"orgNaam\":\"Black Devils Vorst\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1032\",\"orgNaam\":\"Black Devils Vorst\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1980\",\"datTotM\":\"30-06-1996\",\"commStatus\":null},{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1996\",\"datTotM\":\"30-06-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1032\",\"orgNaam\":\"Black Devils Vorst\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1997\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1040\",\"orgNaam\":\"Tigers Halle\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1070\",\"orgNaam\":\"Koninklijke BBC Wezen-Vrienden Geraardsbergen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0472/33 33 25\",\"email\":\"roland.picavet@gmail.com\",\"key\":\"1BVBL29883\",\"type\":1,\"guid\":\"BVBL29883\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "3b8afae5-98b2-449f-8a16-d2792cec99dd",
+  "persistent" : true,
+  "insertionIndex" : 573
+}

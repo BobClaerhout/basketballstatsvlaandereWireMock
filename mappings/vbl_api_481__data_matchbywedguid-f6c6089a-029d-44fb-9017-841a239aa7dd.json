@@ -1,0 +1,35 @@
+{
+  "id" : "f6c6089a-029d-44fb-9017-841a239aa7dd",
+  "name" : "vbl_api_481__data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481//data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BDH"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Mon, 07 Jul 2025 19:07:04 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f6c6089a-029d-44fb-9017-841a239aa7dd",
+  "persistent" : true,
+  "scenarioName" : "scenario-1-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "scenario-1-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 6524
+}

@@ -1,0 +1,40 @@
+{
+  "id" : "019f03e1-7964-4e75-9c62-4127e1e797c2",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL740017"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"740017\",\"vnaam\":\"Thijs\",\"anaam\":\"Hermans\",\"sGebDat\":\"29-03-2010\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLSL, 08-10-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"08-10-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1053J16  2\",\"naam\":\"2B|SAFE Tienen J16 B\",\"info\":\"Speler\",\"speelNivo\":681640}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"thijs@hermans.vlaanderen\",\"key\":\"1BVBL740017\",\"type\":1,\"guid\":\"BVBL740017\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:05 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "019f03e1-7964-4e75-9c62-4127e1e797c2",
+  "persistent" : true,
+  "scenarioName" : "scenario-234-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-234-VBL_API_481-data-RelationByrelGuid-18",
+  "insertionIndex" : 1581
+}

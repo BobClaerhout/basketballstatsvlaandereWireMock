@@ -1,0 +1,41 @@
+{
+  "id" : "59d87cc7-db25-489d-a82c-9d99b2c9a3f4",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL619350"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"619351\",\"vnaam\":\"Véronique\",\"anaam\":\"Sterkens\",\"sGebDat\":\"03-02-1974\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1181\"],\"orgStam3\":[\"1454\"],\"orgLMS3\":[\"BVBLAL, 20-10-2005\"],\"lms\":[{\"orgGuid\":\"BVBL1181\",\"orgNaam\":\"BBC Makeba Mariaburg Brasschaat\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"20-10-2005\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL619350\",\"type\":1,\"guid\":\"BVBL619350\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "59d87cc7-db25-489d-a82c-9d99b2c9a3f4",
+  "persistent" : true,
+  "scenarioName" : "scenario-103-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-103-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 639
+}

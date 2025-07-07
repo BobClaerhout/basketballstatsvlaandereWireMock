@@ -1,0 +1,36 @@
+{
+  "id" : "08064d34-bbc7-417a-ae3d-e7d47dfe4bb1",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1441GCE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1441GCE04\",\"teamThuisGUID\":\"BVBL1196G14  2\",\"teamThuisNaam\":\"Dynamo Bertem G14 B\",\"teamThuisKleur\":null,\"teamUitGUID\":\"BVBL1053G14  2\",\"teamUitNaam\":\"2B|SAFE Tienen G14 B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"28-09-2024\",\"jsDTCode\":1727535600000,\"accommGUID\":\"BVBL660056\",\"accommodatieDoc\":{\"naam\":\"Sportzaal Verona\",\"adres\":{\"straat\":\"Dorpstraat\",\"huisNr\":\"259\",\"huisNrToev\":null,\"postcode\":\"3061\",\"plaats\":\"Leefdaal\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660056\",\"type\":5,\"guid\":\"BVBL660056\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1441G\",\"pouleNaam\":\"U14 Niveau 4 B9\",\"gespeeld\":\"G\",\"uitslag\":\" 78- 29\",\"beginTijd\":\"15.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"N\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20141231\",\"speelNivo\":721440},\"sDatMut\":\"28-09-2024 16:35\",\"key\":\"4BVBL24259170ING1441GCE\",\"type\":4,\"guid\":\"BVBL24259170ING1441GCE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:28 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "08064d34-bbc7-417a-ae3d-e7d47dfe4bb1",
+  "persistent" : true,
+  "scenarioName" : "scenario-480-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-480-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 5624
+}

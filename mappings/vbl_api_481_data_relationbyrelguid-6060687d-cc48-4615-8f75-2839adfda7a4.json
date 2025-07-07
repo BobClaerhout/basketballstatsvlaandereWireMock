@@ -1,0 +1,38 @@
+{
+  "id" : "6060687d-cc48-4615-8f75-2839adfda7a4",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL737866"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"737866\",\"vnaam\":\"Anja\",\"anaam\":\"Delelie\",\"sGebDat\":\"17-08-1977\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1437\"],\"orgStam3\":[\"5005\"],\"orgLMS3\":[\"BVBLAL, 17-09-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"17-09-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL737866\",\"type\":1,\"guid\":\"BVBL737866\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "6060687d-cc48-4615-8f75-2839adfda7a4",
+  "persistent" : true,
+  "insertionIndex" : 2855
+}

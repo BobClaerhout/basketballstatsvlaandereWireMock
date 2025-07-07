@@ -1,0 +1,38 @@
+{
+  "id" : "1d823693-ce78-42b9-a228-41378a6d8357",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL632333"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"632336\",\"vnaam\":\"Herman\",\"anaam\":\"Raus\",\"sGebDat\":\"23-08-1953\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1322\"],\"orgStam3\":[\"2294\"],\"orgLMS3\":[\"BVBLAL, 13-09-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1322\",\"orgNaam\":\"Notre Dame Blue Tigers Leuven\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-09-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1442\",\"orgNaam\":\"Fenics Leuven BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-07-2008\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1308\",\"orgNaam\":\"Triton Leuven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"25-09-2010\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"30-06-2013\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL632333\",\"type\":1,\"guid\":\"BVBL632333\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "1d823693-ce78-42b9-a228-41378a6d8357",
+  "persistent" : true,
+  "insertionIndex" : 2905
+}

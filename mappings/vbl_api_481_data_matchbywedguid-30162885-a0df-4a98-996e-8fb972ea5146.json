@@ -1,0 +1,33 @@
+{
+  "id" : "30162885-a0df-4a98-996e-8fb972ea5146",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1642OAG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1642OAG06\",\"teamThuisGUID\":\"BVBL1217J16  2\",\"teamThuisNaam\":\"Hades Kiewit BBC J16 B\",\"teamThuisKleur\":\"#00ff00\",\"teamUitGUID\":\"BVBL1053J16  3\",\"teamUitNaam\":\"2B|SAFE Tienen J16 C\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"11-05-2025\",\"jsDTCode\":1746982800000,\"accommGUID\":\"BVBL100637\",\"accommodatieDoc\":{\"naam\":\"Kiewit\",\"adres\":{\"straat\":\"Tulpinstraat\",\"huisNr\":\"40\",\"huisNrToev\":null,\"postcode\":\"3500\",\"plaats\":\"Hasselt\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100637\",\"type\":5,\"guid\":\"BVBL100637\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1642O\",\"pouleNaam\":\"U16 Niveau 4 R2 O\",\"gespeeld\":\"G\",\"uitslag\":\" 54- 57\",\"beginTijd\":\"17.00\",\"wedOff\":[\"Eddy Winters\",\"Jozef Maes\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"11-05-2025 19:12\",\"key\":\"4BVBL24259170INJ1642OAG\",\"type\":4,\"guid\":\"BVBL24259170INJ1642OAG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "30162885-a0df-4a98-996e-8fb972ea5146",
+  "persistent" : true,
+  "insertionIndex" : 5954
+}

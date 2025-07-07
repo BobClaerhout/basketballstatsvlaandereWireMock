@@ -1,0 +1,41 @@
+{
+  "id" : "fd85d423-6514-48ed-a094-ffd9d4f2cbd3",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL758913"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"758913\",\"vnaam\":\"Mustafa\",\"anaam\":\"MÜEZZINOGLU\",\"sGebDat\":\"27-06-1977\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"6878\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1406\"],\"orgStam3\":[\"2580\"],\"orgLMS3\":[\"BVBLSL, 31-10-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1406\",\"orgNaam\":\"Dino Brussels\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"31-10-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0490219326\",\"email\":\"mustafamuezzinoglu@gmail.com\",\"key\":\"1BVBL758913\",\"type\":1,\"guid\":\"BVBL758913\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "fd85d423-6514-48ed-a094-ffd9d4f2cbd3",
+  "persistent" : true,
+  "scenarioName" : "scenario-28-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-28-VBL_API_481-data-RelationByrelGuid-4",
+  "newScenarioState" : "scenario-28-VBL_API_481-data-RelationByrelGuid-5",
+  "insertionIndex" : 1642
+}

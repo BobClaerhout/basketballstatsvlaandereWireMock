@@ -1,0 +1,33 @@
+{
+  "id" : "f621d26c-b2e9-4cf9-8d31-a9449cfc5735",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259100LAHSE21CGA"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"LAHSE21CGA23\",\"teamThuisGUID\":\"BVBL1053HSE  1\",\"teamThuisNaam\":\"2B|SAFE Tienen HSE A\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1309HSE  2\",\"teamUitNaam\":\"Kangoeroes Basket Mechelen HSE B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"05-04-2025\",\"jsDTCode\":1743885000000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259100LAHSE21C\",\"pouleNaam\":\"2e Landelijke Heren B \",\"gespeeld\":\"G\",\"uitslag\":\"108- 64\",\"beginTijd\":\"20.30\",\"wedOff\":[\"Karl Decambray\",\"Salih Cakmak\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":520},\"sDatMut\":\"05-04-2025 21:59\",\"key\":\"4BVBL24259100LAHSE21CGA\",\"type\":4,\"guid\":\"BVBL24259100LAHSE21CGA\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f621d26c-b2e9-4cf9-8d31-a9449cfc5735",
+  "persistent" : true,
+  "insertionIndex" : 5903
+}

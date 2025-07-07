@@ -1,0 +1,38 @@
+{
+  "id" : "96f501a7-ade2-4893-a344-88ebc341b9e5",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL635248"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"635251\",\"vnaam\":\"Hetty\",\"anaam\":\"Hofman\",\"sGebDat\":\"17-02-1977\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1309\"],\"orgStam3\":[\"2238\"],\"orgLMS3\":[\"BVBLSL, 01-07-2018\"],\"lms\":[{\"orgGuid\":\"BVBL1309\",\"orgNaam\":\"Kangoeroes Basket Mechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1038\",\"orgNaam\":\"Pitzemburg Mechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"16-10-2008\",\"datTotM\":\"30-06-2018\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0475/92.75.39\",\"email\":\"hetty.hofman@kangoeroesbasket.be\",\"key\":\"1BVBL635248\",\"type\":1,\"guid\":\"BVBL635248\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "96f501a7-ade2-4893-a344-88ebc341b9e5",
+  "persistent" : true,
+  "insertionIndex" : 2751
+}

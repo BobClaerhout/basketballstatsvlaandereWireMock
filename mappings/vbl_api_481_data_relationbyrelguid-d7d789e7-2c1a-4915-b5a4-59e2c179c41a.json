@@ -1,0 +1,41 @@
+{
+  "id" : "d7d789e7-2c1a-4915-b5a4-59e2c179c41a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL104421"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"138089\",\"vnaam\":\"Luc\",\"anaam\":\"Temmerman\",\"sGebDat\":\"01-06-1954\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0601\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1173\"],\"orgStam3\":[\"1422\"],\"orgLMS3\":[\"BVBLSL, 14-12-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1173\",\"orgNaam\":\"Basket Willebroek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"14-12-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1139\",\"orgNaam\":\"Aartselaar BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"07-08-1990\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1102\",\"orgNaam\":\"Geranimo Bornem Basket\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"21-12-2018\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"31-12-1991\",\"sKMDatEind\":\"31-12-1991\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0474592718\",\"email\":\"temmerman.luc@telenet.be\",\"key\":\"1BVBL104421\",\"type\":1,\"guid\":\"BVBL104421\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:52 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d7d789e7-2c1a-4915-b5a4-59e2c179c41a",
+  "persistent" : true,
+  "scenarioName" : "scenario-121-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-121-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2958
+}

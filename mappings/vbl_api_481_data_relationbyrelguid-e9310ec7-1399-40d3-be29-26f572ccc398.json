@@ -1,0 +1,40 @@
+{
+  "id" : "e9310ec7-1399-40d3-be29-26f572ccc398",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL648296"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"648301\",\"vnaam\":\"Glenn\",\"anaam\":\"Wijshof\",\"sGebDat\":\"17-03-1995\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0317\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1104\"],\"orgStam3\":[\"1086\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1104\",\"orgNaam\":\"BBC Optima Tessenderlo\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1146\",\"orgNaam\":\"Peer BBC vzw\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"06-12-2010\",\"datTotM\":\"30-06-2015\",\"commStatus\":null},{\"orgGuid\":\"BVBL1104\",\"orgNaam\":\"BBC Optima Tessenderlo\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2015\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1515\",\"orgNaam\":\"BBC Lions Kambergen Zelem-Halen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1417\",\"orgNaam\":\"Femina Habac Sint-Truiden\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"013/29.08.38\",\"email\":\"wijshofglenn23@hotmail.com \",\"key\":\"1BVBL648296\",\"type\":1,\"guid\":\"BVBL648296\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:14 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e9310ec7-1399-40d3-be29-26f572ccc398",
+  "persistent" : true,
+  "scenarioName" : "scenario-200-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-200-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 1495
+}

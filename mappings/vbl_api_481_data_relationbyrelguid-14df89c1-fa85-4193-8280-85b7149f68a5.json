@@ -1,0 +1,38 @@
+{
+  "id" : "14df89c1-fa85-4193-8280-85b7149f68a5",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL233125"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"275087\",\"vnaam\":\"Bernhard\",\"anaam\":\"Glorieux\",\"sGebDat\":\"05-04-1987\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1255\"],\"orgStam3\":[\"1888\"],\"orgLMS3\":[\"BVBLSL, 25-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1255\",\"orgNaam\":\"GSG Aarschot\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"25-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"08-12-2000\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1176\",\"orgNaam\":\"Basket Lummen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2010\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1238\",\"orgNaam\":\"Toyota Wouters Diest\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1104\",\"orgNaam\":\"BBC Optima Tessenderlo\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1238\",\"orgNaam\":\"Toyota Wouters Diest\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATBVTS\",\"sKMDatInv\":\"01-07-2008\",\"sKMDatEind\":\"01-07-2008\"}],\"teams\":[{\"teamGuid\":\"BVBL1255HSE  2\",\"naam\":\"GSG Aarschot HSE B\",\"info\":\"Coach\",\"speelNivo\":1100},{\"teamGuid\":\"BVBL1255J18  1\",\"naam\":\"GSG Aarschot J18 A\",\"info\":\"Coach\",\"speelNivo\":641810},{\"teamGuid\":\"BVBL1255J18  2\",\"naam\":\"GSG Aarschot J18 B\",\"info\":\"Coach\",\"speelNivo\":641830},{\"teamGuid\":\"BVBL1255J21  1\",\"naam\":\"GSG Aarschot J21 A\",\"info\":\"Coach\",\"speelNivo\":582110},{\"teamGuid\":\"BVBL1255HSE  1\",\"naam\":\"GSG Aarschot HSE A\",\"info\":\"Coach\",\"speelNivo\":510}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL233125\",\"type\":1,\"guid\":\"BVBL233125\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "14df89c1-fa85-4193-8280-85b7149f68a5",
+  "persistent" : true,
+  "insertionIndex" : 2708
+}

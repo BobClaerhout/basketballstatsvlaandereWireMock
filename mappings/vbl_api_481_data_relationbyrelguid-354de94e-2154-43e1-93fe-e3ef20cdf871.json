@@ -1,0 +1,38 @@
+{
+  "id" : "354de94e-2154-43e1-93fe-e3ef20cdf871",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL75701"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"171018\",\"vnaam\":\"Joseph\",\"anaam\":\"Ziegelshiffer\",\"sGebDat\":\"26-09-1958\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0926\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1097\"],\"orgStam3\":[\"1009\"],\"orgLMS3\":[\"BVBLSL, 01-07-1980\"],\"lms\":[{\"orgGuid\":\"BVBL1097\",\"orgNaam\":\"Maccabi Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-1980\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0475567900\",\"email\":\"zj@proximus.be\",\"key\":\"1BVBL75701\",\"type\":1,\"guid\":\"BVBL75701\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:11 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "354de94e-2154-43e1-93fe-e3ef20cdf871",
+  "persistent" : true,
+  "insertionIndex" : 540
+}

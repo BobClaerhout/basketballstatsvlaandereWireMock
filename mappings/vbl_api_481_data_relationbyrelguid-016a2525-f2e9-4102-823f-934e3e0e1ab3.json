@@ -1,0 +1,41 @@
+{
+  "id" : "016a2525-f2e9-4102-823f-934e3e0e1ab3",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL624666"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"624669\",\"vnaam\":\"Luc\",\"anaam\":\"Deyaert\",\"sGebDat\":\"09-10-1970\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1102\"],\"orgStam3\":[\"1068\"],\"orgLMS3\":[\"BVBLAL, 27-09-2006\"],\"lms\":[{\"orgGuid\":\"BVBL1102\",\"orgNaam\":\"Geranimo Bornem Basket\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"27-09-2006\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL624666\",\"type\":1,\"guid\":\"BVBL624666\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:17 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "016a2525-f2e9-4102-823f-934e3e0e1ab3",
+  "persistent" : true,
+  "scenarioName" : "scenario-48-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-48-VBL_API_481-data-RelationByrelGuid-4",
+  "newScenarioState" : "scenario-48-VBL_API_481-data-RelationByrelGuid-5",
+  "insertionIndex" : 374
+}

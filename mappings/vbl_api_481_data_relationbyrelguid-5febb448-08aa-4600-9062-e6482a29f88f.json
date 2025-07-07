@@ -1,0 +1,41 @@
+{
+  "id" : "5febb448-08aa-4600-9062-e6482a29f88f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL28742"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"32209\",\"vnaam\":\"Dirk\",\"anaam\":\"De Block\",\"sGebDat\":\"12-02-1962\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"2961\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1029\"],\"orgStam3\":[\"296\"],\"orgLMS3\":[\"BVBLSL, 01-07-2003\"],\"lms\":[{\"orgGuid\":\"BVBL1029\",\"orgNaam\":\"Koninklijke Sint-Niklase Condors\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1029\",\"orgNaam\":\"Koninklijke Sint-Niklase Condors\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1980\",\"datTotM\":\"01-07-1994\",\"commStatus\":null},{\"orgGuid\":\"BVBL1029\",\"orgNaam\":\"Koninklijke Sint-Niklase Condors\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"25-09-1995\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1399\",\"orgNaam\":\"BBC Wase Bizons - Ovl\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2000\",\"datTotM\":\"30-06-2001\",\"commStatus\":null},{\"orgGuid\":\"BVBL1197\",\"orgNaam\":\"Koninklijke Basics Melsele-Beveren\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2001\",\"datTotM\":\"30-06-2003\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"03/766 14 97\",\"email\":\"dirk.de.block1@telenet.be\",\"key\":\"1BVBL28742\",\"type\":1,\"guid\":\"BVBL28742\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5febb448-08aa-4600-9062-e6482a29f88f",
+  "persistent" : true,
+  "scenarioName" : "scenario-63-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-63-VBL_API_481-data-RelationByrelGuid-4",
+  "newScenarioState" : "scenario-63-VBL_API_481-data-RelationByrelGuid-5",
+  "insertionIndex" : 178
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "1e327d15-134e-4221-b9ca-267e6582f692",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL656797"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"656803\",\"vnaam\":\"Milan\",\"anaam\":\"Lieckens\",\"sGebDat\":\"30-05-2006\",\"mvo\":\"M\",\"cat\":\"J21\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1306\"],\"orgStam3\":[\"2219\"],\"orgLMS3\":[\"BVBLSL, 21-01-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1306\",\"orgNaam\":\"Basket Stabroek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"21-01-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1176\",\"orgNaam\":\"Basket Lummen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"18-09-2012\",\"datTotM\":\"30-06-2015\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1306J21  1\",\"naam\":\"Basket Stabroek J21 A\",\"info\":\"Speler\",\"speelNivo\":582130}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL656797\",\"type\":1,\"guid\":\"BVBL656797\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:11 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "1e327d15-134e-4221-b9ca-267e6582f692",
+  "persistent" : true,
+  "insertionIndex" : 536
+}

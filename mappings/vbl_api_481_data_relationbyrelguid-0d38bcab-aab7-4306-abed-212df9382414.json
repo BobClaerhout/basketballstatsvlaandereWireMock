@@ -1,0 +1,38 @@
+{
+  "id" : "0d38bcab-aab7-4306-abed-212df9382414",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL128071"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"118161\",\"vnaam\":\"Bart\",\"anaam\":\"Pollers\",\"sGebDat\":\"17-05-1972\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1081\"],\"orgStam3\":[\"853\"],\"orgLMS3\":[\"BVBLSL, 01-07-2008\"],\"lms\":[{\"orgGuid\":\"BVBL1081\",\"orgNaam\":\"KBBC Zolder vzw\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1176\",\"orgNaam\":\"Basket Lummen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1994\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1250\",\"orgNaam\":\"Beverlo BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"21-03-2006\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1250\",\"orgNaam\":\"Beverlo BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"19-10-2006\",\"datTotM\":\"30-06-2008\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-1992\",\"sKMDatEind\":\"01-01-1992\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL128071\",\"type\":1,\"guid\":\"BVBL128071\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0d38bcab-aab7-4306-abed-212df9382414",
+  "persistent" : true,
+  "insertionIndex" : 2918
+}

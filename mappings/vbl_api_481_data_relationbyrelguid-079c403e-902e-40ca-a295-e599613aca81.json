@@ -1,0 +1,38 @@
+{
+  "id" : "079c403e-902e-40ca-a295-e599613aca81",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL706159"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"706159\",\"vnaam\":\"Mathias\",\"anaam\":\"Vandenborn\",\"sGebDat\":\"19-03-2010\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":\"0319\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1208\"],\"orgStam3\":[\"1604\"],\"orgLMS3\":[\"BVBLSL, 31-08-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1208\",\"orgNaam\":\"BBC Putte\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"31-08-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1195\",\"orgNaam\":\"Guco Lier\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"02-07-2016\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1208\",\"orgNaam\":\"BBC Putte\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1208J16  1\",\"naam\":\"BBC Putte J16 A\",\"info\":\"Speler\",\"speelNivo\":681640}],\"macthesAccepted\":null,\"telefoon\":\"0495146654\",\"email\":\"pivdborn@hotmail.com\",\"key\":\"1BVBL706159\",\"type\":1,\"guid\":\"BVBL706159\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:57 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "079c403e-902e-40ca-a295-e599613aca81",
+  "persistent" : true,
+  "insertionIndex" : 2788
+}

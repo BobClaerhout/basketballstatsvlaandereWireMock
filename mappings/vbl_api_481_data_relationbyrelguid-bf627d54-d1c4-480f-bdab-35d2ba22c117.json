@@ -1,0 +1,38 @@
+{
+  "id" : "bf627d54-d1c4-480f-bdab-35d2ba22c117",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL74418"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"221632\",\"vnaam\":\"Jens\",\"anaam\":\"Smits\",\"sGebDat\":\"02-04-1991\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1310\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1092\"],\"orgStam3\":[\"978\"],\"orgLMS3\":[\"BVBLSL, 29-08-1997\"],\"lms\":[{\"orgGuid\":\"BVBL1092\",\"orgNaam\":\"Basket Malle\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"29-08-1997\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1092HSE  2\",\"naam\":\"Basket Malle HSE B\",\"info\":\"Speler\",\"speelNivo\":1300}],\"macthesAccepted\":null,\"telefoon\":\"033118049\",\"email\":\"jens.smits@outlook.com\",\"key\":\"1BVBL74418\",\"type\":1,\"guid\":\"BVBL74418\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "bf627d54-d1c4-480f-bdab-35d2ba22c117",
+  "persistent" : true,
+  "insertionIndex" : 713
+}

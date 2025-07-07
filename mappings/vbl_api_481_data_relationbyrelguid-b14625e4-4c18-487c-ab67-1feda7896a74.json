@@ -1,0 +1,38 @@
+{
+  "id" : "b14625e4-4c18-487c-ab67-1feda7896a74",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL611799"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"611799\",\"vnaam\":\"William\",\"anaam\":\"Van de Sande\",\"sGebDat\":\"25-04-1998\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"8533\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1229\"],\"orgStam3\":[\"1686\"],\"orgLMS3\":[\"BVBLSL, 12-08-2015\"],\"lms\":[{\"orgGuid\":\"BVBL1229\",\"orgNaam\":\"Olicsa Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"12-08-2015\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-09-2004\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1229\",\"orgNaam\":\"Olicsa Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2011\",\"datTotM\":\"30-06-2015\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0499/77 59 82\",\"email\":\"william.vandesande@telenet.be\",\"key\":\"1BVBL611799\",\"type\":1,\"guid\":\"BVBL611799\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b14625e4-4c18-487c-ab67-1feda7896a74",
+  "persistent" : true,
+  "insertionIndex" : 629
+}

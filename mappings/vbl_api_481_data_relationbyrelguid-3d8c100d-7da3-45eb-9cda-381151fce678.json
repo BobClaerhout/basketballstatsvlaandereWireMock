@@ -1,0 +1,41 @@
+{
+  "id" : "3d8c100d-7da3-45eb-9cda-381151fce678",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL214407"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"119710\",\"vnaam\":\"Gert\",\"anaam\":\"Put\",\"sGebDat\":\"21-06-1970\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1970\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1116\"],\"orgStam3\":[\"1170\"],\"orgLMS3\":[\"BVBLSL, 19-08-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1116\",\"orgNaam\":\"B.C. Gems Diepenbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"19-08-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1132\",\"orgNaam\":\"BBC ING Heusden\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"06-05-1983\",\"datTotM\":\"30-06-1996\",\"commStatus\":null},{\"orgGuid\":\"BVBL1378\",\"orgNaam\":\"Berkenbos '95 Heusden-Zolder\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-1996\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1132\",\"orgNaam\":\"BBC ING Heusden\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"25-08-2016\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-1989\",\"sKMDatEind\":\"01-01-1989\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0477353950\",\"email\":\"gert.put1@telenet.be\",\"key\":\"1BVBL214407\",\"type\":1,\"guid\":\"BVBL214407\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "3d8c100d-7da3-45eb-9cda-381151fce678",
+  "persistent" : true,
+  "scenarioName" : "scenario-525-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-525-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3090
+}

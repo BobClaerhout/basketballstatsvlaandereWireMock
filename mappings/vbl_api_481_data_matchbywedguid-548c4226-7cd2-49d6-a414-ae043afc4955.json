@@ -1,0 +1,33 @@
+{
+  "id" : "548c4226-7cd2-49d6-a414-ae043afc4955",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1042FDG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1042FDG05\",\"teamThuisGUID\":\"BVBL1053G10  2\",\"teamThuisNaam\":\"2B|SAFE Tienen G10 B\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1437G10  2\",\"teamUitNaam\":\"Basket Groot Zemst G10 B\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"23-03-2025\",\"jsDTCode\":1742729400000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1042F\",\"pouleNaam\":\"U10 Niveau 4 R2 B17\",\"gespeeld\":\"G\",\"uitslag\":\"  1-  1\",\"beginTijd\":\"11.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":8,\"duurPeriode\":300,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":99,\"aantSpelerOpVeld\":4,\"scores\":\"12\",\"aantOfficials\":2,\"dwfPdf\":\"U10\",\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":0,\"minLeeftijd\":5,\"sMinGebDat\":\"20150101\",\"sMaxGebDat\":\"20181231\",\"speelNivo\":801040},\"sDatMut\":\"23-03-2025 12:56\",\"key\":\"4BVBL24259170ING1042FDG\",\"type\":4,\"guid\":\"BVBL24259170ING1042FDG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:20 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "548c4226-7cd2-49d6-a414-ae043afc4955",
+  "persistent" : true,
+  "insertionIndex" : 5887
+}

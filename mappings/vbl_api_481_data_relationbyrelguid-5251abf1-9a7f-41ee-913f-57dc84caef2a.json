@@ -1,0 +1,38 @@
+{
+  "id" : "5251abf1-9a7f-41ee-913f-57dc84caef2a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL734700"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"734700\",\"vnaam\":\"Nicole\",\"anaam\":\"Jonkers\",\"sGebDat\":\"06-02-1976\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1238\"],\"orgStam3\":[\"1744\"],\"orgLMS3\":[\"BVBLAL, 29-10-2020\"],\"lms\":[{\"orgGuid\":\"BVBL1238\",\"orgNaam\":\"Toyota Wouters Diest\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"29-10-2020\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL734700\",\"type\":1,\"guid\":\"BVBL734700\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5251abf1-9a7f-41ee-913f-57dc84caef2a",
+  "persistent" : true,
+  "insertionIndex" : 1614
+}

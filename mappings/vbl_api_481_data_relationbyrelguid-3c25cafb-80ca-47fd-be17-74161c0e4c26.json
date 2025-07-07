@@ -1,0 +1,41 @@
+{
+  "id" : "3c25cafb-80ca-47fd-be17-74161c0e4c26",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL61709"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"162681\",\"vnaam\":\"Bert\",\"anaam\":\"Vermeiren\",\"sGebDat\":\"27-07-1978\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"2707\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1354\"],\"orgStam3\":[\"2432\"],\"orgLMS3\":[\"BVBLSL, 01-07-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1354\",\"orgNaam\":\"BBC Musketiers Wommelgem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1138\",\"orgNaam\":\"Draken Deurne BBC - A\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1991\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1077\",\"orgNaam\":\"Eligio BBC Deurne\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1300\",\"orgNaam\":\"BBC Lint\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1145\",\"orgNaam\":\"BBC Wijnegem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"30-06-2017\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0496/78.83.46\",\"email\":\"bert.vermeiren78@gmail.com\",\"key\":\"1BVBL61709\",\"type\":1,\"guid\":\"BVBL61709\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:14 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "3c25cafb-80ca-47fd-be17-74161c0e4c26",
+  "persistent" : true,
+  "scenarioName" : "scenario-59-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-59-VBL_API_481-data-RelationByrelGuid-3",
+  "newScenarioState" : "scenario-59-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 457
+}

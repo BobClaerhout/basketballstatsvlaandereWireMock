@@ -1,0 +1,38 @@
+{
+  "id" : "20543286-ecb5-4374-9a71-8c1b886bc4a0",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL653483"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"653488\",\"vnaam\":\"Adrianus\",\"anaam\":\"Simons\",\"sGebDat\":\"27-03-1968\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1104\"],\"orgStam3\":[\"1086\"],\"orgLMS3\":[\"BVBLAL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1104\",\"orgNaam\":\"BBC Optima Tessenderlo\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1250\",\"orgNaam\":\"Beverlo BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"09-11-2011\",\"datTotM\":\"30-06-2015\",\"commStatus\":null},{\"orgGuid\":\"BVBL1076\",\"orgNaam\":\"KBBC Miners Beringen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2015\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1156\",\"orgNaam\":\"BBC Croonen Lommel\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"26-07-2020\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL653483\",\"type\":1,\"guid\":\"BVBL653483\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "20543286-ecb5-4374-9a71-8c1b886bc4a0",
+  "persistent" : true,
+  "insertionIndex" : 2929
+}

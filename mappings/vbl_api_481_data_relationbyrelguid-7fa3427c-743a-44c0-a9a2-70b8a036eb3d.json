@@ -1,0 +1,41 @@
+{
+  "id" : "7fa3427c-743a-44c0-a9a2-70b8a036eb3d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL93720"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"48146\",\"vnaam\":\"Frederik\",\"anaam\":\"Devoldere\",\"sGebDat\":\"22-04-1968\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0422\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1124\"],\"orgStam3\":[\"1207\"],\"orgLMS3\":[\"BVBLSL, 15-09-1981\"],\"lms\":[{\"orgGuid\":\"BVBL1124\",\"orgNaam\":\"Mibac Middelkerke\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"15-09-1981\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0495/73.08.40\",\"email\":\"frederikdevoldere@hotmail.com\",\"key\":\"1BVBL93720\",\"type\":1,\"guid\":\"BVBL93720\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7fa3427c-743a-44c0-a9a2-70b8a036eb3d",
+  "persistent" : true,
+  "scenarioName" : "scenario-74-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-74-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 723
+}

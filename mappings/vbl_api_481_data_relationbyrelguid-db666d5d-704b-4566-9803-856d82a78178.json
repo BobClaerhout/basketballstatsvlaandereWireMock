@@ -1,0 +1,41 @@
+{
+  "id" : "db666d5d-704b-4566-9803-856d82a78178",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL726675"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"726675\",\"vnaam\":\"Nele\",\"anaam\":\"Vandevoort\",\"sGebDat\":\"21-01-1978\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLAL, 19-09-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"19-09-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL726675\",\"type\":1,\"guid\":\"BVBL726675\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:33 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "db666d5d-704b-4566-9803-856d82a78178",
+  "persistent" : true,
+  "scenarioName" : "scenario-170-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-170-VBL_API_481-data-RelationByrelGuid-12",
+  "newScenarioState" : "scenario-170-VBL_API_481-data-RelationByrelGuid-13",
+  "insertionIndex" : 2057
+}

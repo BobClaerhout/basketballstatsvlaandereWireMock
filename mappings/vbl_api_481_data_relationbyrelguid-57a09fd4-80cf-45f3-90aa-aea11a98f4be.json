@@ -1,0 +1,38 @@
+{
+  "id" : "57a09fd4-80cf-45f3-90aa-aea11a98f4be",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL637169"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"637172\",\"vnaam\":\"Dario\",\"anaam\":\"Torfs\",\"sGebDat\":\"21-07-2002\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1434\"],\"orgStam3\":[\"5002\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1434\",\"orgNaam\":\"Willibies Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1434\",\"orgNaam\":\"Willibies Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"23-01-2009\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1025\",\"orgNaam\":\"Sobabee Bazel@Den Draver\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1434HSE  3\",\"naam\":\"Willibies Antwerpen HSE B\",\"info\":\"Speler\",\"speelNivo\":1400}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL637169\",\"type\":1,\"guid\":\"BVBL637169\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:05 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "57a09fd4-80cf-45f3-90aa-aea11a98f4be",
+  "persistent" : true,
+  "insertionIndex" : 553
+}

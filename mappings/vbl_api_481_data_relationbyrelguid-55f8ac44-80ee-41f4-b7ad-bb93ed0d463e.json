@@ -1,0 +1,38 @@
+{
+  "id" : "55f8ac44-80ee-41f4-b7ad-bb93ed0d463e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL214440"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"64556\",\"vnaam\":\"Kurt\",\"anaam\":\"Geusens\",\"sGebDat\":\"06-07-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1223\"],\"orgStam3\":[\"1665\"],\"orgLMS3\":[\"BVBLAL, 13-08-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1223\",\"orgNaam\":\"Nieuwerkerken\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-08-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1118\",\"orgNaam\":\"Cosmo Genk BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"09-11-1987\",\"datTotM\":\"12-08-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1379\",\"orgNaam\":\"BBC As\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-08-1999\",\"datTotM\":\"30-06-2004\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL214440\",\"type\":1,\"guid\":\"BVBL214440\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:49 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "55f8ac44-80ee-41f4-b7ad-bb93ed0d463e",
+  "persistent" : true,
+  "insertionIndex" : 3035
+}

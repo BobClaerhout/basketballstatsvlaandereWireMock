@@ -1,0 +1,36 @@
+{
+  "id" : "06244445-88b9-4fca-b080-8f12a60bb467",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24251108OR00112316"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"OR0011231601\",\"teamThuisGUID\":\"BVBL1108J16  1\",\"teamThuisNaam\":\"Panters Baasrode J16 A\",\"teamThuisKleur\":\"#ffff00\",\"teamUitGUID\":\"BVBL1053J16  1\",\"teamUitNaam\":\"2B|SAFE Tienen J16 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"31-08-2024\",\"jsDTCode\":1725120000000,\"accommGUID\":\"BVBL100291\",\"accommodatieDoc\":{\"naam\":\"Pantershal\",\"adres\":{\"straat\":\"Molenberg\",\"huisNr\":\"25\",\"huisNrToev\":null,\"postcode\":\"9200\",\"plaats\":\"Baasrode\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9106\",\"key\":\"5BVBL100291\",\"type\":5,\"guid\":\"BVBL100291\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24251108OR001123\",\"pouleNaam\":\"Panters Baasrode OEFEN\",\"gespeeld\":\"G\",\"uitslag\":\" 58- 80\",\"beginTijd\":\"16.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":0,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":null,\"sDatMut\":\"31-08-2024 17:52\",\"key\":\"4BVBL24251108OR00112316\",\"type\":4,\"guid\":\"BVBL24251108OR00112316\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:29 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "06244445-88b9-4fca-b080-8f12a60bb467",
+  "persistent" : true,
+  "scenarioName" : "scenario-436-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-436-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 5580
+}

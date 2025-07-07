@@ -1,0 +1,33 @@
+{
+  "id" : "fbc3aba5-d1b3-4bdb-ab99-29c9e62beb54",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1642OGF"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1642OGF08\",\"teamThuisGUID\":\"BVBL1053J16  3\",\"teamThuisNaam\":\"2B|SAFE Tienen J16 C\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1131J16  2\",\"teamUitNaam\":\"BC Maasmechelen J16 B\",\"teamUitKleur\":null,\"datumString\":\"23-02-2025\",\"jsDTCode\":1740310200000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1642O\",\"pouleNaam\":\"U16 Niveau 4 R2 O\",\"gespeeld\":\"G\",\"uitslag\":\" 63- 52\",\"beginTijd\":\"11.30\",\"wedOff\":[\"Olivier Berode\",\"Delphin Kayitare Rwego\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"23-02-2025 13:21\",\"key\":\"4BVBL24259170INJ1642OGF\",\"type\":4,\"guid\":\"BVBL24259170INJ1642OGF\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "fbc3aba5-d1b3-4bdb-ab99-29c9e62beb54",
+  "persistent" : true,
+  "insertionIndex" : 5838
+}

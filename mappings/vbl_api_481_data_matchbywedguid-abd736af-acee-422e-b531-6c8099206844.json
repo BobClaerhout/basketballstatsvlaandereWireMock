@@ -1,0 +1,33 @@
+{
+  "id" : "abd736af-acee-422e-b531-6c8099206844",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1242JAE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1242JAE14\",\"teamThuisGUID\":\"BVBL1130G12  2\",\"teamThuisNaam\":\"Basket Zonhoven G12 B\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1053G12  1\",\"teamUitNaam\":\"2B|SAFE Tienen G12 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"15-02-2025\",\"jsDTCode\":1739620800000,\"accommGUID\":\"BVBL100612\",\"accommodatieDoc\":{\"naam\":\"Evenementenhal Den Dijk Zonhoven\",\"adres\":{\"straat\":\"Rozenkransweg\",\"huisNr\":\"4\",\"huisNrToev\":null,\"postcode\":\"3520\",\"plaats\":\"Zonhoven\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100612\",\"type\":5,\"guid\":\"BVBL100612\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1242J\",\"pouleNaam\":\"U12 Niveau 4 R2 B16\",\"gespeeld\":\"G\",\"uitslag\":\" 53- 67\",\"beginTijd\":\"12.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":7,\"sMinGebDat\":\"20130101\",\"sMaxGebDat\":\"20161231\",\"speelNivo\":761240},\"sDatMut\":\"16-02-2025 20:59\",\"key\":\"4BVBL24259170ING1242JAE\",\"type\":4,\"guid\":\"BVBL24259170ING1242JAE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "abd736af-acee-422e-b531-6c8099206844",
+  "persistent" : true,
+  "insertionIndex" : 5820
+}

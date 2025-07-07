@@ -1,0 +1,41 @@
+{
+  "id" : "453fff79-22ca-4deb-bb3f-beba0260b89a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL637991"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"637995\",\"vnaam\":\"Jasper\",\"anaam\":\"Claessens\",\"sGebDat\":\"05-09-2002\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1167\"],\"orgStam3\":[\"1389\"],\"orgLMS3\":[\"BVBLSL, 02-07-2009\"],\"lms\":[{\"orgGuid\":\"BVBL1167\",\"orgNaam\":\"Rucon Gembo Koninklijke basketbalclub Borgerhout\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"02-07-2009\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1167HSE  4\",\"naam\":\"Rucon Gembo Borgerhout HSE D\",\"info\":\"Speler\",\"speelNivo\":1200}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL637991\",\"type\":1,\"guid\":\"BVBL637991\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:12 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "453fff79-22ca-4deb-bb3f-beba0260b89a",
+  "persistent" : true,
+  "scenarioName" : "scenario-73-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-73-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-73-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 510
+}

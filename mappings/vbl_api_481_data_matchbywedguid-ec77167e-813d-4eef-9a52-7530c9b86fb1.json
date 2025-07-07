@@ -1,0 +1,33 @@
+{
+  "id" : "ec77167e-813d-4eef-9a52-7530c9b86fb1",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259100LAHSE21CIG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"LAHSE21CIG06\",\"teamThuisGUID\":\"BVBL1081HSE  1\",\"teamThuisNaam\":\"KBBC Zolder vzw HSE A\",\"teamThuisKleur\":\"#00ff00\",\"teamUitGUID\":\"BVBL1053HSE  1\",\"teamUitNaam\":\"2B|SAFE Tienen HSE A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"26-10-2024\",\"jsDTCode\":1729976400000,\"accommGUID\":\"BVBL100629\",\"accommodatieDoc\":{\"naam\":\"Olympia Heusden\",\"adres\":{\"straat\":\"Pastoor van Mierlolaan\",\"huisNr\":null,\"huisNrToev\":null,\"postcode\":\"3550\",\"plaats\":\"Heusden-Zolder\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100629\",\"type\":5,\"guid\":\"BVBL100629\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259100LAHSE21C\",\"pouleNaam\":\"2e Landelijke Heren B \",\"gespeeld\":\"G\",\"uitslag\":\" 86- 74\",\"beginTijd\":\"21.00\",\"wedOff\":[\"Michaël Goorts\",\"Yannick Meert\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":520},\"sDatMut\":\"26-10-2024 22:41\",\"key\":\"4BVBL24259100LAHSE21CIG\",\"type\":4,\"guid\":\"BVBL24259100LAHSE21CIG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:27 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ec77167e-813d-4eef-9a52-7530c9b86fb1",
+  "persistent" : true,
+  "insertionIndex" : 5661
+}

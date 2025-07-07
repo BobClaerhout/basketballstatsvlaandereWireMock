@@ -1,0 +1,40 @@
+{
+  "id" : "e19c4037-56ba-4391-84bb-1c8f6be76048",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL203776"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"157978\",\"vnaam\":\"Luc\",\"anaam\":\"Van Sebroeck\",\"sGebDat\":\"07-12-1968\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"8682\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1005\"],\"orgStam3\":[\"76\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1005\",\"orgNaam\":\"BC Machelen-Diegem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1004\",\"orgNaam\":\"Antwerp Giants\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"28-10-1982\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1334\",\"orgNaam\":\"New Venak Ant.\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"30-06-2001\",\"commStatus\":null},{\"orgGuid\":\"BVBL1331\",\"orgNaam\":\"BBC Rumst\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2001\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1331\",\"orgNaam\":\"BBC Rumst\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1236\",\"orgNaam\":\"Os.Machelen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2005\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1215\",\"orgNaam\":\"B.K.Weerde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2010\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1212\",\"orgNaam\":\"S.K.Eternit Kapelle o/d Bos\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"21-08-2014\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1207\",\"orgNaam\":\"BBC Wobac Sint-Stevens-Woluwe\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-2005\",\"sKMDatEind\":\"01-01-2005\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0473/33.03.32\",\"email\":\"luc.vansebroeck@skynet.be\",\"key\":\"1BVBL203776\",\"type\":1,\"guid\":\"BVBL203776\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e19c4037-56ba-4391-84bb-1c8f6be76048",
+  "persistent" : true,
+  "scenarioName" : "scenario-149-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-149-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 604
+}

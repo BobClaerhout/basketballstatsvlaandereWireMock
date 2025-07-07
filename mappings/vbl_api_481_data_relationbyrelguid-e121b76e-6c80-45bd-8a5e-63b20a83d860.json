@@ -1,0 +1,41 @@
+{
+  "id" : "e121b76e-6c80-45bd-8a5e-63b20a83d860",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL144205"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"84508\",\"vnaam\":\"Ahmet\",\"anaam\":\"Kurt\",\"sGebDat\":\"19-04-1976\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1664\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1451\"],\"orgStam3\":[\"5021\"],\"orgLMS3\":[\"BVBLSL, 01-07-2020\"],\"lms\":[{\"orgGuid\":\"BVBL1451\",\"orgNaam\":\"Molenbeek Rebels Basketball\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1212\",\"orgNaam\":\"S.K.Eternit Kapelle o/d Bos\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"16-09-2015\",\"datTotM\":\"30-06-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"29-08-1988\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"07-01-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1212\",\"orgNaam\":\"S.K.Eternit Kapelle o/d Bos\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"08-01-1997\",\"datTotM\":\"12-10-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1182\",\"orgNaam\":\"BC Kraainem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-10-1997\",\"datTotM\":\"04-10-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"05-10-1998\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2000\",\"datTotM\":\"30-06-2001\",\"commStatus\":null},{\"orgGuid\":\"BVBL1212\",\"orgNaam\":\"S.K.Eternit Kapelle o/d Bos\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2001\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1032\",\"orgNaam\":\"Black Devils Vorst\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"30-07-2019\",\"datTotM\":\"30-06-2020\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0478/52 00 92\",\"email\":\"kurt_ahmet@hotmail.com\",\"key\":\"1BVBL144205\",\"type\":1,\"guid\":\"BVBL144205\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:35 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e121b76e-6c80-45bd-8a5e-63b20a83d860",
+  "persistent" : true,
+  "scenarioName" : "scenario-98-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-98-VBL_API_481-data-RelationByrelGuid-3",
+  "newScenarioState" : "scenario-98-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 1973
+}

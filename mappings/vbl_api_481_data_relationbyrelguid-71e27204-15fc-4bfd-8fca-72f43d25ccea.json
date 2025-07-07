@@ -1,0 +1,38 @@
+{
+  "id" : "71e27204-15fc-4bfd-8fca-72f43d25ccea",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL763015"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"763015\",\"vnaam\":\"Lien\",\"anaam\":\"Baron\",\"sGebDat\":\"11-05-1984\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1116\"],\"orgStam3\":[\"1170\"],\"orgLMS3\":[\"BVBLSL, 05-09-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1116\",\"orgNaam\":\"B.C. Gems Diepenbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"05-09-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL763015\",\"type\":1,\"guid\":\"BVBL763015\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "71e27204-15fc-4bfd-8fca-72f43d25ccea",
+  "persistent" : true,
+  "insertionIndex" : 2917
+}

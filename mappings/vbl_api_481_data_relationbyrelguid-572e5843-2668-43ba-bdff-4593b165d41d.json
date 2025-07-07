@@ -1,0 +1,41 @@
+{
+  "id" : "572e5843-2668-43ba-bdff-4593b165d41d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL14253"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"104626\",\"vnaam\":\"Guy\",\"anaam\":\"Minnekens\",\"sGebDat\":\"31-03-1980\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1980\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1195\"],\"orgStam3\":[\"1518\"],\"orgLMS3\":[\"BVBLSL, 01-07-2013\"],\"lms\":[{\"orgGuid\":\"BVBL1195\",\"orgNaam\":\"Guco Lier\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1013\",\"orgNaam\":\"BBC Lyra Nijlen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"09-09-1992\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1457\",\"orgNaam\":\"BBC Dertig Plus Lier vzw\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2010\",\"datTotM\":\"30-06-2013\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0498484611\",\"email\":\"guyminnekens42@gmail.com\",\"key\":\"1BVBL14253\",\"type\":1,\"guid\":\"BVBL14253\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "572e5843-2668-43ba-bdff-4593b165d41d",
+  "persistent" : true,
+  "scenarioName" : "scenario-51-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-51-VBL_API_481-data-RelationByrelGuid-3",
+  "newScenarioState" : "scenario-51-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 279
+}

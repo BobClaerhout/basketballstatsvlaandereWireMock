@@ -1,0 +1,41 @@
+{
+  "id" : "40f51775-08af-4161-af2f-93fdd53c277a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL192696"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"141628\",\"vnaam\":\"Gerda\",\"anaam\":\"Truyens\",\"sGebDat\":\"04-04-1958\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1006\"],\"orgStam3\":[\"77\"],\"orgLMS3\":[\"BVBLAL, 01-07-2008\"],\"lms\":[{\"orgGuid\":\"BVBL1006\",\"orgNaam\":\"Mercurius BBC Berchem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1138\",\"orgNaam\":\"Draken Deurne BBC - A\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"27-09-1993\",\"datTotM\":\"30-06-1996\",\"commStatus\":null},{\"orgGuid\":\"BVBL1301\",\"orgNaam\":\"Bosimco Draken Deurne BBC Ant\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1996\",\"datTotM\":\"02-08-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1004\",\"orgNaam\":\"Antwerp Giants\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-08-2002\",\"datTotM\":\"30-10-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1002\",\"orgNaam\":\"Koninklijke Racing Antwerpse Draken\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"31-10-2002\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1167\",\"orgNaam\":\"Rucon Gembo Koninklijke basketbalclub Borgerhout\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"08-09-2003\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2005\",\"datTotM\":\"30-06-2008\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL192696\",\"type\":1,\"guid\":\"BVBL192696\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:17 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "40f51775-08af-4161-af2f-93fdd53c277a",
+  "persistent" : true,
+  "scenarioName" : "scenario-22-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-22-VBL_API_481-data-RelationByrelGuid-3",
+  "newScenarioState" : "scenario-22-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 370
+}

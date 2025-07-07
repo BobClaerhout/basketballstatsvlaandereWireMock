@@ -1,0 +1,41 @@
+{
+  "id" : "89c74c51-24d4-4dd2-919c-cc35f505e471",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL742027"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"742027\",\"vnaam\":\"Tenzin\",\"anaam\":\"Tenzin Tashi\",\"sGebDat\":\"05-03-2009\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1188\"],\"orgStam3\":[\"1483\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1434\",\"orgNaam\":\"Willibies Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"02-12-2021\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1188J16  1\",\"naam\":\"Nieuw Brabo Antwerpen J16 A\",\"info\":\"Speler\",\"speelNivo\":681620}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL742027\",\"type\":1,\"guid\":\"BVBL742027\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "89c74c51-24d4-4dd2-919c-cc35f505e471",
+  "persistent" : true,
+  "scenarioName" : "scenario-109-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-109-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 653
+}

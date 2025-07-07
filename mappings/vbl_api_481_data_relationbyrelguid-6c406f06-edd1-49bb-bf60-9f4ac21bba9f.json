@@ -1,0 +1,38 @@
+{
+  "id" : "6c406f06-edd1-49bb-bf60-9f4ac21bba9f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL193274"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"96183\",\"vnaam\":\"Jozef\",\"anaam\":\"Maes\",\"sGebDat\":\"28-04-1959\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"2216\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1304\"],\"orgStam3\":[\"2216\"],\"orgLMS3\":[\"BVBLSL, 21-06-1984\"],\"lms\":[{\"orgGuid\":\"BVBL1304\",\"orgNaam\":\"Baclo Lommel\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"21-06-1984\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-1995\",\"sKMDatEind\":\"01-01-1995\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1304HSE  1\",\"naam\":\"Baclo Lommel HSE A\",\"info\":\"Speler\",\"speelNivo\":1400},{\"teamGuid\":\"BVBL1304HSE  1\",\"naam\":\"Baclo Lommel HSE A\",\"info\":\"Speler\",\"speelNivo\":1400},{\"teamGuid\":\"BVBL1304HSE  1\",\"naam\":\"Baclo Lommel HSE A\",\"info\":\"Coach\",\"speelNivo\":1400},{\"teamGuid\":\"BVBL1304HSE  1\",\"naam\":\"Baclo Lommel HSE A\",\"info\":\"Coach\",\"speelNivo\":1400}],\"macthesAccepted\":null,\"telefoon\":\"011/66.11.55\",\"email\":\"josmaes59@hotmail.com\",\"key\":\"1BVBL193274\",\"type\":1,\"guid\":\"BVBL193274\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:43 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "6c406f06-edd1-49bb-bf60-9f4ac21bba9f",
+  "persistent" : true,
+  "insertionIndex" : 3225
+}

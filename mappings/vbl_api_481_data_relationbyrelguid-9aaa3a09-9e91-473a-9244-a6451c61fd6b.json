@@ -1,0 +1,41 @@
+{
+  "id" : "9aaa3a09-9e91-473a-9244-a6451c61fd6b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL604982"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"604981\",\"vnaam\":\"Vincent\",\"anaam\":\"Villé\",\"sGebDat\":\"20-09-1986\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"4125\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1185\"],\"orgStam3\":[\"1476\"],\"orgLMS3\":[\"BVBLSL, 01-07-2013\"],\"lms\":[{\"orgGuid\":\"BVBL1185\",\"orgNaam\":\"BBC Alsemberg\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1299\",\"orgNaam\":\"BC Streek Inn Vilvoorde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"27-01-2003\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1424\",\"orgNaam\":\"Boortmeerbeek & Berg Bulldogs\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"30-06-2013\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0496808040\",\"email\":\"mail@vincentville.be\",\"key\":\"1BVBL604982\",\"type\":1,\"guid\":\"BVBL604982\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:45 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9aaa3a09-9e91-473a-9244-a6451c61fd6b",
+  "persistent" : true,
+  "scenarioName" : "scenario-574-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-574-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3143
+}

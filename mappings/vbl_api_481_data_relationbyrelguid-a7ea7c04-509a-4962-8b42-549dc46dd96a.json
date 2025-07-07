@@ -1,0 +1,38 @@
+{
+  "id" : "a7ea7c04-509a-4962-8b42-549dc46dd96a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL668687"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"668694\",\"vnaam\":\"Cathy\",\"anaam\":\"Smet\",\"sGebDat\":\"23-09-1969\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1006\"],\"orgStam3\":[\"77\"],\"orgLMS3\":[\"BVBLAL, 29-09-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1006\",\"orgNaam\":\"Mercurius BBC Berchem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"29-09-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL668687\",\"type\":1,\"guid\":\"BVBL668687\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:12 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a7ea7c04-509a-4962-8b42-549dc46dd96a",
+  "persistent" : true,
+  "insertionIndex" : 525
+}

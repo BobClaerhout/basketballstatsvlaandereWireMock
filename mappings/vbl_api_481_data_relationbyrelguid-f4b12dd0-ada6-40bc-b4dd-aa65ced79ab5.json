@@ -1,0 +1,38 @@
+{
+  "id" : "f4b12dd0-ada6-40bc-b4dd-aa65ced79ab5",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL634867"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"634870\",\"vnaam\":\"Cédrik\",\"anaam\":\"Verstrepen\",\"sGebDat\":\"18-11-2000\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1181\"],\"orgStam3\":[\"1454\"],\"orgLMS3\":[\"BVBLSL, 08-10-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1181\",\"orgNaam\":\"BBC Makeba Mariaburg Brasschaat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"08-10-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1181\",\"orgNaam\":\"BBC Makeba Mariaburg Brasschaat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"09-10-2008\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1181HSE  2\",\"naam\":\"BBC Makeba Mariaburg Brasschaat HSE B\",\"info\":\"Speler\",\"speelNivo\":1300}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL634867\",\"type\":1,\"guid\":\"BVBL634867\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f4b12dd0-ada6-40bc-b4dd-aa65ced79ab5",
+  "persistent" : true,
+  "insertionIndex" : 621
+}

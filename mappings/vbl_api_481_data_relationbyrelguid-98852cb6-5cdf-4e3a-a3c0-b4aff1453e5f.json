@@ -1,0 +1,38 @@
+{
+  "id" : "98852cb6-5cdf-4e3a-a3c0-b4aff1453e5f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL710239"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"710239\",\"vnaam\":\"Siebe\",\"anaam\":\"Van Hoorne\",\"sGebDat\":\"11-04-2011\",\"mvo\":\"M\",\"cat\":\"J14\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1180\"],\"orgStam3\":[\"1450\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1180\",\"orgNaam\":\"Jumbo Elektrooghe Gembas Knesselare\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1127\",\"orgNaam\":\"House Of Talents Kortrijk Spurs\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-11-2016\",\"datTotM\":\"30-06-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1452\",\"orgNaam\":\"Holstra WINGS Wevelgem-Moorsele\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"30-06-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL1127\",\"orgNaam\":\"House Of Talents Kortrijk Spurs\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1180G14  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G14 A\",\"info\":\"Speler\",\"speelNivo\":721410}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"siebe.van.hoorne@gmail.com\",\"key\":\"1BVBL710239\",\"type\":1,\"guid\":\"BVBL710239\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "98852cb6-5cdf-4e3a-a3c0-b4aff1453e5f",
+  "persistent" : true,
+  "insertionIndex" : 716
+}

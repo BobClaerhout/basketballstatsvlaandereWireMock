@@ -1,0 +1,41 @@
+{
+  "id" : "070de875-270f-4a88-8db1-542fe7b5f2a4",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL704932"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"704932\",\"vnaam\":\"Marie\",\"anaam\":\"Ndayisaba\",\"sGebDat\":\"02-10-2003\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":\"1002\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1117\"],\"orgStam3\":[\"1173\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1117\",\"orgNaam\":\"Telstar B.B.C. Mechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1038\",\"orgNaam\":\"Pitzemburg Mechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-12-2015\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1309\",\"orgNaam\":\"Kangoeroes Basket Mechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0475426247\",\"email\":\"ndmarieange@gmail.com\",\"key\":\"1BVBL704932\",\"type\":1,\"guid\":\"BVBL704932\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:26 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "070de875-270f-4a88-8db1-542fe7b5f2a4",
+  "persistent" : true,
+  "scenarioName" : "scenario-129-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-129-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-129-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 2290
+}

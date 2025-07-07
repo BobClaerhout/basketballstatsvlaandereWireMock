@@ -1,0 +1,38 @@
+{
+  "id" : "afa772df-2f4a-4334-ae14-105960a37c83",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL155061"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"116344\",\"vnaam\":\"Bo\",\"anaam\":\"Pincket\",\"sGebDat\":\"14-09-1972\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1167\"],\"orgStam3\":[\"1389\"],\"orgLMS3\":[\"BVBLAL, 09-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1167\",\"orgNaam\":\"Rucon Gembo Koninklijke basketbalclub Borgerhout\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"09-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1111\",\"orgNaam\":\"Fellows Legal Brokers Ekeren BBC\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"31-08-2015\",\"datTotM\":\"30-06-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL1300\",\"orgNaam\":\"BBC Lint\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"04-11-1988\",\"datTotM\":\"30-06-1996\",\"commStatus\":null},{\"orgGuid\":\"BVBL1229\",\"orgNaam\":\"Olicsa Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1996\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1458\",\"orgNaam\":\"Elite Academy Antwerp\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"14-08-2019\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL155061\",\"type\":1,\"guid\":\"BVBL155061\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "afa772df-2f4a-4334-ae14-105960a37c83",
+  "persistent" : true,
+  "insertionIndex" : 2869
+}

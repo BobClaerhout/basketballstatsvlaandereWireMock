@@ -1,0 +1,38 @@
+{
+  "id" : "9b0d4a7f-545f-4485-8624-22fb0aa8de30",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL655758"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"655764\",\"vnaam\":\"Robbe\",\"anaam\":\"Hendrickx\",\"sGebDat\":\"30-06-2000\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1196\"],\"orgStam3\":[\"1519\"],\"orgLMS3\":[\"BVBLSL, 31-08-2012\"],\"lms\":[{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"31-08-2012\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"05-11-2017\",\"sKMDatEind\":\"05-11-2017\"}],\"teams\":[{\"teamGuid\":\"BVBL1196HSE  1\",\"naam\":\"Dynamo Bertem HSE A\",\"info\":\"Speler\",\"speelNivo\":1200}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL655758\",\"type\":1,\"guid\":\"BVBL655758\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:51 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9b0d4a7f-545f-4485-8624-22fb0aa8de30",
+  "persistent" : true,
+  "insertionIndex" : 2987
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "fffaecea-10f1-498f-9eeb-203768ae5d8b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL661656"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"661663\",\"vnaam\":\"Thiebe\",\"anaam\":\"Piessens\",\"sGebDat\":\"12-01-2006\",\"mvo\":\"M\",\"cat\":\"J21\",\"pincode\":\"0112\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1261\"],\"orgStam3\":[\"1916\"],\"orgLMS3\":[\"BVBLSL, 04-09-2013\"],\"lms\":[{\"orgGuid\":\"BVBL1261\",\"orgNaam\":\"BBC Haacht\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"04-09-2013\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0470225091\",\"email\":\"thiebe.piessens@telenet.be\",\"key\":\"1BVBL661656\",\"type\":1,\"guid\":\"BVBL661656\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "fffaecea-10f1-498f-9eeb-203768ae5d8b",
+  "persistent" : true,
+  "scenarioName" : "scenario-247-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-247-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2878
+}

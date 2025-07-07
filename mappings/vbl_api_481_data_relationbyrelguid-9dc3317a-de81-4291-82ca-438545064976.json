@@ -1,0 +1,40 @@
+{
+  "id" : "9dc3317a-de81-4291-82ca-438545064976",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL119650"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"112454\",\"vnaam\":\"Tom\",\"anaam\":\"Parent\",\"sGebDat\":\"24-11-1982\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1163\"],\"orgStam3\":[\"1372\"],\"orgLMS3\":[\"BVBLSL, 20-09-1989\"],\"lms\":[{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"20-09-1989\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-07-2009\",\"sKMDatEind\":\"01-07-2009\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1163J18  1\",\"naam\":\"L.S.V. Basket Landen J18 A\",\"info\":\"Coach\",\"speelNivo\":641830}],\"macthesAccepted\":null,\"telefoon\":\"0474/47 95 57\",\"email\":\"tom.parent@skynet.be\",\"key\":\"1BVBL119650\",\"type\":1,\"guid\":\"BVBL119650\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:14 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9dc3317a-de81-4291-82ca-438545064976",
+  "persistent" : true,
+  "scenarioName" : "scenario-558-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-558-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2560
+}

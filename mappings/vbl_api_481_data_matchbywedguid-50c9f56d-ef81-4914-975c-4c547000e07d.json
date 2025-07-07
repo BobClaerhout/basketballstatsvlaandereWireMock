@@ -1,0 +1,33 @@
+{
+  "id" : "50c9f56d-ef81-4914-975c-4c547000e07d",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1242WHD"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1242WHD14\",\"teamThuisGUID\":\"BVBL1223G12  3\",\"teamThuisNaam\":\"Nieuwerkerken G12 C\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1053G12  2\",\"teamUitNaam\":\"2B|SAFE Tienen G12 B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"15-02-2025\",\"jsDTCode\":1739620800000,\"accommGUID\":\"BVBL100638\",\"accommodatieDoc\":{\"naam\":\"Gemeentelijke Sporthal Nieuwerkerken\",\"adres\":{\"straat\":\"Kerkstraat\",\"huisNr\":\"132\",\"huisNrToev\":null,\"postcode\":\"3850\",\"plaats\":\"Nieuwerkerken (Limb.)\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100638\",\"type\":5,\"guid\":\"BVBL100638\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1242W\",\"pouleNaam\":\"U12 Niveau 4 R2 C13\",\"gespeeld\":\"G\",\"uitslag\":\" 66- 42\",\"beginTijd\":\"12.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":7,\"sMinGebDat\":\"20130101\",\"sMaxGebDat\":\"20161231\",\"speelNivo\":761240},\"sDatMut\":\"17-02-2025 11:15\",\"key\":\"4BVBL24259170ING1242WHD\",\"type\":4,\"guid\":\"BVBL24259170ING1242WHD\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "50c9f56d-ef81-4914-975c-4c547000e07d",
+  "persistent" : true,
+  "insertionIndex" : 5819
+}

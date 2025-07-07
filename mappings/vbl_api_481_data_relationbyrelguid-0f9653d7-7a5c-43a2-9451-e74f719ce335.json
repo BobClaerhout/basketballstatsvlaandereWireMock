@@ -1,0 +1,38 @@
+{
+  "id" : "0f9653d7-7a5c-43a2-9451-e74f719ce335",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL744437"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"744437\",\"vnaam\":\"Isabelle\",\"anaam\":\"Delfosse\",\"sGebDat\":\"26-07-1981\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1299\"],\"orgStam3\":[\"2200\"],\"orgLMS3\":[\"BVBLSL, 14-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1299\",\"orgNaam\":\"BC Streek Inn Vilvoorde\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"14-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1299\",\"orgNaam\":\"BC Streek Inn Vilvoorde\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"26-08-2022\",\"datTotM\":\"13-09-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL744437\",\"type\":1,\"guid\":\"BVBL744437\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0f9653d7-7a5c-43a2-9451-e74f719ce335",
+  "persistent" : true,
+  "insertionIndex" : 2886
+}

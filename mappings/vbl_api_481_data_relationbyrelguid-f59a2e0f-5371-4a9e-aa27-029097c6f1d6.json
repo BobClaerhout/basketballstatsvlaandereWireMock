@@ -1,0 +1,41 @@
+{
+  "id" : "f59a2e0f-5371-4a9e-aa27-029097c6f1d6",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL183280"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"83793\",\"vnaam\":\"Yves\",\"anaam\":\"Knubben\",\"sGebDat\":\"17-01-1977\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1853\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1257\"],\"orgStam3\":[\"1896\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1257\",\"orgNaam\":\"BC Grimbergen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1511\",\"orgNaam\":\"Strombeek Beavers Wemmel Basket Club\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-07-2015\",\"datTotM\":\"30-06-2023\",\"commStatus\":null},{\"orgGuid\":\"BVBL1050\",\"orgNaam\":\"Strombeek BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"27-08-1990\",\"datTotM\":\"28-10-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1282\",\"orgNaam\":\"De Bosberen Strombeek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"29-10-1998\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1050\",\"orgNaam\":\"Strombeek BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2011\",\"datTotM\":\"30-06-2015\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0478/71.07.04\",\"email\":\"yves.knubben@hotmail.com\",\"key\":\"1BVBL183280\",\"type\":1,\"guid\":\"BVBL183280\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:09 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f59a2e0f-5371-4a9e-aa27-029097c6f1d6",
+  "persistent" : true,
+  "scenarioName" : "scenario-87-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-87-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2664
+}

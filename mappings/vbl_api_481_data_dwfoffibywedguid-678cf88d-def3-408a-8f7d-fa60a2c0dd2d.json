@@ -1,0 +1,33 @@
+{
+  "id" : "678cf88d-def3-408a-8f7d-fa60a2c0dd2d",
+  "name" : "vbl_api_481_data_dwfoffibywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfOffiByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"na\",\"WQVer\":\"ddc1.1\",\"WedGUID\":\"BVBL24259170INJ1641TDE\",\"CRUD\":\"R\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"Offs\":[{\"RelGUID\":\"BVBL648296\",\"AccountInfo\":\"davidvanderstukken3@gmail.com\",\"RelNr\":\"\",\"Naam\":\"Glenn Wijshof\",\"Functie\":\"1e\",\"Opmerking\":null,\"Vergoeding\":\"20.00\",\"Reiskosten\":\"2.50\"},{\"RelGUID\":\"BVBL128874\",\"AccountInfo\":\"davidvanderstukken3@gmail.com\",\"RelNr\":\"\",\"Naam\":\"Jan Timmerman\",\"Functie\":\"2e\",\"Opmerking\":null,\"Vergoeding\":\"20.00\",\"Reiskosten\":\"10.00\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"3e\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":\"BVBL48627\",\"AccountInfo\":\"davidvanderstukken3@gmail.com\",\"RelNr\":null,\"Naam\":\"Philip Schepkens\",\"Functie\":\"Score\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL734700\",\"AccountInfo\":\"davidvanderstukken3@gmail.com\",\"RelNr\":null,\"Naam\":\"Nicole Jonkers\",\"Functie\":\"Time\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL722634\",\"AccountInfo\":\"davidvanderstukken3@gmail.com\",\"RelNr\":null,\"Naam\":\"Kamiel Vanderlinden\",\"Functie\":\"24sec\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Comm\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null}],\"Key\":\"9BVBL24259170INJ1641TDE\",\"Type\":9,\"GUID\":\"BVBL24259170INJ1641TDE\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "678cf88d-def3-408a-8f7d-fa60a2c0dd2d",
+  "persistent" : true,
+  "scenarioName" : "scenario-305-VBL_API_481-data-DwfOffiByWedGuid",
+  "requiredScenarioState" : "scenario-305-VBL_API_481-data-DwfOffiByWedGuid-2",
+  "insertionIndex" : 1718
+}

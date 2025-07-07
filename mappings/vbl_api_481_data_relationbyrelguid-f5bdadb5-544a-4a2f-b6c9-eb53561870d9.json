@@ -1,0 +1,38 @@
+{
+  "id" : "f5bdadb5-544a-4a2f-b6c9-eb53561870d9",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL86555"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"235395\",\"vnaam\":\"Andre\",\"anaam\":\"Cant\",\"sGebDat\":\"08-11-1956\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1108\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1277\"],\"orgStam3\":[\"2046\"],\"orgLMS3\":[\"BVBLSL, 01-07-2002\"],\"lms\":[{\"orgGuid\":\"BVBL1277\",\"orgNaam\":\"BC Cobras Schoten-Brasschaat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1111\",\"orgNaam\":\"Fellows Legal Brokers Ekeren BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-08-1998\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1209\",\"orgNaam\":\"Fellows Ekeren BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2000\",\"datTotM\":\"30-06-2002\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0484/65.99.35\",\"email\":\"andrecant56@outlook.be\",\"key\":\"1BVBL86555\",\"type\":1,\"guid\":\"BVBL86555\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f5bdadb5-544a-4a2f-b6c9-eb53561870d9",
+  "persistent" : true,
+  "insertionIndex" : 732
+}

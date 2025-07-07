@@ -1,0 +1,41 @@
+{
+  "id" : "3d8097b4-99df-4974-93fd-1fb0b830dc84",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL711499"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"711499\",\"vnaam\":\"Remco\",\"anaam\":\"Koninckx\",\"sGebDat\":\"28-01-1984\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1217\"],\"orgStam3\":[\"1637\"],\"orgLMS3\":[\"BVBLSL, 26-09-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"26-09-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1463\",\"orgNaam\":\"Kiewit BBC Hasselt\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"31-01-2017\",\"datTotM\":\"30-06-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"25-09-2021\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL711499\",\"type\":1,\"guid\":\"BVBL711499\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "3d8097b4-99df-4974-93fd-1fb0b830dc84",
+  "persistent" : true,
+  "scenarioName" : "scenario-569-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-569-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3104
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "cbcb7c1d-8c80-490b-903d-deb4f7a5757a",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1841MED"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1841MED08\",\"teamThuisGUID\":\"BVBL1053J18  2\",\"teamThuisNaam\":\"2B|SAFE Tienen J18 B\",\"teamThuisKleur\":null,\"teamUitGUID\":\"BVBL1163J18  1\",\"teamUitNaam\":\"L.S.V. Basket Landen J18 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"10-11-2024\",\"jsDTCode\":1731231000000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1841M\",\"pouleNaam\":\"U18 Niveau 4 M\",\"gespeeld\":\"G\",\"uitslag\":\" 21- 75\",\"beginTijd\":\"09.30\",\"wedOff\":[\"Patrick Henrioulle\",\"Thor Staes\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20090101\",\"sMaxGebDat\":\"20101231\",\"speelNivo\":641840},\"sDatMut\":\"13-11-2024 19:44\",\"key\":\"4BVBL24259170INJ1841MED\",\"type\":4,\"guid\":\"BVBL24259170INJ1841MED\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:25 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "cbcb7c1d-8c80-490b-903d-deb4f7a5757a",
+  "persistent" : true,
+  "insertionIndex" : 5691
+}

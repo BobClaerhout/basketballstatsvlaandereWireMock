@@ -1,0 +1,35 @@
+{
+  "id" : "762c7ac8-b3f0-43b6-a18e-a60436c9680f",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1641TBE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1641TBE07\",\"teamThuisGUID\":\"BVBL1163J16  1\",\"teamThuisNaam\":\"L.S.V. Basket Landen J16 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1053J16  3\",\"teamUitNaam\":\"2B|SAFE Tienen J16 C\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"26-10-2024\",\"jsDTCode\":1729944000000,\"accommGUID\":\"BVBL100168\",\"accommodatieDoc\":{\"naam\":\"Sporthal Landen (stedelijke stadshal)\",\"adres\":{\"straat\":\"Sportlaan\",\"huisNr\":\"1\",\"huisNrToev\":null,\"postcode\":\"3400\",\"plaats\":\"Landen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100168\",\"type\":5,\"guid\":\"BVBL100168\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1641T\",\"pouleNaam\":\"U16 Niveau 4 T\",\"gespeeld\":\"G\",\"uitslag\":\" 99- 40\",\"beginTijd\":\"12.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"26-10-2024 13:28\",\"key\":\"4BVBL24259170INJ1641TBE\",\"type\":4,\"guid\":\"BVBL24259170INJ1641TBE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:45 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "762c7ac8-b3f0-43b6-a18e-a60436c9680f",
+  "persistent" : true,
+  "scenarioName" : "scenario-487-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "scenario-487-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 1900
+}

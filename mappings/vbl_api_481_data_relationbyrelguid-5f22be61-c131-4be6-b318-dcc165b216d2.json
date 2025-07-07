@@ -1,0 +1,40 @@
+{
+  "id" : "5f22be61-c131-4be6-b318-dcc165b216d2",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL708624"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"708624\",\"vnaam\":\"Romina\",\"anaam\":\"Curto\",\"sGebDat\":\"16-07-1979\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1267\"],\"orgStam3\":[\"1989\"],\"orgLMS3\":[\"BVBLAL, 31-10-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1267\",\"orgNaam\":\"Stevoort BBC\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"31-10-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1417\",\"orgNaam\":\"Femina Habac Sint-Truiden\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"30-09-2016\",\"datTotM\":\"30-10-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL708624\",\"type\":1,\"guid\":\"BVBL708624\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5f22be61-c131-4be6-b318-dcc165b216d2",
+  "persistent" : true,
+  "scenarioName" : "scenario-576-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-576-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2598
+}

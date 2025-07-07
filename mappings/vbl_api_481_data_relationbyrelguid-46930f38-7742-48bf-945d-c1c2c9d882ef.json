@@ -1,0 +1,41 @@
+{
+  "id" : "46930f38-7742-48bf-945d-c1c2c9d882ef",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL719094"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"719094\",\"vnaam\":\"Ralph\",\"anaam\":\"Heye\",\"sGebDat\":\"05-01-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0105\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1102\"],\"orgStam3\":[\"1068\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1102\",\"orgNaam\":\"Geranimo Bornem Basket\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1025\",\"orgNaam\":\"Sobabee Bazel@Den Draver\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"07-09-2018\",\"datTotM\":\"25-11-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL1025\",\"orgNaam\":\"Sobabee Bazel@Den Draver\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"26-11-2019\",\"datTotM\":\"30-06-2022\",\"commStatus\":null},{\"orgGuid\":\"BVBL1566\",\"orgNaam\":\"BBC 2070 Zwijndrecht\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0478/07.70.19\",\"email\":\"ralph.heye@gmail.com\",\"key\":\"1BVBL719094\",\"type\":1,\"guid\":\"BVBL719094\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "46930f38-7742-48bf-945d-c1c2c9d882ef",
+  "persistent" : true,
+  "scenarioName" : "scenario-12-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-12-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 730
+}

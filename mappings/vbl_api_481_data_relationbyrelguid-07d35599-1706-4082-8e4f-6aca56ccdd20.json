@@ -1,0 +1,38 @@
+{
+  "id" : "07d35599-1706-4082-8e4f-6aca56ccdd20",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL193245"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"166412\",\"vnaam\":\"Toni\",\"anaam\":\"Waelburgs\",\"sGebDat\":\"18-12-1970\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1196\",\"BVBL1125\"],\"orgStam3\":[\"1519\",\"1210\"],\"orgLMS3\":[\"BVBLSL, 01-07-2025\",\"BVBLSL, 17-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"17-07-2023\",\"datTotM\":\"30-06-2025\",\"commStatus\":\"DigMutMONO\"},{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2025\",\"datTotM\":\"\",\"commStatus\":\"DigMutMONO\"}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1303\",\"orgNaam\":\"BBC Daring Leuven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"19-07-1990\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1172\",\"orgNaam\":\"Betekom Bullets\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"30-06-1996\",\"commStatus\":null},{\"orgGuid\":\"BVBL1303\",\"orgNaam\":\"BBC Daring Leuven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1996\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1373\",\"orgNaam\":\"K.A.Leuven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"03-09-2003\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1171\",\"orgNaam\":\"Clem Scherpenheuvel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1176\",\"orgNaam\":\"Basket Lummen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2005\",\"datTotM\":\"30-06-2007\",\"commStatus\":null},{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2007\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1081\",\"orgNaam\":\"KBBC Zolder vzw\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"21-09-2018\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATAVTS\",\"sKMDatInv\":\"26-06-1999\",\"sKMDatEind\":\"26-06-1999\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATBVTS\",\"sKMDatInv\":\"31-12-1994\",\"sKMDatEind\":\"31-12-1994\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"31-12-1993\",\"sKMDatEind\":\"31-12-1993\"}],\"teams\":[{\"teamGuid\":\"BVBL1196J18  1\",\"naam\":\"Dynamo Bertem J18 A\",\"info\":\"Coach\",\"speelNivo\":641810},{\"teamGuid\":\"BVBL1196J21  1\",\"naam\":\"Dynamo Bertem J21 A\",\"info\":\"Coach\",\"speelNivo\":582130},{\"teamGuid\":\"BVBL1196HSE  2\",\"naam\":\"Dynamo Bertem HSE B\",\"info\":\"Coach\",\"speelNivo\":1200},{\"teamGuid\":\"BVBL1196HSE  1\",\"naam\":\"Dynamo Bertem HSE A\",\"info\":\"Coach\",\"speelNivo\":1200},{\"teamGuid\":\"BVBL1196G14  1\",\"naam\":\"Dynamo Bertem G14 A\",\"info\":\"Coach\",\"speelNivo\":721430},{\"teamGuid\":\"BVBL1196J16  1\",\"naam\":\"Dynamo Bertem J16 A\",\"info\":\"Coach\",\"speelNivo\":681630}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL193245\",\"type\":1,\"guid\":\"BVBL193245\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "07d35599-1706-4082-8e4f-6aca56ccdd20",
+  "persistent" : true,
+  "insertionIndex" : 2858
+}

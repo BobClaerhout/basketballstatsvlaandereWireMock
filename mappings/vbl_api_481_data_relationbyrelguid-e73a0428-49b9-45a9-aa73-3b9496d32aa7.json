@@ -1,0 +1,40 @@
+{
+  "id" : "e73a0428-49b9-45a9-aa73-3b9496d32aa7",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL763790"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"763790\",\"vnaam\":\"David\",\"anaam\":\"Beddegenoodts\",\"sGebDat\":\"31-08-1972\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1255\"],\"orgStam3\":[\"1888\"],\"orgLMS3\":[\"BVBLAL, 10-09-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1255\",\"orgNaam\":\"GSG Aarschot\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"10-09-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL763790\",\"type\":1,\"guid\":\"BVBL763790\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:14 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e73a0428-49b9-45a9-aa73-3b9496d32aa7",
+  "persistent" : true,
+  "scenarioName" : "scenario-562-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-562-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2567
+}

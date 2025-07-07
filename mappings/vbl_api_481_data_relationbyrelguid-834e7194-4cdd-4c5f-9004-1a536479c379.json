@@ -1,0 +1,38 @@
+{
+  "id" : "834e7194-4cdd-4c5f-9004-1a536479c379",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL626555"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"626558\",\"vnaam\":\"Wout\",\"anaam\":\"Van Mullem\",\"sGebDat\":\"20-09-2001\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1122\"],\"orgStam3\":[\"1204\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1122\",\"orgNaam\":\"Basketbalclub Sint-Amands vzw\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1109\",\"orgNaam\":\"BBC Wuitens Hamme\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"31-08-2015\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1109\",\"orgNaam\":\"BBC Wuitens Hamme\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-03-2007\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1109\",\"orgNaam\":\"BBC Wuitens Hamme\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"10-09-2011\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1168\",\"orgNaam\":\"KBBC Wasocub Waasmunster vzw\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"30-06-2022\",\"commStatus\":null},{\"orgGuid\":\"BVBL1109\",\"orgNaam\":\"BBC Wuitens Hamme\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1122HSE  1\",\"naam\":\"Sint-Amands HSE A\",\"info\":\"Speler\",\"speelNivo\":1200}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL626555\",\"type\":1,\"guid\":\"BVBL626555\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "834e7194-4cdd-4c5f-9004-1a536479c379",
+  "persistent" : true,
+  "insertionIndex" : 594
+}

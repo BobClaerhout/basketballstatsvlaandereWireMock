@@ -1,0 +1,41 @@
+{
+  "id" : "ae406a79-8b99-4909-b557-cccc8817c579",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL109434"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"162645\",\"vnaam\":\"Nancy\",\"anaam\":\"Vermeire\",\"sGebDat\":\"13-01-1965\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1229\"],\"orgStam3\":[\"1686\"],\"orgLMS3\":[\"BVBLAL, 06-09-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1229\",\"orgNaam\":\"Olicsa Antwerpen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"06-09-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1133\",\"orgNaam\":\"Sint Jan Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"14-09-1988\",\"datTotM\":\"01-07-1994\",\"commStatus\":null},{\"orgGuid\":\"BVBL1147\",\"orgNaam\":\"Red Vic Wilrijk\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"03-09-1999\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1055\",\"orgNaam\":\"vzw Boom Basketbal Club\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-09-2008\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1309\",\"orgNaam\":\"Kangoeroes Basket Mechelen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1271\",\"orgNaam\":\"BBC Lyra Nila Nijlen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"29-08-2011\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1147\",\"orgNaam\":\"Red Vic Wilrijk\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"12-08-2013\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1167\",\"orgNaam\":\"Rucon Gembo Koninklijke basketbalclub Borgerhout\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"19-08-2014\",\"datTotM\":\"30-06-2016\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-1992\",\"sKMDatEind\":\"01-01-1992\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL109434\",\"type\":1,\"guid\":\"BVBL109434\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:25 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ae406a79-8b99-4909-b557-cccc8817c579",
+  "persistent" : true,
+  "scenarioName" : "scenario-7-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-7-VBL_API_481-data-RelationByrelGuid-11",
+  "newScenarioState" : "scenario-7-VBL_API_481-data-RelationByrelGuid-12",
+  "insertionIndex" : 53
+}

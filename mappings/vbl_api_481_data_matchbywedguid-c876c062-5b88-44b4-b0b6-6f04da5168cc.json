@@ -1,0 +1,33 @@
+{
+  "id" : "c876c062-5b88-44b4-b0b6-6f04da5168cc",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING0842VDG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING0842VDG05\",\"teamThuisGUID\":\"BVBL1053G08  1\",\"teamThuisNaam\":\"2B|SAFE Tienen G08 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1163G08  1\",\"teamUitNaam\":\"L.S.V. Basket Landen G08 A\",\"teamUitKleur\":null,\"datumString\":\"22-03-2025\",\"jsDTCode\":1742634000000,\"accommGUID\":\"BVBL100137\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 2\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100137\",\"type\":5,\"guid\":\"BVBL100137\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING0842V\",\"pouleNaam\":\"U08 Niveau 4 R2 V\",\"gespeeld\":\"G\",\"uitslag\":\"  1-  1\",\"beginTijd\":\"09.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":8,\"duurPeriode\":360,\"duurTO\":60,\"aantTO\":0,\"maxAantFoutenPeriode\":99,\"aantSpelerOpVeld\":6,\"scores\":\"0\",\"aantOfficials\":2,\"dwfPdf\":\"U08\",\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":0,\"minLeeftijd\":3,\"sMinGebDat\":\"20170101\",\"sMaxGebDat\":\"20201231\",\"speelNivo\":840840},\"sDatMut\":\"22-03-2025 10:24\",\"key\":\"4BVBL24259170ING0842VDG\",\"type\":4,\"guid\":\"BVBL24259170ING0842VDG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:20 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c876c062-5b88-44b4-b0b6-6f04da5168cc",
+  "persistent" : true,
+  "insertionIndex" : 5878
+}

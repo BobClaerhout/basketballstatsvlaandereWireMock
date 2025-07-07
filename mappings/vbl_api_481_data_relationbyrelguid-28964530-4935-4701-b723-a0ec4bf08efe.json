@@ -1,0 +1,40 @@
+{
+  "id" : "28964530-4935-4701-b723-a0ec4bf08efe",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL706028"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"706028\",\"vnaam\":\"Steven\",\"anaam\":\"Thoelen\",\"sGebDat\":\"05-09-1978\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1027\",\"BVBL1267\"],\"orgStam3\":[\"267\",\"1989\"],\"orgLMS3\":[\"BVBLAL, 30-07-2022\",\"BVBLAL, 01-07-2025\"],\"lms\":[{\"orgGuid\":\"BVBL1027\",\"orgNaam\":\"Kon Sint-Truidense Basketbal (KSTBB)\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"30-07-2022\",\"datTotM\":\"30-06-2025\",\"commStatus\":\"DigMutMONO\"},{\"orgGuid\":\"BVBL1267\",\"orgNaam\":\"Stevoort BBC\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2025\",\"datTotM\":\"\",\"commStatus\":\"DigMutMONO\"}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1160\",\"orgNaam\":\"Alken BBC\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-04-2016\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL706028\",\"type\":1,\"guid\":\"BVBL706028\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "28964530-4935-4701-b723-a0ec4bf08efe",
+  "persistent" : true,
+  "scenarioName" : "scenario-579-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-579-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2613
+}

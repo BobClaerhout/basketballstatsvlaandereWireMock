@@ -1,0 +1,33 @@
+{
+  "id" : "158572af-1086-44e5-9b51-85e08d384983",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259100BLAHSEPFBD"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"BLAHSEPFBD04\",\"teamThuisGUID\":\"BVBL1053HSE  1\",\"teamThuisNaam\":\"2B|SAFE Tienen HSE A\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1432HSE  1\",\"teamUitNaam\":\"Carrefour Market Blankenberge HSE A\",\"teamUitKleur\":\"#000000\",\"datumString\":\"17-08-2024\",\"jsDTCode\":1723926600000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259100BLAHSEPF\",\"pouleNaam\":\"Beker van Vlaanderen Heren Poule F\",\"gespeeld\":\"G\",\"uitslag\":\" 20-  0  BFOR\",\"beginTijd\":\"20.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":null,\"maxSpelersAndereCat\":0,\"minLeeftijd\":0,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"20-08-2024 13:21\",\"key\":\"4BVBL24259100BLAHSEPFBD\",\"type\":4,\"guid\":\"BVBL24259100BLAHSEPFBD\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:29 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "158572af-1086-44e5-9b51-85e08d384983",
+  "persistent" : true,
+  "insertionIndex" : 5571
+}

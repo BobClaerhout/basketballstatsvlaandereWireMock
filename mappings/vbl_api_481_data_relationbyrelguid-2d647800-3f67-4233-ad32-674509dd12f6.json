@@ -1,0 +1,38 @@
+{
+  "id" : "2d647800-3f67-4233-ad32-674509dd12f6",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL169783"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"154727\",\"vnaam\":\"Luc\",\"anaam\":\"Van Kerkhoven\",\"sGebDat\":\"04-11-1954\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1104\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1080\"],\"orgStam3\":[\"844\"],\"orgLMS3\":[\"BVBLSL, 01-07-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1080\",\"orgNaam\":\"Koninklijke Herentalse BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1249\",\"orgNaam\":\"Zuiderkempen Diamonds\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"31-08-1992\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1251\",\"orgNaam\":\"BBC Geel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2007\",\"commStatus\":null},{\"orgGuid\":\"BVBL1080\",\"orgNaam\":\"Koninklijke Herentalse BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-07-2007\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1265\",\"orgNaam\":\"BBC Baskas Kasterlee\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2011\",\"datTotM\":\"30-06-2014\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"23-11-2021\",\"sKMDatEind\":\"23-11-2021\"}],\"teams\":[{\"teamGuid\":\"BVBL1080G12  1\",\"naam\":\"Koninklijke Herentalse BBC G12 A\",\"info\":\"Coach\",\"speelNivo\":761230},{\"teamGuid\":\"BVBL1080G10  1\",\"naam\":\"Koninklijke Herentalse BBC G10 A\",\"info\":\"Coach\",\"speelNivo\":801040},{\"teamGuid\":\"BVBL1080HSE  2\",\"naam\":\"Koninklijke Herentalse BBC HSE B\",\"info\":\"Coach\",\"speelNivo\":1400},{\"teamGuid\":\"BVBL1080G12  2\",\"naam\":\"Koninklijke Herentalse BBC G12 B\",\"info\":\"Coach\",\"speelNivo\":761240}],\"macthesAccepted\":null,\"telefoon\":\"014/26.11.92\",\"email\":\"vankerkhovenluc@outlook.com\",\"key\":\"1BVBL169783\",\"type\":1,\"guid\":\"BVBL169783\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2d647800-3f67-4233-ad32-674509dd12f6",
+  "persistent" : true,
+  "insertionIndex" : 743
+}

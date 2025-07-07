@@ -1,0 +1,38 @@
+{
+  "id" : "e75e7a42-ec3f-4c9a-b8a5-27d7f07c88ba",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL115282"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"229806\",\"vnaam\":\"Willem\",\"anaam\":\"Vanherberghen\",\"sGebDat\":\"05-11-1983\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1155\"],\"orgStam3\":[\"1349\"],\"orgLMS3\":[\"BVBLAL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1155\",\"orgNaam\":\"Bct Overijse\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1155\",\"orgNaam\":\"Bct Overijse\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"29-10-1997\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1155\",\"orgNaam\":\"Bct Overijse\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"28-09-2019\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL115282\",\"type\":1,\"guid\":\"BVBL115282\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:52 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e75e7a42-ec3f-4c9a-b8a5-27d7f07c88ba",
+  "persistent" : true,
+  "insertionIndex" : 2960
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "bde5096f-24a6-4531-ae0c-0e0f22f20003",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL754883"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"754883\",\"vnaam\":\"Joeri\",\"anaam\":\"Clement\",\"sGebDat\":\"06-12-1985\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1447\"],\"orgStam3\":[\"5015\"],\"orgLMS3\":[\"BVBLAL, 13-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1447\",\"orgNaam\":\"Hageland United\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL754883\",\"type\":1,\"guid\":\"BVBL754883\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "bde5096f-24a6-4531-ae0c-0e0f22f20003",
+  "persistent" : true,
+  "scenarioName" : "scenario-259-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-259-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2752
+}

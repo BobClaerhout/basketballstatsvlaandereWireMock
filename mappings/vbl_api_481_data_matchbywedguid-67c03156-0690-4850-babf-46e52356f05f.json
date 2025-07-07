@@ -1,0 +1,33 @@
+{
+  "id" : "67c03156-0690-4850-babf-46e52356f05f",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE21BLG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE21BLG15\",\"teamThuisGUID\":\"BVBL1322HSE  1\",\"teamThuisNaam\":\"Notre Dame Blue Tigers Leuven HSE A\",\"teamThuisKleur\":\"#000080\",\"teamUitGUID\":\"BVBL1053HSE  2\",\"teamUitNaam\":\"2B|SAFE Tienen HSE B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"12-01-2025\",\"jsDTCode\":1736690400000,\"accommGUID\":\"BVBL100141\",\"accommodatieDoc\":{\"naam\":\"Campus Redingenhof\",\"adres\":{\"straat\":\"Remi Vandervaerenlaan\",\"huisNr\":null,\"huisNrToev\":null,\"postcode\":\"3000\",\"plaats\":\"Leuven\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100141\",\"type\":5,\"guid\":\"BVBL100141\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE21B\",\"pouleNaam\":\"2e Prov. Heren Vlaams-Brabant B\",\"gespeeld\":\"G\",\"uitslag\":\" 49- 43\",\"beginTijd\":\"14.00\",\"wedOff\":[\"Léon Lempereur\",\"Rudiger Van Hove\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"12-01-2025 15:47\",\"key\":\"4BVBL24259140VBHSE21BLG\",\"type\":4,\"guid\":\"BVBL24259140VBHSE21BLG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:23 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "67c03156-0690-4850-babf-46e52356f05f",
+  "persistent" : true,
+  "insertionIndex" : 5762
+}

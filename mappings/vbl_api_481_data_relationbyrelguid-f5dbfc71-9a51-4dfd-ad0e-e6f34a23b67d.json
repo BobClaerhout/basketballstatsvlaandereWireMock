@@ -1,0 +1,41 @@
+{
+  "id" : "f5dbfc71-9a51-4dfd-ad0e-e6f34a23b67d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL742902"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"742902\",\"vnaam\":\"Geoffrey\",\"anaam\":\"Wouters\",\"sGebDat\":\"17-06-1972\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1185\"],\"orgStam3\":[\"1476\"],\"orgLMS3\":[\"BVBLAL, 11-02-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1185\",\"orgNaam\":\"BBC Alsemberg\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"11-02-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL742902\",\"type\":1,\"guid\":\"BVBL742902\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f5dbfc71-9a51-4dfd-ad0e-e6f34a23b67d",
+  "persistent" : true,
+  "scenarioName" : "scenario-557-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-557-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3055
+}

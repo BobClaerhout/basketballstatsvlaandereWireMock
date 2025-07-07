@@ -1,0 +1,38 @@
+{
+  "id" : "ea8fe9b9-2227-48a7-859f-8117d73bf483",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL69911"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"129512\",\"vnaam\":\"Eva\",\"anaam\":\"Schraepen\",\"sGebDat\":\"01-12-1979\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1130\"],\"orgStam3\":[\"1221\"],\"orgLMS3\":[\"BVBLAL, 06-09-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"06-09-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1318\",\"orgNaam\":\"Damesbasket Zonhoven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"30-10-1989\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1087\",\"orgNaam\":\"Hasselt BT\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1419\",\"orgNaam\":\"Basket Houthalen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"28-07-2000\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1336\",\"orgNaam\":\"DBBC Zolder\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1318\",\"orgNaam\":\"Damesbasket Zonhoven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"18-01-2010\",\"datTotM\":\"30-06-2014\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL69911\",\"type\":1,\"guid\":\"BVBL69911\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:44 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ea8fe9b9-2227-48a7-859f-8117d73bf483",
+  "persistent" : true,
+  "insertionIndex" : 3172
+}

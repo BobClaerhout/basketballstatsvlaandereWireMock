@@ -1,0 +1,33 @@
+{
+  "id" : "9fb1019f-ee2d-4aa5-8e01-d17e9bb0d8ea",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BAI"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BAI26\",\"teamThuisGUID\":\"BVBL1306HSE  2\",\"teamThuisNaam\":\"Basket Stabroek HSE B\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1181HSE  1\",\"teamUitNaam\":\"BBC Makeba Mariaburg Brasschaat HSE A\",\"teamUitKleur\":\"#0000ff\",\"datumString\":\"26-04-2025\",\"jsDTCode\":1745690400000,\"accommGUID\":\"BVBL100530\",\"accommodatieDoc\":{\"naam\":\"Sporthal Attenhoven\",\"adres\":{\"straat\":\"Kerkstraat\",\"huisNr\":\"87\",\"huisNrToev\":null,\"postcode\":\"2940\",\"plaats\":\"Hoevenen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL100530\",\"type\":5,\"guid\":\"BVBL100530\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 66- 71\",\"beginTijd\":\"18.00\",\"wedOff\":[\"Frederik Devoldere\",\"Mark Tant\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"26-04-2025 19:49\",\"key\":\"4BVBL24259110ANHSE21BAI\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BAI\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:17 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9fb1019f-ee2d-4aa5-8e01-d17e9bb0d8ea",
+  "persistent" : true,
+  "insertionIndex" : 1400
+}

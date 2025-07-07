@@ -1,0 +1,38 @@
+{
+  "id" : "16f84d4e-8e87-44ae-b12e-9f1e5a7d39bc",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL117724"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"61770\",\"vnaam\":\"Kris\",\"anaam\":\"Froidmont\",\"sGebDat\":\"26-03-1974\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1130\"],\"orgStam3\":[\"1221\"],\"orgLMS3\":[\"BVBLSL, 01-07-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1160\",\"orgNaam\":\"Alken BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"25-08-1988\",\"datTotM\":\"01-07-1994\",\"commStatus\":null},{\"orgGuid\":\"BVBL1160\",\"orgNaam\":\"Alken BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"23-09-2002\",\"datTotM\":\"30-06-2014\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATBVTS\",\"sKMDatInv\":\"01-07-2009\",\"sKMDatEind\":\"01-07-2009\"}],\"teams\":[{\"teamGuid\":\"BVBL1130J16  1\",\"naam\":\"Basket Zonhoven J16 A\",\"info\":\"Coach\",\"speelNivo\":681610},{\"teamGuid\":\"BVBL1130J16  2\",\"naam\":\"Basket Zonhoven J16 B\",\"info\":\"Coach\",\"speelNivo\":681640},{\"teamGuid\":\"BVBL1130J18  1\",\"naam\":\"Basket Zonhoven J18 A\",\"info\":\"Coach\",\"speelNivo\":641810},{\"teamGuid\":\"BVBL1130G14  1\",\"naam\":\"Basket Zonhoven G14 A\",\"info\":\"Coach\",\"speelNivo\":721420},{\"teamGuid\":\"BVBL1130DSE  1\",\"naam\":\"Basket Zonhoven DSE A\",\"info\":\"Coach\",\"speelNivo\":520},{\"teamGuid\":\"BVBL1130M14  1\",\"naam\":\"Basket Zonhoven M14 A\",\"info\":\"Coach\",\"speelNivo\":721420},{\"teamGuid\":\"BVBL1130M14  2\",\"naam\":\"Basket Zonhoven M14 B\",\"info\":\"Coach\",\"speelNivo\":721430},{\"teamGuid\":\"BVBL1130G12  3\",\"naam\":\"Basket Zonhoven G12 C\",\"info\":\"Coach\",\"speelNivo\":761240}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL117724\",\"type\":1,\"guid\":\"BVBL117724\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "16f84d4e-8e87-44ae-b12e-9f1e5a7d39bc",
+  "persistent" : true,
+  "insertionIndex" : 2840
+}

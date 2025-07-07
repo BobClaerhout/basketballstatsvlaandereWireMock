@@ -1,0 +1,41 @@
+{
+  "id" : "56c42153-f0d2-4082-8a87-6582c842906d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL204795"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"169402\",\"vnaam\":\"Eddy\",\"anaam\":\"Winters\",\"sGebDat\":\"19-11-1959\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1119\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1465\"],\"orgStam3\":[\"5035\"],\"orgLMS3\":[\"BVBLSL, 01-07-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1465\",\"orgNaam\":\"Hubo Limburg United\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1298\",\"orgNaam\":\"Runkster Bb Dames\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1994\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1336\",\"orgNaam\":\"DBBC Zolder\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1417\",\"orgNaam\":\"Femina Habac Sint-Truiden\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1176\",\"orgNaam\":\"Basket Lummen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2010\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1087\",\"orgNaam\":\"Hasselt BT\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1246\",\"orgNaam\":\"CUVA Houthalen-Helchteren\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"10-07-2014\",\"datTotM\":\"30-06-2017\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"011/87.20.80\",\"email\":\"winters.eddy@telenet.be\",\"key\":\"1BVBL204795\",\"type\":1,\"guid\":\"BVBL204795\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:43 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "56c42153-f0d2-4082-8a87-6582c842906d",
+  "persistent" : true,
+  "scenarioName" : "scenario-222-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-222-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3224
+}

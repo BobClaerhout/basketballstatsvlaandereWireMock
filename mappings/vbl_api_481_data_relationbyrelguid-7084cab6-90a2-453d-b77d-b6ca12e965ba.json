@@ -1,0 +1,40 @@
+{
+  "id" : "7084cab6-90a2-453d-b77d-b6ca12e965ba",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL752595"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"752595\",\"vnaam\":\"Kamal\",\"anaam\":\"El Haddouchi\",\"sGebDat\":\"03-02-2007\",\"mvo\":\"M\",\"cat\":\"J18\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1434\"],\"orgStam3\":[\"5002\"],\"orgLMS3\":[\"BVBLSL, 02-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1434\",\"orgNaam\":\"Willibies Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"02-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1434J18  2\",\"naam\":\"Willibies Antwerpen J18 B\",\"info\":\"Speler\",\"speelNivo\":641840}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL752595\",\"type\":1,\"guid\":\"BVBL752595\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:16 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7084cab6-90a2-453d-b77d-b6ca12e965ba",
+  "persistent" : true,
+  "scenarioName" : "scenario-94-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-94-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 412
+}

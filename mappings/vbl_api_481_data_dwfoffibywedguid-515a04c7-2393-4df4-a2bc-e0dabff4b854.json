@@ -1,0 +1,31 @@
+{
+  "id" : "515a04c7-2393-4df4-a2bc-e0dabff4b854",
+  "name" : "vbl_api_481_data_dwfoffibywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfOffiByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"na\",\"WQVer\":\"ddc1.1\",\"WedGUID\":\"BVBL24259170INJ1642OGC\",\"CRUD\":\"R\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"Offs\":[{\"RelGUID\":\"BVBL639377\",\"AccountInfo\":\"Gunther.Sablon@computer.org\",\"RelNr\":\"\",\"Naam\":\"Gunther Sablon\",\"Functie\":\"1e\",\"Opmerking\":null,\"Vergoeding\":\"20.00\",\"Reiskosten\":\"5.00\"},{\"RelGUID\":\"BVBL715511\",\"AccountInfo\":\"brecht_ylen@hotmail.com\",\"RelNr\":\"\",\"Naam\":\"Thor Staes\",\"Functie\":\"2e\",\"Opmerking\":null,\"Vergoeding\":\"20.00\",\"Reiskosten\":\"1.00\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"3e\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null},{\"RelGUID\":\"BVBL766468\",\"AccountInfo\":\"griet.kerckhofs@gmail.com\",\"RelNr\":null,\"Naam\":\"Jeroen Denys\",\"Functie\":\"Score\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL48637\",\"AccountInfo\":\"brecht_ylen@hotmail.com\",\"RelNr\":null,\"Naam\":\"Wim Sterkendries\",\"Functie\":\"Time\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL57868\",\"AccountInfo\":\"brecht_ylen@hotmail.com\",\"RelNr\":null,\"Naam\":\"Michel Gielen\",\"Functie\":\"24sec\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Comm\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null}],\"Key\":\"9BVBL24259170INJ1642OGC\",\"Type\":9,\"GUID\":\"BVBL24259170INJ1642OGC\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:32 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "515a04c7-2393-4df4-a2bc-e0dabff4b854",
+  "persistent" : true,
+  "insertionIndex" : 3630
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "1faf5df4-7966-4767-ba67-48510e01caf3",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259100BLAHSEPFEB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"BLAHSEPFEB05\",\"teamThuisGUID\":\"BVBL1226HSE  2\",\"teamThuisNaam\":\"Gent-Oost Eagles HSE B\",\"teamThuisKleur\":\"#400040\",\"teamUitGUID\":\"BVBL1053HSE  1\",\"teamUitNaam\":\"2B|SAFE Tienen HSE A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"30-08-2024\",\"jsDTCode\":1725050700000,\"accommGUID\":\"BVBL100319\",\"accommodatieDoc\":{\"naam\":\"Eagles HQ\",\"adres\":{\"straat\":\"Vogelstraat\",\"huisNr\":\"26\",\"huisNrToev\":null,\"postcode\":\"9090\",\"plaats\":\"Melle\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9106\",\"key\":\"5BVBL100319\",\"type\":5,\"guid\":\"BVBL100319\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259100BLAHSEPF\",\"pouleNaam\":\"Beker van Vlaanderen Heren Poule F\",\"gespeeld\":\"G\",\"uitslag\":\"104- 59\",\"beginTijd\":\"20.45\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":null,\"maxSpelersAndereCat\":0,\"minLeeftijd\":0,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"30-08-2024 22:42\",\"key\":\"4BVBL24259100BLAHSEPFEB\",\"type\":4,\"guid\":\"BVBL24259100BLAHSEPFEB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:29 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "1faf5df4-7966-4767-ba67-48510e01caf3",
+  "persistent" : true,
+  "insertionIndex" : 5577
+}

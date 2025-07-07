@@ -1,0 +1,33 @@
+{
+  "id" : "17d71e69-7c30-41f3-b8bb-a9f4bdab8240",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1622CEG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1622CEG11\",\"teamThuisGUID\":\"BVBL1149J16  1\",\"teamThuisNaam\":\"Titans Basketball Bonheiden J16 A\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1053J16  1\",\"teamUitNaam\":\"2B|SAFE Tienen J16 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"08-03-2025\",\"jsDTCode\":1741449600000,\"accommGUID\":\"BVBL100408\",\"accommodatieDoc\":{\"naam\":\"Sporthal Berentrode\",\"adres\":{\"straat\":\"Grote Doelstraat\",\"huisNr\":\"1\",\"huisNrToev\":null,\"postcode\":\"2820\",\"plaats\":\"Bonheiden\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL100408\",\"type\":5,\"guid\":\"BVBL100408\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1622C\",\"pouleNaam\":\"U16 Niveau 2 R2 C\",\"gespeeld\":\"G\",\"uitslag\":\" 67- 55\",\"beginTijd\":\"16.00\",\"wedOff\":[\"Jean-Claude Ancion\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681620},\"sDatMut\":\"08-03-2025 17:46\",\"key\":\"4BVBL24259170INJ1622CEG\",\"type\":4,\"guid\":\"BVBL24259170INJ1622CEG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "17d71e69-7c30-41f3-b8bb-a9f4bdab8240",
+  "persistent" : true,
+  "insertionIndex" : 5848
+}

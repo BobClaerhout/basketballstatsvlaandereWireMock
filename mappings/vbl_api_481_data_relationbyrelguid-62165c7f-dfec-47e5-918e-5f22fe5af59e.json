@@ -1,0 +1,38 @@
+{
+  "id" : "62165c7f-dfec-47e5-918e-5f22fe5af59e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL634092"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"634095\",\"vnaam\":\"Johan\",\"anaam\":\"Gernay\",\"sGebDat\":\"05-10-1959\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1006\"],\"orgStam3\":[\"77\"],\"orgLMS3\":[\"BVBLAL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1006\",\"orgNaam\":\"Mercurius BBC Berchem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1153\",\"orgNaam\":\"Jong Edegem BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"25-09-2008\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1006\",\"orgNaam\":\"Mercurius BBC Berchem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2011\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1058\",\"orgNaam\":\"Insurea Kontich Wolves\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL634092\",\"type\":1,\"guid\":\"BVBL634092\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "62165c7f-dfec-47e5-918e-5f22fe5af59e",
+  "persistent" : true,
+  "insertionIndex" : 3099
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "e1538684-e267-4f07-b352-230b3328579d",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1622CHG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1622CHG09\",\"teamThuisGUID\":\"BVBL1449J16  2\",\"teamThuisNaam\":\"Bavi Vilvoorde J16 B\",\"teamThuisKleur\":\"#ffa500\",\"teamUitGUID\":\"BVBL1053J16  1\",\"teamUitNaam\":\"2B|SAFE Tienen J16 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"11-01-2025\",\"jsDTCode\":1736604000000,\"accommGUID\":\"BVBL100144\",\"accommodatieDoc\":{\"naam\":\"Stedelijke Sporthal Vilvoorde\",\"adres\":{\"straat\":\"Kolvenierstraat\",\"huisNr\":\"54\",\"huisNrToev\":null,\"postcode\":\"1800\",\"plaats\":\"Vilvoorde\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100144\",\"type\":5,\"guid\":\"BVBL100144\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1622C\",\"pouleNaam\":\"U16 Niveau 2 R2 C\",\"gespeeld\":\"G\",\"uitslag\":\" 54- 60\",\"beginTijd\":\"14.00\",\"wedOff\":[\"Guy Dehaene\",\"Luc Vloebergh\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681620},\"sDatMut\":\"11-01-2025 15:36\",\"key\":\"4BVBL24259170INJ1622CHG\",\"type\":4,\"guid\":\"BVBL24259170INJ1622CHG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:23 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e1538684-e267-4f07-b352-230b3328579d",
+  "persistent" : true,
+  "insertionIndex" : 5757
+}

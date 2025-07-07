@@ -1,0 +1,33 @@
+{
+  "id" : "f7df9b71-b205-4f49-a2f0-4860240d0eb3",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ2141EBE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ2141EBE07\",\"teamThuisGUID\":\"BVBL1396J21  1\",\"teamThuisNaam\":\"Red Dragons Huldenberg J21 A\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1053J21  1\",\"teamUitNaam\":\"2B|SAFE Tienen J21 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"26-10-2024\",\"jsDTCode\":1729958400000,\"accommGUID\":\"BVBL100377\",\"accommodatieDoc\":{\"naam\":\"Sporthal de kronkel\",\"adres\":{\"straat\":\"Gemeenteplein\",\"huisNr\":\"2\",\"huisNrToev\":null,\"postcode\":\"3040\",\"plaats\":\"Huldenberg\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100377\",\"type\":5,\"guid\":\"BVBL100377\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ2141E\",\"pouleNaam\":\"U21 Niveau 4 E\",\"gespeeld\":\"G\",\"uitslag\":\" 77- 41\",\"beginTijd\":\"16.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20070101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":582140},\"sDatMut\":\"26-10-2024 17:31\",\"key\":\"4BVBL24259170INJ2141EBE\",\"type\":4,\"guid\":\"BVBL24259170INJ2141EBE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:26 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f7df9b71-b205-4f49-a2f0-4860240d0eb3",
+  "persistent" : true,
+  "insertionIndex" : 5664
+}

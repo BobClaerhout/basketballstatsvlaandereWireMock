@@ -1,0 +1,38 @@
+{
+  "id" : "ad0f4320-fd97-4439-a879-8b826e3e8f0b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL755122"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"755122\",\"vnaam\":\"Geessien\",\"anaam\":\"Bergsma\",\"sGebDat\":\"12-06-1980\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1169\"],\"orgStam3\":[\"1393\"],\"orgLMS3\":[\"BVBLAL, 13-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1169\",\"orgNaam\":\"BBC Pelt\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL755122\",\"type\":1,\"guid\":\"BVBL755122\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:49 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ad0f4320-fd97-4439-a879-8b826e3e8f0b",
+  "persistent" : true,
+  "insertionIndex" : 3051
+}

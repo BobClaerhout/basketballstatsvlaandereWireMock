@@ -1,0 +1,41 @@
+{
+  "id" : "a39adb0e-c52c-4c17-83a6-df47cbe8c06c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL125445"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"9216\",\"vnaam\":\"Yvan\",\"anaam\":\"Beterams\",\"sGebDat\":\"25-03-1962\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"4030\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1208\"],\"orgStam3\":[\"1604\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1208\",\"orgNaam\":\"BBC Putte\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1280\",\"orgNaam\":\"Barramundo Magic Bonheiden\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"30-09-1980\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1174\",\"orgNaam\":\"Zip-Pro Berkenhof Mechelen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1334\",\"orgNaam\":\"New Venak Ant.\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"18-09-2000\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1174\",\"orgNaam\":\"Zip-Pro Berkenhof Mechelen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1149\",\"orgNaam\":\"Titans Basketball Bonheiden\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1183\",\"orgNaam\":\"Hoje BC Hombeek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1115\",\"orgNaam\":\"Duffel K.B.B.C.\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2010\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1261\",\"orgNaam\":\"BBC Haacht\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"015/52.81.57\",\"email\":\"yvan.beterams@telenet.be\",\"key\":\"1BVBL125445\",\"type\":1,\"guid\":\"BVBL125445\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a39adb0e-c52c-4c17-83a6-df47cbe8c06c",
+  "persistent" : true,
+  "scenarioName" : "scenario-104-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-104-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-104-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 638
+}

@@ -1,0 +1,23 @@
+{
+  "id" : "c2d7a370-72b8-4d1a-8d60-2f360eb31e51",
+  "name" : "vbl_api_481_data_wqsearch",
+  "request" : {
+    "url" : "/VBL_API_481/data/WqSearch",
+    "method" : "OPTIONS"
+  },
+  "response" : {
+    "status" : 200,
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Access-Control-Allow-Origin" : "*",
+      "Access-Control-Allow-Methods" : "GET, POST, PUT",
+      "Access-Control-Max-Age" : "1728000",
+      "Date" : "Fri, 16 May 2025 20:47:40 GMT",
+      "Access-Control-Allow-Headers" : [ "Content-Type, Accept, authorization", "Content-Type, Accept, ssoBearer" ],
+      "X-Powered-By" : "ASP.NET"
+    }
+  },
+  "uuid" : "c2d7a370-72b8-4d1a-8d60-2f360eb31e51",
+  "persistent" : true,
+  "insertionIndex" : 5964
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "2dd59b04-57c6-4f4c-8b2c-88ba822a3b3f",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140BVBHSEVR07"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"BVBHSEVR0701\",\"teamThuisGUID\":\"BVBL1053HSE  2\",\"teamThuisNaam\":\"2B|SAFE Tienen HSE B\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1232HSE  4\",\"teamUitNaam\":\"BC Asse-Ternat HSE D\",\"teamUitKleur\":null,\"datumString\":\"17-08-2024\",\"jsDTCode\":1723919400000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140BVBHSEVR\",\"pouleNaam\":\"Beker van Vlaams-Brabant Heren Voorronde\",\"gespeeld\":\"G\",\"uitslag\":\" 29- 53\",\"beginTijd\":\"18.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":null,\"maxSpelersAndereCat\":0,\"minLeeftijd\":0,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"17-08-2024 20:02\",\"key\":\"4BVBL24259140BVBHSEVR07\",\"type\":4,\"guid\":\"BVBL24259140BVBHSEVR07\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:29 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2dd59b04-57c6-4f4c-8b2c-88ba822a3b3f",
+  "persistent" : true,
+  "insertionIndex" : 5570
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "c6fd6f71-1d1d-40eb-b978-69d27bf5f245",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL756860"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"756860\",\"vnaam\":\"Bart\",\"anaam\":\"Verbruggen\",\"sGebDat\":\"10-02-1983\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1365\"],\"orgStam3\":[\"2464\"],\"orgLMS3\":[\"BVBLAL, 26-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1365\",\"orgNaam\":\"Londerzeelse Dunkers\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"26-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL756860\",\"type\":1,\"guid\":\"BVBL756860\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c6fd6f71-1d1d-40eb-b978-69d27bf5f245",
+  "persistent" : true,
+  "insertionIndex" : 2725
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "604b8fa3-47a6-4913-8c55-db2e08e81351",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL146539"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"138888\",\"vnaam\":\"Patrick\",\"anaam\":\"Thierens\",\"sGebDat\":\"07-09-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"7973\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1188\"],\"orgStam3\":[\"1483\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"29-06-1992\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1209\",\"orgNaam\":\"Fellows Ekeren BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"16-10-2000\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1197\",\"orgNaam\":\"Koninklijke Basics Melsele-Beveren\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"03/232 02 48\",\"email\":\"thierensp@gmail.com\",\"key\":\"1BVBL146539\",\"type\":1,\"guid\":\"BVBL146539\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "604b8fa3-47a6-4913-8c55-db2e08e81351",
+  "persistent" : true,
+  "scenarioName" : "scenario-54-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-54-VBL_API_481-data-RelationByrelGuid-9",
+  "newScenarioState" : "scenario-54-VBL_API_481-data-RelationByrelGuid-10",
+  "insertionIndex" : 167
+}

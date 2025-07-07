@@ -1,0 +1,38 @@
+{
+  "id" : "76edc9bc-704c-4282-957c-025f94c27983",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL637851"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"637854\",\"vnaam\":\"Scavo\",\"anaam\":\"Van de Rostyne\",\"sGebDat\":\"12-02-2002\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0212\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1234\"],\"orgStam3\":[\"1717\"],\"orgLMS3\":[\"BVBLSL, 01-07-2018\"],\"lms\":[{\"orgGuid\":\"BVBL1234\",\"orgNaam\":\"Royal Tigers Evergem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1253\",\"orgNaam\":\"BBC Assenede\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"02-07-2009\",\"datTotM\":\"30-06-2018\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0499/70.04.38\",\"email\":\"scavovdr@gmail.com\",\"key\":\"1BVBL637851\",\"type\":1,\"guid\":\"BVBL637851\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:43 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "76edc9bc-704c-4282-957c-025f94c27983",
+  "persistent" : true,
+  "insertionIndex" : 3233
+}

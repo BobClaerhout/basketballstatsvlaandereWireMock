@@ -1,0 +1,33 @@
+{
+  "id" : "b6ecd107-05c7-44b6-9fdd-fd9b6c9d997e",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE92CAB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE92CAB01\",\"teamThuisGUID\":\"BVBL1207HSE  1\",\"teamThuisNaam\":\"BBC Wobac Sint-Stevens-Woluwe HSE R\",\"teamThuisKleur\":\"#000000\",\"teamUitGUID\":\"BVBL1053HSE  3\",\"teamUitNaam\":\"2B|SAFE Tienen HSE R\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"05-04-2025\",\"jsDTCode\":1743884100000,\"accommGUID\":\"BVBL500276\",\"accommodatieDoc\":{\"naam\":\"Gemeentelijke Sporthal Sint-Stevens-Woluwe\",\"adres\":{\"straat\":\"Leuvensesteenweg\",\"huisNr\":\"194\",\"huisNrToev\":null,\"postcode\":\"1932\",\"plaats\":\"Sint-Stevens-Woluwe\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL500276\",\"type\":5,\"guid\":\"BVBL500276\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE92C\",\"pouleNaam\":\"Recreatie Heren Vlaams-Brabant R2 C\",\"gespeeld\":\"G\",\"uitslag\":\" 62- 56\",\"beginTijd\":\"20.15\",\"wedOff\":[],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"N\",\"maxSpelersAndereCat\":12,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"05-04-2025 21:41\",\"key\":\"4BVBL24259140VBHSE92CAB\",\"type\":4,\"guid\":\"BVBL24259140VBHSE92CAB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b6ecd107-05c7-44b6-9fdd-fd9b6c9d997e",
+  "persistent" : true,
+  "insertionIndex" : 5907
+}

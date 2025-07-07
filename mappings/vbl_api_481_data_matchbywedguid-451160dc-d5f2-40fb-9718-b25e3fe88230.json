@@ -1,0 +1,33 @@
+{
+  "id" : "451160dc-d5f2-40fb-9718-b25e3fe88230",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE91RAG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE91RAG18\",\"teamThuisGUID\":\"BVBL1107HSE  5\",\"teamThuisNaam\":\"Basket Club Groot Dilbeek HSE R\",\"teamThuisKleur\":null,\"teamUitGUID\":\"BVBL1053HSE  3\",\"teamUitNaam\":\"2B|SAFE Tienen HSE R\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"15-02-2025\",\"jsDTCode\":1739642400000,\"accommGUID\":\"BVBL500038\",\"accommodatieDoc\":{\"naam\":\"Ten Gaerde\",\"adres\":{\"straat\":\"J. Mertensstraat\",\"huisNr\":\"27\",\"huisNrToev\":null,\"postcode\":\"1702\",\"plaats\":\"Groot-Bijgaarden\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL500038\",\"type\":5,\"guid\":\"BVBL500038\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE91R\",\"pouleNaam\":\"Recreatie Heren Vlaams-Brabant\",\"gespeeld\":\"G\",\"uitslag\":\" 63- 50\",\"beginTijd\":\"18.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"N\",\"maxSpelersAndereCat\":12,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"15-02-2025 19:35\",\"key\":\"4BVBL24259140VBHSE91RAG\",\"type\":4,\"guid\":\"BVBL24259140VBHSE91RAG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "451160dc-d5f2-40fb-9718-b25e3fe88230",
+  "persistent" : true,
+  "insertionIndex" : 5817
+}

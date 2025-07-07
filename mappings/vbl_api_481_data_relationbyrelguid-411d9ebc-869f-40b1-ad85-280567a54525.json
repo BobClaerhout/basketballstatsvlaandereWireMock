@@ -1,0 +1,38 @@
+{
+  "id" : "411d9ebc-869f-40b1-ad85-280567a54525",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL720001"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"720001\",\"vnaam\":\"Stefano\",\"anaam\":\"Carli\",\"sGebDat\":\"31-05-1989\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1466\"],\"orgStam3\":[\"5036\"],\"orgLMS3\":[\"BVBLSL, 26-09-2018\"],\"lms\":[{\"orgGuid\":\"BVBL1466\",\"orgNaam\":\"WIZ Basket Leuven\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"26-09-2018\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1466HSE  2\",\"naam\":\"WIZ Basket Leuven HSE B\",\"info\":\"Speler\",\"speelNivo\":1300}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL720001\",\"type\":1,\"guid\":\"BVBL720001\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:52 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "411d9ebc-869f-40b1-ad85-280567a54525",
+  "persistent" : true,
+  "insertionIndex" : 2963
+}

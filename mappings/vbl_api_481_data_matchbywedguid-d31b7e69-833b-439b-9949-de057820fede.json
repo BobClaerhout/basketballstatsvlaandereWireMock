@@ -1,0 +1,35 @@
+{
+  "id" : "d31b7e69-833b-439b-9949-de057820fede",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1641UDE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1641UDE03\",\"teamThuisGUID\":\"BVBL1238J16  2\",\"teamThuisNaam\":\"Toyota Wouters Diest J16 B\",\"teamThuisKleur\":null,\"teamUitGUID\":\"BVBL1053J16  2\",\"teamUitNaam\":\"2B|SAFE Tienen J16 B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"22-09-2024\",\"jsDTCode\":1727011800000,\"accommGUID\":\"BVBL100194\",\"accommodatieDoc\":{\"naam\":\"Sporthal De Prins\",\"adres\":{\"straat\":\"Nijverheidslaan\",\"huisNr\":\"14\",\"huisNrToev\":null,\"postcode\":\"3290\",\"plaats\":\"Diest\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100194\",\"type\":5,\"guid\":\"BVBL100194\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1641U\",\"pouleNaam\":\"U16 Niveau 4 U\",\"gespeeld\":\"G\",\"uitslag\":\" 50- 42\",\"beginTijd\":\"13.30\",\"wedOff\":[\"Glenn Wijshof\",\"Davy Put\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"22-09-2024 15:02\",\"key\":\"4BVBL24259170INJ1641UDE\",\"type\":4,\"guid\":\"BVBL24259170INJ1641UDE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:45 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d31b7e69-833b-439b-9949-de057820fede",
+  "persistent" : true,
+  "scenarioName" : "scenario-471-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "scenario-471-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 1884
+}

@@ -1,0 +1,40 @@
+{
+  "id" : "0c1c9b5e-6081-4a3f-937e-b0f0f375dfdd",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL137420"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"83848\",\"vnaam\":\"Jurgen\",\"anaam\":\"Kockaerts\",\"sGebDat\":\"27-01-1972\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1172\"],\"orgStam3\":[\"1419\"],\"orgLMS3\":[\"BVBLAL, 20-10-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1172\",\"orgNaam\":\"Betekom Bullets\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"20-10-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-11-1987\",\"datTotM\":\"01-07-1989\",\"commStatus\":null},{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"22-09-2014\",\"datTotM\":\"19-10-2021\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL137420\",\"type\":1,\"guid\":\"BVBL137420\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:12 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0c1c9b5e-6081-4a3f-937e-b0f0f375dfdd",
+  "persistent" : true,
+  "scenarioName" : "scenario-218-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-218-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 1551
+}

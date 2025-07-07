@@ -1,0 +1,36 @@
+{
+  "id" : "b38ac895-ea78-429d-8453-941f9ee4b54d",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1641TEB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1641TEB02\",\"teamThuisGUID\":\"BVBL1053J16  3\",\"teamThuisNaam\":\"2B|SAFE Tienen J16 C\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1163J16  1\",\"teamUitNaam\":\"L.S.V. Basket Landen J16 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"14-09-2024\",\"jsDTCode\":1726304400000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1641T\",\"pouleNaam\":\"U16 Niveau 4 T\",\"gespeeld\":\"G\",\"uitslag\":\" 21-112\",\"beginTijd\":\"09.00\",\"wedOff\":[\"Gunther Sablon\",\"Patrick Henrioulle\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"14-09-2024 10:27\",\"key\":\"4BVBL24259170INJ1641TEB\",\"type\":4,\"guid\":\"BVBL24259170INJ1641TEB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:29 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b38ac895-ea78-429d-8453-941f9ee4b54d",
+  "persistent" : true,
+  "scenarioName" : "scenario-453-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-453-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 5598
+}

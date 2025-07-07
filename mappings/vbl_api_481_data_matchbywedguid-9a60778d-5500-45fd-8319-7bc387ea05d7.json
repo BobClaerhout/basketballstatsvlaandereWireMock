@@ -1,0 +1,33 @@
+{
+  "id" : "9a60778d-5500-45fd-8319-7bc387ea05d7",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1621DEA"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1621DEA05\",\"teamThuisGUID\":\"BVBL1053J16  1\",\"teamThuisNaam\":\"2B|SAFE Tienen J16 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1225J16  1\",\"teamUitNaam\":\"Campinia Dessel-Retie J16 A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"06-10-2024\",\"jsDTCode\":1728207000000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1621D\",\"pouleNaam\":\"U16 Niveau 2 D\",\"gespeeld\":\"G\",\"uitslag\":\" 79- 83\",\"beginTijd\":\"09.30\",\"wedOff\":[\"Thomas Masalar\",\"Marc Boonen\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681620},\"sDatMut\":\"06-10-2024 11:27\",\"key\":\"4BVBL24259170INJ1621DEA\",\"type\":4,\"guid\":\"BVBL24259170INJ1621DEA\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:27 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9a60778d-5500-45fd-8319-7bc387ea05d7",
+  "persistent" : true,
+  "insertionIndex" : 5641
+}

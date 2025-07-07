@@ -1,0 +1,38 @@
+{
+  "id" : "36cf06f1-d2a1-4b7b-a69b-8979aac21ab8",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL55387"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"49483\",\"vnaam\":\"Nick\",\"anaam\":\"Dewingaerden\",\"sGebDat\":\"14-07-1987\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1322\"],\"orgStam3\":[\"2294\"],\"orgLMS3\":[\"BVBLSL, 01-07-2009\"],\"lms\":[{\"orgGuid\":\"BVBL1322\",\"orgNaam\":\"Notre Dame Blue Tigers Leuven\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1064\",\"orgNaam\":\"Vastiau Basket Leuven - Brt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"14-10-1993\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2009\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL55387\",\"type\":1,\"guid\":\"BVBL55387\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:11 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "36cf06f1-d2a1-4b7b-a69b-8979aac21ab8",
+  "persistent" : true,
+  "insertionIndex" : 1559
+}

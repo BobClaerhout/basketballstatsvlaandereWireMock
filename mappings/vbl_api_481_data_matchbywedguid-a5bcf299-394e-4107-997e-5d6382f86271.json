@@ -1,0 +1,33 @@
+{
+  "id" : "a5bcf299-394e-4107-997e-5d6382f86271",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BGK"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BGK07\",\"teamThuisGUID\":\"BVBL1229HSE  1\",\"teamThuisNaam\":\"Olicsa Antwerpen HSE A\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1321HSE  1\",\"teamUitNaam\":\"BBC Coveco Niel HSE A\",\"teamUitKleur\":\"#ffff00\",\"datumString\":\"19-10-2024\",\"jsDTCode\":1729364400000,\"accommGUID\":\"BVBL500373\",\"accommodatieDoc\":{\"naam\":\"Sporthal St-Ludgardis\",\"adres\":{\"straat\":\"Begijnenstraat\",\"huisNr\":\"49\",\"huisNrToev\":null,\"postcode\":\"2000\",\"plaats\":\"Antwerpen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL500373\",\"type\":5,\"guid\":\"BVBL500373\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 65- 35\",\"beginTijd\":\"19.00\",\"wedOff\":[\"Patrick Thierens\",\"Christoph Meyer\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"19-10-2024 21:06\",\"key\":\"4BVBL24259110ANHSE21BGK\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BGK\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a5bcf299-394e-4107-997e-5d6382f86271",
+  "persistent" : true,
+  "insertionIndex" : 1289
+}

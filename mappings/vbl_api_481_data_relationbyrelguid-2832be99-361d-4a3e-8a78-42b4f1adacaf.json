@@ -1,0 +1,38 @@
+{
+  "id" : "2832be99-361d-4a3e-8a78-42b4f1adacaf",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL726068"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"726068\",\"vnaam\":\"Laura\",\"anaam\":\"Habex\",\"sGebDat\":\"26-08-2008\",\"mvo\":\"V\",\"cat\":\"M19\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1417\"],\"orgStam3\":[\"2599\"],\"orgLMS3\":[\"BVBLSL, 01-07-2020\"],\"lms\":[{\"orgGuid\":\"BVBL1417\",\"orgNaam\":\"Femina Habac Sint-Truiden\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1515\",\"orgNaam\":\"BBC Lions Kambergen Zelem-Halen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"12-09-2019\",\"datTotM\":\"30-06-2020\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"laura.habex@icloud.com\",\"key\":\"1BVBL726068\",\"type\":1,\"guid\":\"BVBL726068\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2832be99-361d-4a3e-8a78-42b4f1adacaf",
+  "persistent" : true,
+  "insertionIndex" : 2688
+}

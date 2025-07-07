@@ -1,0 +1,33 @@
+{
+  "id" : "44b5a609-56c5-4a95-a14b-e5b4d0e486db",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1432IDE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1432IDE03\",\"teamThuisGUID\":\"BVBL1447G14  1\",\"teamThuisNaam\":\"Hageland United G14 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1053G14  1\",\"teamUitNaam\":\"2B|SAFE Tienen G14 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"05-04-2025\",\"jsDTCode\":1743868800000,\"accommGUID\":\"BVBL500075\",\"accommodatieDoc\":{\"naam\":\"Sporthal Lubbeek\",\"adres\":{\"straat\":\"Gellenberg\",\"huisNr\":\"14\",\"huisNrToev\":null,\"postcode\":\"3210\",\"plaats\":\"Lubbeek\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL500075\",\"type\":5,\"guid\":\"BVBL500075\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1432I\",\"pouleNaam\":\"U14 Niveau 3 R2 I\",\"gespeeld\":\"G\",\"uitslag\":\" 82- 61\",\"beginTijd\":\"16.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20130101\",\"sMaxGebDat\":\"20141231\",\"speelNivo\":721430},\"sDatMut\":\"05-04-2025 17:34\",\"key\":\"4BVBL24259170ING1432IDE\",\"type\":4,\"guid\":\"BVBL24259170ING1432IDE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "44b5a609-56c5-4a95-a14b-e5b4d0e486db",
+  "persistent" : true,
+  "insertionIndex" : 5909
+}

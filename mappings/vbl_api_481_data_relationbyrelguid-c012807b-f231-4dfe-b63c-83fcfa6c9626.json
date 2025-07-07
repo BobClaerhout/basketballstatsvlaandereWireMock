@@ -1,0 +1,38 @@
+{
+  "id" : "c012807b-f231-4dfe-b63c-83fcfa6c9626",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL665748"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"665755\",\"vnaam\":\"Paul\",\"anaam\":\"Breedstraet\",\"sGebDat\":\"25-04-1970\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1396\"],\"orgStam3\":[\"2551\"],\"orgLMS3\":[\"BVBLAL, 16-01-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1396\",\"orgNaam\":\"Red Dragons Huldenberg\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"16-01-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0474483389\",\"email\":\"paul.breedstraet@telenet.be\",\"key\":\"1BVBL665748\",\"type\":1,\"guid\":\"BVBL665748\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c012807b-f231-4dfe-b63c-83fcfa6c9626",
+  "persistent" : true,
+  "insertionIndex" : 2713
+}

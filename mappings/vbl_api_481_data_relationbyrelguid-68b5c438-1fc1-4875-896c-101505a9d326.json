@@ -1,0 +1,38 @@
+{
+  "id" : "68b5c438-1fc1-4875-896c-101505a9d326",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL751093"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"751093\",\"vnaam\":\"Jan\",\"anaam\":\"De Rijck\",\"sGebDat\":\"11-05-1979\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0511\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1442\"],\"orgStam3\":[\"5010\"],\"orgLMS3\":[\"BVBLAL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1442\",\"orgNaam\":\"Fenics Leuven BBC\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1447\",\"orgNaam\":\"Hageland United\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"12-01-2023\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0485477773\",\"email\":\"janderijck1@gmail.com\",\"key\":\"1BVBL751093\",\"type\":1,\"guid\":\"BVBL751093\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:52 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "68b5c438-1fc1-4875-896c-101505a9d326",
+  "persistent" : true,
+  "insertionIndex" : 2966
+}

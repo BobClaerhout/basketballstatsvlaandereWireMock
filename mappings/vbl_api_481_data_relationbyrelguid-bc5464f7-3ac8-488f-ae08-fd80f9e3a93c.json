@@ -1,0 +1,38 @@
+{
+  "id" : "bc5464f7-3ac8-488f-ae08-fd80f9e3a93c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL710004"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"710004\",\"vnaam\":\"Jonas\",\"anaam\":\"Vanhees\",\"sGebDat\":\"02-04-2009\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":\"0402\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1116\"],\"orgStam3\":[\"1170\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1116\",\"orgNaam\":\"B.C. Gems Diepenbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1190\",\"orgNaam\":\"Bilzerse BC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"26-10-2016\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1116J16  1\",\"naam\":\"B.C. Gems Diepenbeek J16 A\",\"info\":\"Speler\",\"speelNivo\":681620}],\"macthesAccepted\":null,\"telefoon\":\"0485917342\",\"email\":\"jonas.vanhees@psdiepenbeek.be\",\"key\":\"1BVBL710004\",\"type\":1,\"guid\":\"BVBL710004\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "bc5464f7-3ac8-488f-ae08-fd80f9e3a93c",
+  "persistent" : true,
+  "insertionIndex" : 2833
+}

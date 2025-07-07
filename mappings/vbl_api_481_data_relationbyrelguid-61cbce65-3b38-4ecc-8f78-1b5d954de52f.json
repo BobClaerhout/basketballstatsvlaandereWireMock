@@ -1,0 +1,38 @@
+{
+  "id" : "61cbce65-3b38-4ecc-8f78-1b5d954de52f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL80847"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"135108\",\"vnaam\":\"Nico\",\"anaam\":\"Steenssens\",\"sGebDat\":\"16-03-1983\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1102\"],\"orgStam3\":[\"1068\"],\"orgLMS3\":[\"BVBLAL, 04-02-2020\"],\"lms\":[{\"orgGuid\":\"BVBL1102\",\"orgNaam\":\"Geranimo Bornem Basket\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"04-02-2020\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1102\",\"orgNaam\":\"Geranimo Bornem Basket\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"08-02-1991\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1212\",\"orgNaam\":\"S.K.Eternit Kapelle o/d Bos\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2006\",\"datTotM\":\"30-06-2007\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL80847\",\"type\":1,\"guid\":\"BVBL80847\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "61cbce65-3b38-4ecc-8f78-1b5d954de52f",
+  "persistent" : true,
+  "insertionIndex" : 3054
+}

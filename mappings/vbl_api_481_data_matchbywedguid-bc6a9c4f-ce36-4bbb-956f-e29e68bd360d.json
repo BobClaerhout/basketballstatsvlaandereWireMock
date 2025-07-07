@@ -1,0 +1,33 @@
+{
+  "id" : "bc6a9c4f-ce36-4bbb-956f-e29e68bd360d",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24251251OR00185204"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"OR0018520401\",\"teamThuisGUID\":\"BVBL1251HSE  1\",\"teamThuisNaam\":\"BBC Geel HSE A\",\"teamThuisKleur\":\"#ffff00\",\"teamUitGUID\":\"BVBL1053HSE  1\",\"teamUitNaam\":\"2B|SAFE Tienen HSE A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"25-08-2024\",\"jsDTCode\":1724605200000,\"accommGUID\":\"BVBL500028\",\"accommodatieDoc\":{\"naam\":\"Axion\",\"adres\":{\"straat\":\"Zwaarvoerdersspoor\",\"huisNr\":\"1\",\"huisNrToev\":null,\"postcode\":\"2440\",\"plaats\":\"Geel\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL500028\",\"type\":5,\"guid\":\"BVBL500028\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24251251OR001852\",\"pouleNaam\":\"BBC Geel OEFEN\",\"gespeeld\":\"G\",\"uitslag\":\" 86- 62\",\"beginTijd\":\"17.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":0,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":null,\"sDatMut\":\"25-08-2024 19:00\",\"key\":\"4BVBL24251251OR00185204\",\"type\":4,\"guid\":\"BVBL24251251OR00185204\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:29 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "bc6a9c4f-ce36-4bbb-956f-e29e68bd360d",
+  "persistent" : true,
+  "insertionIndex" : 5573
+}

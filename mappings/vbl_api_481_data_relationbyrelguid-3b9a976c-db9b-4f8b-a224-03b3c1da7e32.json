@@ -1,0 +1,41 @@
+{
+  "id" : "3b9a976c-db9b-4f8b-a224-03b3c1da7e32",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL631563"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"631566\",\"vnaam\":\"Jan\",\"anaam\":\"Hannes\",\"sGebDat\":\"08-05-1971\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0508\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1251\"],\"orgStam3\":[\"1852\"],\"orgLMS3\":[\"BVBLSL, 01-07-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1251\",\"orgNaam\":\"BBC Geel\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1251\",\"orgNaam\":\"BBC Geel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"18-02-2008\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1167\",\"orgNaam\":\"Rucon Gembo Koninklijke basketbalclub Borgerhout\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1147\",\"orgNaam\":\"Red Vic Wilrijk\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"30-06-2015\",\"commStatus\":null},{\"orgGuid\":\"BVBL1167\",\"orgNaam\":\"Rucon Gembo Koninklijke basketbalclub Borgerhout\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2015\",\"datTotM\":\"30-06-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1251\",\"orgNaam\":\"BBC Geel\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1152\",\"orgNaam\":\"KBBC T&T Turnhout\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0496/567802\",\"email\":\"jan.hannes2@telenet.be\",\"key\":\"1BVBL631563\",\"type\":1,\"guid\":\"BVBL631563\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "3b9a976c-db9b-4f8b-a224-03b3c1da7e32",
+  "persistent" : true,
+  "scenarioName" : "scenario-45-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-45-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 644
+}

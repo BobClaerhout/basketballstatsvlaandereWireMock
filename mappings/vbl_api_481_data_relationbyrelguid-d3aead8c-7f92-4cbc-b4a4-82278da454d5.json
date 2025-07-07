@@ -1,0 +1,40 @@
+{
+  "id" : "d3aead8c-7f92-4cbc-b4a4-82278da454d5",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL752142"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"752142\",\"vnaam\":\"Quinten\",\"anaam\":\"Theunis\",\"sGebDat\":\"29-12-2009\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLSL, 16-03-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"16-03-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1053J16  2\",\"naam\":\"2B|SAFE Tienen J16 B\",\"info\":\"Speler\",\"speelNivo\":681640}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"theunis.quinten@gmail.com\",\"key\":\"1BVBL752142\",\"type\":1,\"guid\":\"BVBL752142\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:31 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d3aead8c-7f92-4cbc-b4a4-82278da454d5",
+  "persistent" : true,
+  "scenarioName" : "scenario-507-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-507-VBL_API_481-data-RelationByrelGuid-4",
+  "insertionIndex" : 2115
+}

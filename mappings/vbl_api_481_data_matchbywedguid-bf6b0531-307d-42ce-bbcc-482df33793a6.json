@@ -1,0 +1,33 @@
+{
+  "id" : "bf6b0531-307d-42ce-bbcc-482df33793a6",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BJF"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BJF07\",\"teamThuisGUID\":\"BVBL1505HSE  3\",\"teamThuisNaam\":\"Phantoms Basket Boom HSE C\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1006HSE  2\",\"teamUitNaam\":\"Mercurius BBC Berchem HSE B\",\"teamUitKleur\":\"#800080\",\"datumString\":\"19-10-2024\",\"jsDTCode\":1729360800000,\"accommGUID\":\"BVBL600009\",\"accommodatieDoc\":{\"naam\":\"Braxhall\",\"adres\":{\"straat\":\"Kapelstraat\",\"huisNr\":\"143\",\"huisNrToev\":null,\"postcode\":\"2850\",\"plaats\":\"Boom\",\"land\":\"BE\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL600009\",\"type\":5,\"guid\":\"BVBL600009\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 55- 75\",\"beginTijd\":\"18.00\",\"wedOff\":[\"Ralph Heye\",\"Yves Knubben\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"19-10-2024 19:31\",\"key\":\"4BVBL24259110ANHSE21BJF\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BJF\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "bf6b0531-307d-42ce-bbcc-482df33793a6",
+  "persistent" : true,
+  "insertionIndex" : 1292
+}

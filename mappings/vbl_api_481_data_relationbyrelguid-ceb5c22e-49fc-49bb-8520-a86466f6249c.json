@@ -1,0 +1,38 @@
+{
+  "id" : "ceb5c22e-49fc-49bb-8520-a86466f6249c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL716200"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"716200\",\"vnaam\":\"Ubeed\",\"anaam\":\"Butt\",\"sGebDat\":\"14-12-2004\",\"mvo\":\"M\",\"cat\":\"J21\",\"pincode\":\"1212\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1107\"],\"orgStam3\":[\"1114\"],\"orgLMS3\":[\"BVBLSL, 14-11-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1107\",\"orgNaam\":\"Basket Club Groot Dilbeek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"14-11-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMASTC\",\"sKMDatInv\":\"15-07-2022\",\"sKMDatEind\":\"15-07-2022\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAS2C\",\"sKMDatInv\":\"27-08-2023\",\"sKMDatEind\":\"27-08-2023\"}],\"teams\":[{\"teamGuid\":\"BVBL1107J21  1\",\"naam\":\"Basket Club Groot Dilbeek J21 A\",\"info\":\"Speler\",\"speelNivo\":582130},{\"teamGuid\":\"BVBL1107G12  2\",\"naam\":\"Basket Club Groot Dilbeek G12 B\",\"info\":\"Assistent\",\"speelNivo\":761240}],\"macthesAccepted\":null,\"telefoon\":\"0472 80 68 60\",\"email\":\"ubeedvoetbal@gmail.com\",\"key\":\"1BVBL716200\",\"type\":1,\"guid\":\"BVBL716200\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ceb5c22e-49fc-49bb-8520-a86466f6249c",
+  "persistent" : true,
+  "insertionIndex" : 2945
+}

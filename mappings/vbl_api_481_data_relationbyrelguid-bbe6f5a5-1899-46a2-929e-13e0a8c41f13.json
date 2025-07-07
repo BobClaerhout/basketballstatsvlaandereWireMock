@@ -1,0 +1,38 @@
+{
+  "id" : "bbe6f5a5-1899-46a2-929e-13e0a8c41f13",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL702744"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"702744\",\"vnaam\":\"Siebe\",\"anaam\":\"De Fauw\",\"sGebDat\":\"25-01-2008\",\"mvo\":\"M\",\"cat\":\"J18\",\"pincode\":\"0125\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1130\"],\"orgStam3\":[\"1221\"],\"orgLMS3\":[\"BVBLSL, 01-10-2015\"],\"lms\":[{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-10-2015\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1130J18  1\",\"naam\":\"Basket Zonhoven J18 A\",\"info\":\"Speler\",\"speelNivo\":641810}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"siebe.defauw@gmail.com\",\"key\":\"1BVBL702744\",\"type\":1,\"guid\":\"BVBL702744\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:52 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "bbe6f5a5-1899-46a2-929e-13e0a8c41f13",
+  "persistent" : true,
+  "insertionIndex" : 2956
+}

@@ -1,0 +1,40 @@
+{
+  "id" : "c5ee164f-feb6-4ce0-bd76-94e171e9071b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL119615"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"97583\",\"vnaam\":\"Tom\",\"anaam\":\"Manghelinckx\",\"sGebDat\":\"24-08-1981\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1163\"],\"orgStam3\":[\"1372\"],\"orgLMS3\":[\"BVBLSL, 02-12-1988\"],\"lms\":[{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"02-12-1988\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"29-06-2014\",\"sKMDatEind\":\"29-06-2014\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1163G14  1\",\"naam\":\"L.S.V. Basket Landen G14 A\",\"info\":\"Assistent\",\"speelNivo\":721430}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL119615\",\"type\":1,\"guid\":\"BVBL119615\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:17 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c5ee164f-feb6-4ce0-bd76-94e171e9071b",
+  "persistent" : true,
+  "scenarioName" : "scenario-534-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-534-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2466
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "2d5213de-40f4-44f2-911f-f4f66cf1603e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL666518"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"666525\",\"vnaam\":\"Tania\",\"anaam\":\"Drissen\",\"sGebDat\":\"28-02-1971\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1396\"],\"orgStam3\":[\"2551\"],\"orgLMS3\":[\"BVBLAL, 05-06-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1396\",\"orgNaam\":\"Red Dragons Huldenberg\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"05-06-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0498/91 93 24\",\"email\":\"tania.drissen@gmail.com\",\"key\":\"1BVBL666518\",\"type\":1,\"guid\":\"BVBL666518\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:42 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2d5213de-40f4-44f2-911f-f4f66cf1603e",
+  "persistent" : true,
+  "insertionIndex" : 3244
+}

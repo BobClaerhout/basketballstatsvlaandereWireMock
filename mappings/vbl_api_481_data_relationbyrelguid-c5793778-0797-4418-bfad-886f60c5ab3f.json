@@ -1,0 +1,38 @@
+{
+  "id" : "c5793778-0797-4418-bfad-886f60c5ab3f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL649389"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"649394\",\"vnaam\":\"Arne\",\"anaam\":\"Cleymans\",\"sGebDat\":\"31-03-2004\",\"mvo\":\"M\",\"cat\":\"J21\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1365\"],\"orgStam3\":[\"2464\"],\"orgLMS3\":[\"BVBLSL, 27-04-2011\"],\"lms\":[{\"orgGuid\":\"BVBL1365\",\"orgNaam\":\"Londerzeelse Dunkers\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"27-04-2011\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1365J21  1\",\"naam\":\"Londerzeelse Dunkers J21 A\",\"info\":\"Speler\",\"speelNivo\":582130}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL649389\",\"type\":1,\"guid\":\"BVBL649389\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:51 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c5793778-0797-4418-bfad-886f60c5ab3f",
+  "persistent" : true,
+  "insertionIndex" : 2998
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "79c7db1e-2e32-482c-b952-b9a1479f7662",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INM1232ADB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INM1232ADB08\",\"teamThuisGUID\":\"BVBL1053M12  1\",\"teamThuisNaam\":\"2B|SAFE Tienen M12 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1309M12  1\",\"teamUitNaam\":\"Kangoeroes Basket Mechelen M12 A\",\"teamUitKleur\":\"#0000ff\",\"datumString\":\"23-02-2025\",\"jsDTCode\":1740317400000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INM1232A\",\"pouleNaam\":\"U12 Meisjes Niveau 3 R2 A\",\"gespeeld\":\"G\",\"uitslag\":\" 60- 45\",\"beginTijd\":\"13.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"12\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":7,\"sMinGebDat\":\"20130101\",\"sMaxGebDat\":\"20161231\",\"speelNivo\":761240},\"sDatMut\":\"23-02-2025 15:06\",\"key\":\"4BVBL24259170INM1232ADB\",\"type\":4,\"guid\":\"BVBL24259170INM1232ADB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "79c7db1e-2e32-482c-b952-b9a1479f7662",
+  "persistent" : true,
+  "insertionIndex" : 5841
+}

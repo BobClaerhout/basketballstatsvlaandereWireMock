@@ -1,0 +1,38 @@
+{
+  "id" : "589999c4-df3c-452a-8496-9a83a371d211",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL238348"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"280307\",\"vnaam\":\"Yargo\",\"anaam\":\"Van Der Sande\",\"sGebDat\":\"02-12-1994\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0212\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1147\"],\"orgStam3\":[\"1304\"],\"orgLMS3\":[\"BVBLSL, 01-07-2002\"],\"lms\":[{\"orgGuid\":\"BVBL1147\",\"orgNaam\":\"Red Vic Wilrijk\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1192\",\"orgNaam\":\"Soba Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"10-09-2001\",\"datTotM\":\"30-06-2002\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"03/829.12.38\",\"email\":\"yargoke12@hotmail.com\",\"key\":\"1BVBL238348\",\"type\":1,\"guid\":\"BVBL238348\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:05 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "589999c4-df3c-452a-8496-9a83a371d211",
+  "persistent" : true,
+  "insertionIndex" : 555
+}

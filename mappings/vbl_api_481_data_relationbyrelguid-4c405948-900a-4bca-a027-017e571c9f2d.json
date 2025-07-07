@@ -1,0 +1,38 @@
+{
+  "id" : "4c405948-900a-4bca-a027-017e571c9f2d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL165728"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"175525\",\"vnaam\":\"Bart\",\"anaam\":\"Moonen\",\"sGebDat\":\"07-05-1978\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1092\"],\"orgStam3\":[\"978\"],\"orgLMS3\":[\"BVBLAL, 02-07-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1092\",\"orgNaam\":\"Basket Malle\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"02-07-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1244\",\"orgNaam\":\"Aspi Sport Emblem - A\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"16-02-1994\",\"datTotM\":\"01-07-1998\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0470/95 34 81\",\"email\":\"voorzitter@basketmalle.be\",\"key\":\"1BVBL165728\",\"type\":1,\"guid\":\"BVBL165728\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "4c405948-900a-4bca-a027-017e571c9f2d",
+  "persistent" : true,
+  "insertionIndex" : 2712
+}

@@ -1,0 +1,40 @@
+{
+  "id" : "c03909aa-ec4d-4a1a-9304-96fe0d77800c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL198602"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"164928\",\"vnaam\":\"Bavo\",\"anaam\":\"Vincke\",\"sGebDat\":\"03-09-1971\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1971\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1173\"],\"orgStam3\":[\"1422\"],\"orgLMS3\":[\"BVBLSL, 01-07-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1173\",\"orgNaam\":\"Basket Willebroek\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1055\",\"orgNaam\":\"vzw Boom Basketbal Club\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"24-09-1981\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1321\",\"orgNaam\":\"BBC Coveco Niel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1204\",\"orgNaam\":\"Turuka '90 Willebroek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2005\",\"datTotM\":\"30-06-2014\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0475/214162\",\"email\":\"bavo.vincke@telenet.be\",\"key\":\"1BVBL198602\",\"type\":1,\"guid\":\"BVBL198602\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c03909aa-ec4d-4a1a-9304-96fe0d77800c",
+  "persistent" : true,
+  "scenarioName" : "scenario-71-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-71-VBL_API_481-data-RelationByrelGuid-5",
+  "insertionIndex" : 206
+}

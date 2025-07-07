@@ -1,0 +1,41 @@
+{
+  "id" : "624fb225-0037-46df-9e80-4746a203f9de",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL198988"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"176518\",\"vnaam\":\"Paul\",\"anaam\":\"Janssens\",\"sGebDat\":\"15-02-1953\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1447\"],\"orgStam3\":[\"5015\"],\"orgLMS3\":[\"BVBLSL, 01-07-2009\"],\"lms\":[{\"orgGuid\":\"BVBL1447\",\"orgNaam\":\"Hageland United\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1322\",\"orgNaam\":\"Notre Dame Blue Tigers Leuven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"03-05-1994\",\"datTotM\":\"30-06-2009\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL198988\",\"type\":1,\"guid\":\"BVBL198988\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "624fb225-0037-46df-9e80-4746a203f9de",
+  "persistent" : true,
+  "scenarioName" : "scenario-566-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-566-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3091
+}

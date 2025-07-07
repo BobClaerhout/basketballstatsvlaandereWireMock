@@ -1,0 +1,41 @@
+{
+  "id" : "e4f075bb-1b91-412c-b9c2-62ddf23d8811",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL625932"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"625935\",\"vnaam\":\"Kushtrim\",\"anaam\":\"Shoshaj\",\"sGebDat\":\"18-10-1999\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1018\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1309\"],\"orgStam3\":[\"2238\"],\"orgLMS3\":[\"BVBLSL, 01-07-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1309\",\"orgNaam\":\"Kangoeroes Basket Mechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1229\",\"orgNaam\":\"Olicsa Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"28-11-2006\",\"datTotM\":\"17-09-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1077\",\"orgNaam\":\"Eligio BBC Deurne\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"18-09-2009\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2015\",\"commStatus\":null},{\"orgGuid\":\"BVBL1004\",\"orgNaam\":\"Antwerp Giants\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2015\",\"datTotM\":\"30-06-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1025\",\"orgNaam\":\"Sobabee Bazel@Den Draver\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"05-10-2020\",\"sKMDatEind\":\"05-10-2020\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0485/99.38.91\",\"email\":\"kushtrim_shoshaj@hotmail.com\",\"key\":\"1BVBL625932\",\"type\":1,\"guid\":\"BVBL625932\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e4f075bb-1b91-412c-b9c2-62ddf23d8811",
+  "persistent" : true,
+  "scenarioName" : "scenario-111-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-111-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 656
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "eb0f341e-fa10-412e-a9c4-936e112adcff",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL93443"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"123909\",\"vnaam\":\"Daniel\",\"anaam\":\"Roelants\",\"sGebDat\":\"16-06-1960\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1122\"],\"orgStam3\":[\"1204\"],\"orgLMS3\":[\"BVBLSL, 26-08-1996\"],\"lms\":[{\"orgGuid\":\"BVBL1122\",\"orgNaam\":\"Basketbalclub Sint-Amands vzw\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"26-08-1996\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1023\",\"orgNaam\":\"BBC Willebroek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"03-09-1990\",\"datTotM\":\"25-08-1996\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATBVTS\",\"sKMDatInv\":\"01-01-1984\",\"sKMDatEind\":\"01-01-1984\"}],\"teams\":[{\"teamGuid\":\"BVBL1122J21  1\",\"naam\":\"Sint-Amands J21 A\",\"info\":\"Coach\",\"speelNivo\":582130},{\"teamGuid\":\"BVBL1122J18  1\",\"naam\":\"Sint-Amands J18 A\",\"info\":\"Coach\",\"speelNivo\":641840},{\"teamGuid\":\"BVBL1122G14  1\",\"naam\":\"Sint-Amands G14 A\",\"info\":\"Coach\",\"speelNivo\":721440},{\"teamGuid\":\"BVBL1122G12  2\",\"naam\":\"Sint-Amands G12 A\",\"info\":\"Coach\",\"speelNivo\":761240},{\"teamGuid\":\"BVBL1122G10  1\",\"naam\":\"Sint-Amands G10 A\",\"info\":\"Coach\",\"speelNivo\":801040},{\"teamGuid\":\"BVBL1122HSE  2\",\"naam\":\"Sint-Amands HSE B\",\"info\":\"Coach\",\"speelNivo\":1300},{\"teamGuid\":\"BVBL1122HSE  1\",\"naam\":\"Sint-Amands HSE A\",\"info\":\"Coach\",\"speelNivo\":1200}],\"macthesAccepted\":null,\"telefoon\":\"052/33.03.98\",\"email\":\"danny.roelants@bbcsam.be\",\"key\":\"1BVBL93443\",\"type\":1,\"guid\":\"BVBL93443\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "eb0f341e-fa10-412e-a9c4-936e112adcff",
+  "persistent" : true,
+  "scenarioName" : "scenario-15-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-15-VBL_API_481-data-RelationByrelGuid-7",
+  "newScenarioState" : "scenario-15-VBL_API_481-data-RelationByrelGuid-8",
+  "insertionIndex" : 321
+}

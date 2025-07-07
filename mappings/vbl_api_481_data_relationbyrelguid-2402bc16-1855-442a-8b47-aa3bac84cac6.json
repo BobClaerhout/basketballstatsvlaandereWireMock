@@ -1,0 +1,40 @@
+{
+  "id" : "2402bc16-1855-442a-8b47-aa3bac84cac6",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL668322"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"668329\",\"vnaam\":\"Staf\",\"anaam\":\"Janssens\",\"sGebDat\":\"16-01-2008\",\"mvo\":\"M\",\"cat\":\"J18\",\"pincode\":\"0116\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1255\"],\"orgStam3\":[\"1888\"],\"orgLMS3\":[\"BVBLSL, 01-07-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1255\",\"orgNaam\":\"GSG Aarschot\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1171\",\"orgNaam\":\"Clem Scherpenheuvel\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"22-09-2014\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1176\",\"orgNaam\":\"Basket Lummen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMASTC\",\"sKMDatInv\":\"18-10-2024\",\"sKMDatEind\":\"18-10-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1255J18  2\",\"naam\":\"GSG Aarschot J18 B\",\"info\":\"Speler\",\"speelNivo\":641830},{\"teamGuid\":\"BVBL1255G14  3\",\"naam\":\"GSG Aarschot G14 C\",\"info\":\"Coach\",\"speelNivo\":721440}],\"macthesAccepted\":null,\"telefoon\":\"0470200263\",\"email\":\"stafjanssens08@gmail.com\",\"key\":\"1BVBL668322\",\"type\":1,\"guid\":\"BVBL668322\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:15 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2402bc16-1855-442a-8b47-aa3bac84cac6",
+  "persistent" : true,
+  "scenarioName" : "scenario-542-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-542-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2524
+}

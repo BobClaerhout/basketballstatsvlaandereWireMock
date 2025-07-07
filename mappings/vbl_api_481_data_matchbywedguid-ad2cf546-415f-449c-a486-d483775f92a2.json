@@ -1,0 +1,33 @@
+{
+  "id" : "ad2cf546-415f-449c-a486-d483775f92a2",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259100BLAJ16PAAC"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"BLAJ16PAAC03\",\"teamThuisGUID\":\"BVBL1053J16  1\",\"teamThuisNaam\":\"2B|SAFE Tienen J16 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1136J16  1\",\"teamUitNaam\":\"BBC Falco Gent J16 A\",\"teamUitKleur\":\"#0000ff\",\"datumString\":\"30-11-2024\",\"jsDTCode\":1732977000000,\"accommGUID\":\"BVBL100137\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 2\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100137\",\"type\":5,\"guid\":\"BVBL100137\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259100BLAJ16PA\",\"pouleNaam\":\"Beker van Vlaanderen U16 Poule A\",\"gespeeld\":\"G\",\"uitslag\":\" 43-116\",\"beginTijd\":\"14.30\",\"wedOff\":[\"Patrick Henrioulle\",\"Glenn Wijshof\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":null,\"maxSpelersAndereCat\":0,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":-1},\"sDatMut\":\"30-11-2024 16:04\",\"key\":\"4BVBL24259100BLAJ16PAAC\",\"type\":4,\"guid\":\"BVBL24259100BLAJ16PAAC\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:25 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ad2cf546-415f-449c-a486-d483775f92a2",
+  "persistent" : true,
+  "insertionIndex" : 5721
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "1c629cf7-42f5-404b-8812-e0fa9aef6b3c",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL710836"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"710836\",\"vnaam\":\"Wim\",\"anaam\":\"Jansen\",\"sGebDat\":\"09-09-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1156\"],\"orgStam3\":[\"1351\"],\"orgLMS3\":[\"BVBLAL, 03-12-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1156\",\"orgNaam\":\"BBC Croonen Lommel\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"03-12-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL710836\",\"type\":1,\"guid\":\"BVBL710836\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:44 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "1c629cf7-42f5-404b-8812-e0fa9aef6b3c",
+  "persistent" : true,
+  "scenarioName" : "scenario-578-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-578-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3174
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "341a7585-5c2e-4f7d-a875-5d39adb638cd",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL704784"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"704784\",\"vnaam\":\"Valérie\",\"anaam\":\"De Preester\",\"sGebDat\":\"25-05-1977\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1261\"],\"orgStam3\":[\"1916\"],\"orgLMS3\":[\"BVBLSL, 21-10-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1261\",\"orgNaam\":\"BBC Haacht\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"21-10-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1070\",\"orgNaam\":\"Koninklijke BBC Wezen-Vrienden Geraardsbergen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"26-11-2015\",\"datTotM\":\"20-10-2021\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL704784\",\"type\":1,\"guid\":\"BVBL704784\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "341a7585-5c2e-4f7d-a875-5d39adb638cd",
+  "persistent" : true,
+  "insertionIndex" : 2842
+}

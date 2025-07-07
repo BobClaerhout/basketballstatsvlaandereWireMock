@@ -1,0 +1,38 @@
+{
+  "id" : "dca47096-5dd6-4744-aca9-00d24e1a87bc",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL67723"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"146367\",\"vnaam\":\"Tom\",\"anaam\":\"Van den Bossche\",\"sGebDat\":\"03-01-1974\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1226\"],\"orgStam3\":[\"1681\"],\"orgLMS3\":[\"BVBLAL, 04-08-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1226\",\"orgNaam\":\"Gent-Oost Eagles\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"04-08-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1085\",\"orgNaam\":\"Allgro Houtem Sportief\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"20-08-1992\",\"datTotM\":\"30-06-1996\",\"commStatus\":null},{\"orgGuid\":\"BVBL1061\",\"orgNaam\":\"BBC Helios SanoRice Zottegem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1996\",\"datTotM\":\"30-06-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1085\",\"orgNaam\":\"Allgro Houtem Sportief\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1999\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1136\",\"orgNaam\":\"BBC Falco Gent\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"13-07-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1142\",\"orgNaam\":\"KBBC Sparta Laarne\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"14-07-2005\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1142\",\"orgNaam\":\"KBBC Sparta Laarne\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"27-09-2011\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1142\",\"orgNaam\":\"KBBC Sparta Laarne\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"11-08-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1142\",\"orgNaam\":\"KBBC Sparta Laarne\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"12-08-2016\",\"datTotM\":\"30-06-2022\",\"commStatus\":null},{\"orgGuid\":\"BVBL1136\",\"orgNaam\":\"BBC Falco Gent\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"05-07-2022\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"05-09-2013\",\"sKMDatEind\":\"05-09-2013\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL67723\",\"type\":1,\"guid\":\"BVBL67723\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:43 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "dca47096-5dd6-4744-aca9-00d24e1a87bc",
+  "persistent" : true,
+  "insertionIndex" : 3232
+}

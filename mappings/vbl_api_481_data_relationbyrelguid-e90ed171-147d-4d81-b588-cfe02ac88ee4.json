@@ -1,0 +1,38 @@
+{
+  "id" : "e90ed171-147d-4d81-b588-cfe02ac88ee4",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL755223"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"755223\",\"vnaam\":\"Manuel\",\"anaam\":\"Queru\",\"sGebDat\":\"06-01-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0106\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1126\"],\"orgStam3\":[\"1216\"],\"orgLMS3\":[\"BVBLSL, 14-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1126\",\"orgNaam\":\"K. Vabco Mol BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"14-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"mqueru@hotmail.com\",\"key\":\"1BVBL755223\",\"type\":1,\"guid\":\"BVBL755223\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:57 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e90ed171-147d-4d81-b588-cfe02ac88ee4",
+  "persistent" : true,
+  "insertionIndex" : 2771
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "0a421997-fa51-4027-b83f-05ece5b87b46",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BEI"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BEI07\",\"teamThuisGUID\":\"BVBL1167HSE  4\",\"teamThuisNaam\":\"Rucon Gembo Borgerhout HSE D\",\"teamThuisKleur\":\"#00ff00\",\"teamUitGUID\":\"BVBL1181HSE  1\",\"teamUitNaam\":\"BBC Makeba Mariaburg Brasschaat HSE A\",\"teamUitKleur\":\"#0000ff\",\"datumString\":\"19-10-2024\",\"jsDTCode\":1729359000000,\"accommGUID\":\"BVBL100379\",\"accommodatieDoc\":{\"naam\":\"Sporthal Luysbekelaar\",\"adres\":{\"straat\":\"Luisbekelaar\",\"huisNr\":null,\"huisNrToev\":null,\"postcode\":\"2140\",\"plaats\":\"Borgerhout\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL100379\",\"type\":5,\"guid\":\"BVBL100379\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 73- 72\",\"beginTijd\":\"17.30\",\"wedOff\":[\"Sofie Verbandt\",\"Elisabeth Hernitscheck\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"19-10-2024 19:19\",\"key\":\"4BVBL24259110ANHSE21BEI\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BEI\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0a421997-fa51-4027-b83f-05ece5b87b46",
+  "persistent" : true,
+  "insertionIndex" : 1290
+}

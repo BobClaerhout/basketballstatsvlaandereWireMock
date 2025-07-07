@@ -1,0 +1,33 @@
+{
+  "id" : "eb618163-ae96-4529-aa33-057c49740594",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1642HDE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1642HDE03\",\"teamThuisGUID\":\"BVBL1125J16  4\",\"teamThuisNaam\":\"Stella Artois Leuven Bears J16 D\",\"teamThuisKleur\":\"#000000\",\"teamUitGUID\":\"BVBL1053J16  2\",\"teamUitNaam\":\"2B|SAFE Tienen J16 B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"06-04-2025\",\"jsDTCode\":1743930000000,\"accommGUID\":\"BVBL100669\",\"accommodatieDoc\":{\"naam\":\"Stedelijke Sportzaal Wilsele Centrum\",\"adres\":{\"straat\":\"Aarschotsesteenweg\",\"huisNr\":\"163\",\"huisNrToev\":null,\"postcode\":\"3012\",\"plaats\":\"Wilsele\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100669\",\"type\":5,\"guid\":\"BVBL100669\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1642H\",\"pouleNaam\":\"U16 Niveau 4 R2 H\",\"gespeeld\":\"G\",\"uitslag\":\" 56- 75\",\"beginTijd\":\"09.00\",\"wedOff\":[\"Matthias Janssens\",\"Gunther Sablon\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"06-04-2025 10:39\",\"key\":\"4BVBL24259170INJ1642HDE\",\"type\":4,\"guid\":\"BVBL24259170INJ1642HDE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "eb618163-ae96-4529-aa33-057c49740594",
+  "persistent" : true,
+  "insertionIndex" : 5916
+}

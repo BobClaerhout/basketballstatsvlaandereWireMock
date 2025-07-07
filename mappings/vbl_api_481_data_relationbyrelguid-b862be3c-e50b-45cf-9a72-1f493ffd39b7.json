@@ -1,0 +1,41 @@
+{
+  "id" : "b862be3c-e50b-45cf-9a72-1f493ffd39b7",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL200363"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"52170\",\"vnaam\":\"Dirk\",\"anaam\":\"Dom\",\"sGebDat\":\"11-12-1956\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1956\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1134\"],\"orgStam3\":[\"1250\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1134\",\"orgNaam\":\"Essense Esbac\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1324\",\"orgNaam\":\"Spartacus SCK Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1988\",\"datTotM\":\"01-07-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1092\",\"orgNaam\":\"Basket Malle\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"06-02-2003\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1167\",\"orgNaam\":\"Rucon Gembo Koninklijke basketbalclub Borgerhout\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2011\",\"commStatus\":null},{\"orgGuid\":\"BVBL1434\",\"orgNaam\":\"Willibies Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2011\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1077\",\"orgNaam\":\"Eligio BBC Deurne\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-08-2012\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1328\",\"orgNaam\":\"BBC Zoersel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"17-07-2013\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1434\",\"orgNaam\":\"Willibies Antwerpen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1328\",\"orgNaam\":\"BBC Zoersel\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-07-2016\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0496244312\",\"email\":\"dirk.dom1@gmail.com\",\"key\":\"1BVBL200363\",\"type\":1,\"guid\":\"BVBL200363\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:15 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b862be3c-e50b-45cf-9a72-1f493ffd39b7",
+  "persistent" : true,
+  "scenarioName" : "scenario-18-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-18-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-18-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 428
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "ca4ef5e9-82fa-44d6-a189-573a8914e876",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1042FBD"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1042FBD01\",\"teamThuisGUID\":\"BVBL1125G10  3\",\"teamThuisNaam\":\"Stella Artois Leuven Bears G10 C\",\"teamThuisKleur\":\"#000000\",\"teamUitGUID\":\"BVBL1053G10  2\",\"teamUitNaam\":\"2B|SAFE Tienen G10 B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"26-04-2025\",\"jsDTCode\":1745686800000,\"accommGUID\":\"BVBL100669\",\"accommodatieDoc\":{\"naam\":\"Stedelijke Sportzaal Wilsele Centrum\",\"adres\":{\"straat\":\"Aarschotsesteenweg\",\"huisNr\":\"163\",\"huisNrToev\":null,\"postcode\":\"3012\",\"plaats\":\"Wilsele\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100669\",\"type\":5,\"guid\":\"BVBL100669\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1042F\",\"pouleNaam\":\"U10 Niveau 4 R2 B17\",\"gespeeld\":\"G\",\"uitslag\":\"  1-  1\",\"beginTijd\":\"17.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":8,\"duurPeriode\":300,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":99,\"aantSpelerOpVeld\":4,\"scores\":\"12\",\"aantOfficials\":2,\"dwfPdf\":\"U10\",\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":0,\"minLeeftijd\":5,\"sMinGebDat\":\"20150101\",\"sMaxGebDat\":\"20181231\",\"speelNivo\":801040},\"sDatMut\":\"26-04-2025 18:16\",\"key\":\"4BVBL24259170ING1042FBD\",\"type\":4,\"guid\":\"BVBL24259170ING1042FBD\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:18 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "ca4ef5e9-82fa-44d6-a189-573a8914e876",
+  "persistent" : true,
+  "insertionIndex" : 5924
+}

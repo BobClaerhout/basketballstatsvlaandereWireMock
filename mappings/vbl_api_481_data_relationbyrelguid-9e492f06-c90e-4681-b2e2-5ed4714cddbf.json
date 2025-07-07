@@ -1,0 +1,38 @@
+{
+  "id" : "9e492f06-c90e-4681-b2e2-5ed4714cddbf",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL122810"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"202036\",\"vnaam\":\"Inge\",\"anaam\":\"Reynders\",\"sGebDat\":\"19-07-1983\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1076\"],\"orgStam3\":[\"816\"],\"orgLMS3\":[\"BVBLAL, 25-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1076\",\"orgNaam\":\"KBBC Miners Beringen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"25-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1307\",\"orgNaam\":\"Sporting BC Neerpelt  VZW\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"16-11-1995\",\"datTotM\":\"30-06-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1169\",\"orgNaam\":\"BBC Pelt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1998\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1254\",\"orgNaam\":\"Alfa 2000 Achel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2000\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1169\",\"orgNaam\":\"BBC Pelt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"17-09-2007\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1223\",\"orgNaam\":\"Nieuwerkerken\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"22-01-2018\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1027\",\"orgNaam\":\"Kon Sint-Truidense Basketbal (KSTBB)\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"04-09-2020\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL122810\",\"type\":1,\"guid\":\"BVBL122810\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9e492f06-c90e-4681-b2e2-5ed4714cddbf",
+  "persistent" : true,
+  "insertionIndex" : 1617
+}

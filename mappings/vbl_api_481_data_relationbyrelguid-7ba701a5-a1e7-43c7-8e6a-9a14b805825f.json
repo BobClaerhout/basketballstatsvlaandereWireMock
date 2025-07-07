@@ -1,0 +1,41 @@
+{
+  "id" : "7ba701a5-a1e7-43c7-8e6a-9a14b805825f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL667957"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"667964\",\"vnaam\":\"Ronny\",\"anaam\":\"Silverans\",\"sGebDat\":\"17-03-1981\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1207\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1291\"],\"orgStam3\":[\"2097\"],\"orgLMS3\":[\"BVBLSL, 15-09-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1291\",\"orgNaam\":\"BC Opwijk\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"15-09-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0465075491\",\"email\":\"ronny.silverans@telenet.be\",\"key\":\"1BVBL667957\",\"type\":1,\"guid\":\"BVBL667957\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7ba701a5-a1e7-43c7-8e6a-9a14b805825f",
+  "persistent" : true,
+  "scenarioName" : "scenario-97-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-97-VBL_API_481-data-RelationByrelGuid-4",
+  "newScenarioState" : "scenario-97-VBL_API_481-data-RelationByrelGuid-5",
+  "insertionIndex" : 608
+}

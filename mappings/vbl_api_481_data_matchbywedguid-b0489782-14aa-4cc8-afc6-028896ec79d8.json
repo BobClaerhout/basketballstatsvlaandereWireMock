@@ -1,0 +1,35 @@
+{
+  "id" : "b0489782-14aa-4cc8-afc6-028896ec79d8",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24251053OR00066003"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"OR0006600301\",\"teamThuisGUID\":\"BVBL1053J18  1\",\"teamThuisNaam\":\"2B|SAFE Tienen J18 A\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1225J18  1\",\"teamUitNaam\":\"Campinia Dessel-Retie J18 A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"31-08-2024\",\"jsDTCode\":1725114600000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24251053OR000660\",\"pouleNaam\":\"2B|SAFE Tienen OEFEN\",\"gespeeld\":\"G\",\"uitslag\":\" 97- 55\",\"beginTijd\":\"14.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":0,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":null,\"sDatMut\":\"31-08-2024 16:27\",\"key\":\"4BVBL24251053OR00066003\",\"type\":4,\"guid\":\"BVBL24251053OR00066003\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b0489782-14aa-4cc8-afc6-028896ec79d8",
+  "persistent" : true,
+  "scenarioName" : "scenario-437-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "scenario-437-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 1850
+}

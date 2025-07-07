@@ -1,0 +1,33 @@
+{
+  "id" : "f84ef5f1-d89b-48bf-97c8-ac3174c81c97",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BFC"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BFC03\",\"teamThuisGUID\":\"BVBL1006HSE  2\",\"teamThuisNaam\":\"Mercurius BBC Berchem HSE B\",\"teamThuisKleur\":\"#800080\",\"teamUitGUID\":\"BVBL1458HSE  1\",\"teamUitNaam\":\"Elite Academy Antwerp HSE A\",\"teamUitKleur\":\"#8b0000\",\"datumString\":\"22-09-2024\",\"jsDTCode\":1727025300000,\"accommGUID\":\"BVBL500230\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Fort VIII\",\"adres\":{\"straat\":\"Hoofdfrontweg\",\"huisNr\":\"9\",\"huisNrToev\":null,\"postcode\":\"2660\",\"plaats\":\"Hoboken\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL500230\",\"type\":5,\"guid\":\"BVBL500230\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 82- 60\",\"beginTijd\":\"17.15\",\"wedOff\":[\"Erik Willocx\",\"Dirk Dom\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"22-09-2024 18:44\",\"key\":\"4BVBL24259110ANHSE21BFC\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BFC\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:24 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f84ef5f1-d89b-48bf-97c8-ac3174c81c97",
+  "persistent" : true,
+  "insertionIndex" : 1274
+}

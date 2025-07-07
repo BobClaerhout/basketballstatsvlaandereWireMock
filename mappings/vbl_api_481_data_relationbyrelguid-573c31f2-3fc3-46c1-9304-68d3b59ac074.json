@@ -1,0 +1,40 @@
+{
+  "id" : "573c31f2-3fc3-46c1-9304-68d3b59ac074",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL66705"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"660221\",\"vnaam\":\"Bart\",\"anaam\":\"Jacobs\",\"sGebDat\":\"22-03-1974\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"7270\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1232\"],\"orgStam3\":[\"1696\"],\"orgLMS3\":[\"BVBLSL, 25-04-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1232\",\"orgNaam\":\"BC Asse-Ternat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"25-04-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1083\",\"orgNaam\":\"Dv8-Asse - B\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1990\",\"datTotM\":\"30-06-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1232\",\"orgNaam\":\"BC Asse-Ternat\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1997\",\"datTotM\":\"30-06-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1083\",\"orgNaam\":\"Dv8-Asse - B\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1998\",\"datTotM\":\"30-06-2001\",\"commStatus\":null},{\"orgGuid\":\"BVBL1408\",\"orgNaam\":\"Kbc Bank - C Brt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"30-09-1999\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1232\",\"orgNaam\":\"BC Asse-Ternat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"21-01-2013\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1232\",\"orgNaam\":\"BC Asse-Ternat\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"24-04-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0474950598\",\"email\":\"bart.jaco@skynet.be\",\"key\":\"1BVBL66705\",\"type\":1,\"guid\":\"BVBL66705\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "573c31f2-3fc3-46c1-9304-68d3b59ac074",
+  "persistent" : true,
+  "scenarioName" : "scenario-155-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-155-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 701
+}

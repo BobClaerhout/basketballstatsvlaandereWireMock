@@ -1,0 +1,38 @@
+{
+  "id" : "82f5e82e-1035-4186-a0a9-412c5a2ccf04",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL119513"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"29566\",\"vnaam\":\"Hugo\",\"anaam\":\"Cypers De Landrecy\",\"sGebDat\":\"12-06-1960\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1163\"],\"orgStam3\":[\"1372\"],\"orgLMS3\":[\"BVBLAL, 27-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"27-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"02-09-1991\",\"datTotM\":\"30-06-1996\",\"commStatus\":null},{\"orgGuid\":\"BVBL1267\",\"orgNaam\":\"Stevoort BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1996\",\"datTotM\":\"12-07-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-07-1999\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1417\",\"orgNaam\":\"Femina Habac Sint-Truiden\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2020\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL119513\",\"type\":1,\"guid\":\"BVBL119513\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "82f5e82e-1035-4186-a0a9-412c5a2ccf04",
+  "persistent" : true,
+  "insertionIndex" : 2695
+}

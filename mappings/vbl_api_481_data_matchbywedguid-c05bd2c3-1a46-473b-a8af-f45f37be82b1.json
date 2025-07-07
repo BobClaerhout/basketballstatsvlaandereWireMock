@@ -1,0 +1,33 @@
+{
+  "id" : "c05bd2c3-1a46-473b-a8af-f45f37be82b1",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1622CGA"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1622CGA13\",\"teamThuisGUID\":\"BVBL1053J16  1\",\"teamThuisNaam\":\"2B|SAFE Tienen J16 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1087J16  1\",\"teamUitNaam\":\"Hasselt BT J16 A\",\"teamUitKleur\":\"#000000\",\"datumString\":\"08-02-2025\",\"jsDTCode\":1739032200000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1622C\",\"pouleNaam\":\"U16 Niveau 2 R2 C\",\"gespeeld\":\"G\",\"uitslag\":\" 98- 59\",\"beginTijd\":\"16.30\",\"wedOff\":[\"Marc Boonen\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681620},\"sDatMut\":\"08-02-2025 18:30\",\"key\":\"4BVBL24259170INJ1622CGA\",\"type\":4,\"guid\":\"BVBL24259170INJ1622CGA\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c05bd2c3-1a46-473b-a8af-f45f37be82b1",
+  "persistent" : true,
+  "insertionIndex" : 5807
+}

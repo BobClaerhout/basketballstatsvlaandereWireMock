@@ -1,0 +1,40 @@
+{
+  "id" : "8adfd33c-c378-4e87-abd4-caeb4003574d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL83159"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"132536\",\"vnaam\":\"Erwin\",\"anaam\":\"Smeets\",\"sGebDat\":\"05-03-1971\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0305\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1076\"],\"orgStam3\":[\"816\"],\"orgLMS3\":[\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1076\",\"orgNaam\":\"KBBC Miners Beringen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1105\",\"orgNaam\":\"Basket Bree\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"22-10-1985\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1146\",\"orgNaam\":\"Peer BBC vzw\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"30-06-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1105\",\"orgNaam\":\"Basket Bree\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1997\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1348\",\"orgNaam\":\"Black Sheep Diepenbeek\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2000\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1160\",\"orgNaam\":\"Alken BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1081\",\"orgNaam\":\"KBBC Zolder vzw\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"14-07-2020\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"25-06-2016\",\"sKMDatEind\":\"25-06-2016\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMASTB2\",\"sKMDatInv\":\"30-08-2024\",\"sKMDatEind\":\"30-08-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1130HSE  2\",\"naam\":\"Basket Zonhoven HSE B\",\"info\":\"Coach\",\"speelNivo\":1300},{\"teamGuid\":\"BVBL1076J18  2\",\"naam\":\"KBBC Miners Beringen J18 B\",\"info\":\"Coach\",\"speelNivo\":641830}],\"macthesAccepted\":null,\"telefoon\":\"0495643771\",\"email\":\"ejhsmeets@gmail.com\",\"key\":\"1BVBL83159\",\"type\":1,\"guid\":\"BVBL83159\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:14 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "8adfd33c-c378-4e87-abd4-caeb4003574d",
+  "persistent" : true,
+  "scenarioName" : "scenario-199-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-199-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 1491
+}

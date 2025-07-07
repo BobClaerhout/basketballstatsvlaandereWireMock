@@ -1,0 +1,38 @@
+{
+  "id" : "f9f32b64-a296-481d-b3c5-39ddc8bc2439",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL641174"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"641178\",\"vnaam\":\"Fred\",\"anaam\":\"Van Eeuwijk\",\"sGebDat\":\"25-02-1959\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1406\"],\"orgStam3\":[\"2580\"],\"orgLMS3\":[\"BVBLAL, 02-03-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1406\",\"orgNaam\":\"Dino Brussels\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"02-03-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1406\",\"orgNaam\":\"Dino Brussels\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-10-2009\",\"datTotM\":\"30-06-2021\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL641174\",\"type\":1,\"guid\":\"BVBL641174\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f9f32b64-a296-481d-b3c5-39ddc8bc2439",
+  "persistent" : true,
+  "insertionIndex" : 2873
+}

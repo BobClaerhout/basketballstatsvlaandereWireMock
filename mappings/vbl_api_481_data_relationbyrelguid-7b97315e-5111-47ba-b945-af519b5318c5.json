@@ -1,0 +1,38 @@
+{
+  "id" : "7b97315e-5111-47ba-b945-af519b5318c5",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL638069"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"638073\",\"vnaam\":\"Steven\",\"anaam\":\"Roelandt\",\"sGebDat\":\"11-07-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1320\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1217\",\"BVBL1106\"],\"orgStam3\":[\"1637\",\"1095\"],\"orgLMS3\":[\"BVBLSL, 01-07-2025\",\"BVBLSL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1106\",\"orgNaam\":\"Koninklijke BBC Union Leopoldsburg\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"30-06-2025\",\"commStatus\":\"DigMutMONO\"},{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2025\",\"datTotM\":\"\",\"commStatus\":\"DigMutMONO\"}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"31-07-2009\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1217\",\"orgNaam\":\"Hades Kiewit BBC\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL1176\",\"orgNaam\":\"Basket Lummen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"30-06-2023\",\"commStatus\":null},{\"orgGuid\":\"BVBL1130\",\"orgNaam\":\"Basket Zonhoven\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"02-07-2023\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"011/72.82.93\",\"email\":\"steven.roelandt@telenet.be\",\"key\":\"1BVBL638069\",\"type\":1,\"guid\":\"BVBL638069\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:45 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7b97315e-5111-47ba-b945-af519b5318c5",
+  "persistent" : true,
+  "insertionIndex" : 3149
+}

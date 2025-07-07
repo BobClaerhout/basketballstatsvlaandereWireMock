@@ -1,0 +1,35 @@
+{
+  "id" : "06cc2e13-f3c1-4636-bc1d-98a06ec4e53d",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1431NEB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1431NEB02\",\"teamThuisGUID\":\"BVBL1053G14  1\",\"teamThuisNaam\":\"2B|SAFE Tienen G14 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1027G14  1\",\"teamUitNaam\":\"Kon Sint-Truidense Basketbal (KSTBB) G14 A\",\"teamUitKleur\":\"#ffff00\",\"datumString\":\"14-09-2024\",\"jsDTCode\":1726324200000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1431N\",\"pouleNaam\":\"U14 Niveau 3 N\",\"gespeeld\":\"G\",\"uitslag\":\" 54- 48\",\"beginTijd\":\"14.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20130101\",\"sMaxGebDat\":\"20141231\",\"speelNivo\":721430},\"sDatMut\":\"14-09-2024 16:14\",\"key\":\"4BVBL24259170ING1431NEB\",\"type\":4,\"guid\":\"BVBL24259170ING1431NEB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "06cc2e13-f3c1-4636-bc1d-98a06ec4e53d",
+  "persistent" : true,
+  "scenarioName" : "scenario-452-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "scenario-452-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 1865
+}

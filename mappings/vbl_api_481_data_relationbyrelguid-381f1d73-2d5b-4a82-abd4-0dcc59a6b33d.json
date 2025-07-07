@@ -1,0 +1,38 @@
+{
+  "id" : "381f1d73-2d5b-4a82-abd4-0dcc59a6b33d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL718288"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"718288\",\"vnaam\":\"Ronny\",\"anaam\":\"Bleys\",\"sGebDat\":\"10-07-1958\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1277\"],\"orgStam3\":[\"2046\"],\"orgLMS3\":[\"BVBLAL, 20-08-2018\"],\"lms\":[{\"orgGuid\":\"BVBL1277\",\"orgNaam\":\"BC Cobras Schoten-Brasschaat\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"20-08-2018\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL718288\",\"type\":1,\"guid\":\"BVBL718288\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "381f1d73-2d5b-4a82-abd4-0dcc59a6b33d",
+  "persistent" : true,
+  "insertionIndex" : 760
+}

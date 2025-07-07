@@ -1,0 +1,41 @@
+{
+  "id" : "4f4c30bf-3e5c-49bb-9149-1e65d487fd84",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL710424"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"710424\",\"vnaam\":\"Bart\",\"anaam\":\"Tas\",\"sGebDat\":\"14-04-1967\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1173\"],\"orgStam3\":[\"1422\"],\"orgLMS3\":[\"BVBLAL, 14-11-2016\"],\"lms\":[{\"orgGuid\":\"BVBL1173\",\"orgNaam\":\"Basket Willebroek\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"14-11-2016\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL710424\",\"type\":1,\"guid\":\"BVBL710424\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "4f4c30bf-3e5c-49bb-9149-1e65d487fd84",
+  "persistent" : true,
+  "scenarioName" : "scenario-23-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-23-VBL_API_481-data-RelationByrelGuid-10",
+  "newScenarioState" : "scenario-23-VBL_API_481-data-RelationByrelGuid-11",
+  "insertionIndex" : 282
+}

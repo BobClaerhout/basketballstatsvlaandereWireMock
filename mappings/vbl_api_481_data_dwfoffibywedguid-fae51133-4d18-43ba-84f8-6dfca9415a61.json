@@ -1,0 +1,31 @@
+{
+  "id" : "fae51133-4d18-43ba-84f8-6dfca9415a61",
+  "name" : "vbl_api_481_data_dwfoffibywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfOffiByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"na\",\"WQVer\":\"ddc1.1\",\"WedGUID\":\"BVBL24259170INJ1642HGE\",\"CRUD\":\"R\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"Offs\":[{\"RelGUID\":\"BVBL666700\",\"AccountInfo\":\"bjorn.schellens@telenet.be\",\"RelNr\":\"666707\",\"Naam\":\"Yarne Zwakhoven\",\"Functie\":\"1e\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL647072\",\"AccountInfo\":\"bjorn.schellens@telenet.be\",\"RelNr\":\"647077\",\"Naam\":\"Robbe Beddegenoodts\",\"Functie\":\"2e\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"\",\"AccountInfo\":\"bjorn.schellens@telenet.be\",\"RelNr\":null,\"Naam\":\"\",\"Functie\":\"3e\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL722885\",\"AccountInfo\":\"dominiek.roelandts@telenet.be\",\"RelNr\":null,\"Naam\":\"Dominiek Roelandts\",\"Functie\":\"Score\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL760749\",\"AccountInfo\":\"bjorn.schellens@telenet.be\",\"RelNr\":null,\"Naam\":\"Marc Boonen\",\"Functie\":\"Time\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":\"BVBL763790\",\"AccountInfo\":\"bjorn.schellens@telenet.be\",\"RelNr\":null,\"Naam\":\"David Beddegenoodts\",\"Functie\":\"24sec\",\"Opmerking\":null,\"Vergoeding\":\"\",\"Reiskosten\":\"\"},{\"RelGUID\":null,\"AccountInfo\":null,\"RelNr\":null,\"Naam\":null,\"Functie\":\"Comm\",\"Opmerking\":null,\"Vergoeding\":null,\"Reiskosten\":null}],\"Key\":\"9BVBL24259170INJ1642HGE\",\"Type\":9,\"GUID\":\"BVBL24259170INJ1642HGE\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:33 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "fae51133-4d18-43ba-84f8-6dfca9415a61",
+  "persistent" : true,
+  "insertionIndex" : 3580
+}

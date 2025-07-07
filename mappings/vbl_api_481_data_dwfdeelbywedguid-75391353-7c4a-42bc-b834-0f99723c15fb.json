@@ -1,0 +1,31 @@
+{
+  "id" : "75391353-7c4a-42bc-b834-0f99723c15fb",
+  "name" : "vbl_api_481_data_dwfdeelbywedguid",
+  "request" : {
+    "url" : "/VBL_API_481/data/DwfDeelByWedGuid",
+    "method" : "PUT",
+    "bodyPatterns" : [ {
+      "equalToJson" : "{\"AuthHeader\":\"Basic NTdmOTg2NTgtOTMxMy00ODhkLTgyZjctMDZiOWJhNmJlNjliOnB3YTp1NjQ=\",\"WQVer\":\"v.5b\",\"WedGUID\":\"BVBL24259140ING08PE7AE\",\"CRUD\":\"R\",\"RelNr\":\"v.5b\"}",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "{\"TtDeel\":[{\"RelGUID\":null,\"AccountInfo\":null,\"sTimeStamp\":null,\"RelNr\":null,\"Naam\":null,\"GebDat\":null,\"RugNr\":\"C\",\"SortCode\":1001,\"Fouten\":null,\"Rol1e5\":null,\"RolAanv\":null,\"Checked\":null,\"MA\":null,\"Functie\":\"C\",\"Opmerking\":null,\"TGuidNivo\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"sTimeStamp\":null,\"RelNr\":null,\"Naam\":null,\"GebDat\":null,\"RugNr\":\"Ac\",\"SortCode\":1011,\"Fouten\":null,\"Rol1e5\":null,\"RolAanv\":null,\"Checked\":null,\"MA\":null,\"Functie\":\"A\",\"Opmerking\":null,\"TGuidNivo\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"sTimeStamp\":null,\"RelNr\":null,\"Naam\":null,\"GebDat\":null,\"RugNr\":\"D\",\"SortCode\":1021,\"Fouten\":null,\"Rol1e5\":null,\"RolAanv\":null,\"Checked\":null,\"MA\":null,\"Functie\":\"D\",\"Opmerking\":null,\"TGuidNivo\":null}],\"TuDeel\":[{\"RelGUID\":null,\"AccountInfo\":null,\"sTimeStamp\":null,\"RelNr\":null,\"Naam\":null,\"GebDat\":null,\"RugNr\":\"C\",\"SortCode\":1001,\"Fouten\":null,\"Rol1e5\":null,\"RolAanv\":null,\"Checked\":null,\"MA\":null,\"Functie\":\"C\",\"Opmerking\":null,\"TGuidNivo\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"sTimeStamp\":null,\"RelNr\":null,\"Naam\":null,\"GebDat\":null,\"RugNr\":\"Ac\",\"SortCode\":1011,\"Fouten\":null,\"Rol1e5\":null,\"RolAanv\":null,\"Checked\":null,\"MA\":null,\"Functie\":\"A\",\"Opmerking\":null,\"TGuidNivo\":null},{\"RelGUID\":null,\"AccountInfo\":null,\"sTimeStamp\":null,\"RelNr\":null,\"Naam\":null,\"GebDat\":null,\"RugNr\":\"D\",\"SortCode\":1021,\"Fouten\":null,\"Rol1e5\":null,\"RolAanv\":null,\"Checked\":null,\"MA\":null,\"Functie\":\"D\",\"Opmerking\":null,\"TGuidNivo\":null}],\"Key\":\"8BVBL24259140ING08PE7AE\",\"Type\":8,\"GUID\":\"BVBL24259140ING08PE7AE\"}",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:50 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "75391353-7c4a-42bc-b834-0f99723c15fb",
+  "persistent" : true,
+  "insertionIndex" : 4970
+}

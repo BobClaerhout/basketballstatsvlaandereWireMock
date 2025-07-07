@@ -1,0 +1,38 @@
+{
+  "id" : "388fea29-aa95-4e1c-b1e5-a7112a1fbf19",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL747269"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"747269\",\"vnaam\":\"Kim\",\"anaam\":\"Geyskens\",\"sGebDat\":\"06-02-1985\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1171\"],\"orgStam3\":[\"1410\"],\"orgLMS3\":[\"BVBLAL, 01-07-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1171\",\"orgNaam\":\"Clem Scherpenheuvel\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1238\",\"orgNaam\":\"Toyota Wouters Diest\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"23-09-2022\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL747269\",\"type\":1,\"guid\":\"BVBL747269\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:01 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "388fea29-aa95-4e1c-b1e5-a7112a1fbf19",
+  "persistent" : true,
+  "insertionIndex" : 2685
+}

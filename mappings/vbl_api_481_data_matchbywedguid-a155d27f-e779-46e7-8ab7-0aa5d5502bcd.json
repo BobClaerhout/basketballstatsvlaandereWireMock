@@ -1,0 +1,33 @@
+{
+  "id" : "a155d27f-e779-46e7-8ab7-0aa5d5502bcd",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE21BGK"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE21BGK07\",\"teamThuisGUID\":\"BVBL1053HSE  2\",\"teamThuisNaam\":\"2B|SAFE Tienen HSE B\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1573HSE  2\",\"teamUitNaam\":\"Elite Overtime Brussels HSE B\",\"teamUitKleur\":null,\"datumString\":\"02-11-2024\",\"jsDTCode\":1730572200000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE21B\",\"pouleNaam\":\"2e Prov. Heren Vlaams-Brabant B\",\"gespeeld\":\"G\",\"uitslag\":\" 20-  0  BFOR\",\"beginTijd\":\"18.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"30-08-2024 11:20\",\"key\":\"4BVBL24259140VBHSE21BGK\",\"type\":4,\"guid\":\"BVBL24259140VBHSE21BGK\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:26 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a155d27f-e779-46e7-8ab7-0aa5d5502bcd",
+  "persistent" : true,
+  "insertionIndex" : 5672
+}

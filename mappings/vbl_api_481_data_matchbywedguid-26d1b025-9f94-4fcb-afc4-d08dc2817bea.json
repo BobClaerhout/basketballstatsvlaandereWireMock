@@ -1,0 +1,33 @@
+{
+  "id" : "26d1b025-9f94-4fcb-afc4-d08dc2817bea",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1831KEC"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1831KEC09\",\"teamThuisGUID\":\"BVBL1053J18  1\",\"teamThuisNaam\":\"2B|SAFE Tienen J18 A\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1171J18  1\",\"teamUitNaam\":\"Clem Scherpenheuvel J18 A\",\"teamUitKleur\":\"#00175b\",\"datumString\":\"16-11-2024\",\"jsDTCode\":1731767400000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1831K\",\"pouleNaam\":\"U18 Niveau 3 K\",\"gespeeld\":\"G\",\"uitslag\":\" 67- 55\",\"beginTijd\":\"14.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20090101\",\"sMaxGebDat\":\"20101231\",\"speelNivo\":641830},\"sDatMut\":\"16-11-2024 16:21\",\"key\":\"4BVBL24259170INJ1831KEC\",\"type\":4,\"guid\":\"BVBL24259170INJ1831KEC\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:25 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "26d1b025-9f94-4fcb-afc4-d08dc2817bea",
+  "persistent" : true,
+  "insertionIndex" : 5700
+}

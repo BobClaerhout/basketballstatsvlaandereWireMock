@@ -1,0 +1,41 @@
+{
+  "id" : "2b604965-89bd-44b4-a990-4d7605e4fdda",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL55711"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"152219\",\"vnaam\":\"Jurgen\",\"anaam\":\"van Geijstelen\",\"sGebDat\":\"22-07-1976\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0827\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1125\"],\"orgStam3\":[\"1210\"],\"orgLMS3\":[\"BVBLSL, 22-07-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"22-07-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1064\",\"orgNaam\":\"Vastiau Basket Leuven - Brt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"03-02-1988\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1447\",\"orgNaam\":\"Hageland United\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"23-11-2016\",\"datTotM\":\"30-06-2019\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"05-11-2017\",\"sKMDatEind\":\"05-11-2017\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"498/95.82.16\",\"email\":\"jurgenvang@gmail.com\",\"key\":\"1BVBL55711\",\"type\":1,\"guid\":\"BVBL55711\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:38 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2b604965-89bd-44b4-a990-4d7605e4fdda",
+  "persistent" : true,
+  "scenarioName" : "scenario-186-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-186-VBL_API_481-data-RelationByrelGuid-8",
+  "newScenarioState" : "scenario-186-VBL_API_481-data-RelationByrelGuid-9",
+  "insertionIndex" : 1929
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "9481f085-7562-43cc-9e51-d5286848e163",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL745639"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"745639\",\"vnaam\":\"Kurt\",\"anaam\":\"Lemmens\",\"sGebDat\":\"31-07-1979\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1261\"],\"orgStam3\":[\"1916\"],\"orgLMS3\":[\"BVBLAL, 13-09-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1261\",\"orgNaam\":\"BBC Haacht\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-09-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL745639\",\"type\":1,\"guid\":\"BVBL745639\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9481f085-7562-43cc-9e51-d5286848e163",
+  "persistent" : true,
+  "insertionIndex" : 3071
+}

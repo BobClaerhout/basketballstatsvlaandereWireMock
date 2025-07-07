@@ -1,0 +1,33 @@
+{
+  "id" : "73401e38-39db-47fb-bdd3-733bc4fc1351",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1642OEG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1642OEG11\",\"teamThuisGUID\":\"BVBL1081J16  1\",\"teamThuisNaam\":\"KBBC Zolder vzw J16 A\",\"teamThuisKleur\":\"#00ff00\",\"teamUitGUID\":\"BVBL1053J16  3\",\"teamUitNaam\":\"2B|SAFE Tienen J16 C\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"08-03-2025\",\"jsDTCode\":1741444200000,\"accommGUID\":\"BVBL100658\",\"accommodatieDoc\":{\"naam\":\"Sporthal Bolderberg\",\"adres\":{\"straat\":\"Vrunstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3550\",\"plaats\":\"Heusden-Zolder\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100658\",\"type\":5,\"guid\":\"BVBL100658\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1642O\",\"pouleNaam\":\"U16 Niveau 4 R2 O\",\"gespeeld\":\"G\",\"uitslag\":\" 41- 49\",\"beginTijd\":\"14.30\",\"wedOff\":[\"Alyssa Barache\",\"Jan-Aleksander Roggen\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681640},\"sDatMut\":\"08-03-2025 16:07\",\"key\":\"4BVBL24259170INJ1642OEG\",\"type\":4,\"guid\":\"BVBL24259170INJ1642OEG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:21 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "73401e38-39db-47fb-bdd3-733bc4fc1351",
+  "persistent" : true,
+  "insertionIndex" : 5850
+}

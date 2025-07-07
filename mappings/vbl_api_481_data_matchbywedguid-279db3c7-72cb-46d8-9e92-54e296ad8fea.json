@@ -1,0 +1,35 @@
+{
+  "id" : "279db3c7-72cb-46d8-9e92-54e296ad8fea",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE21BBG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE21BBG03\",\"teamThuisGUID\":\"BVBL1416HSE  2\",\"teamThuisNaam\":\"KYD Kortenberg Young Devils HSE B\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1053HSE  2\",\"teamUitNaam\":\"2B|SAFE Tienen HSE B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"22-09-2024\",\"jsDTCode\":1727015400000,\"accommGUID\":\"BVBL100201\",\"accommodatieDoc\":{\"naam\":\"Sporthal Hertblok Steenokkerzeel\",\"adres\":{\"straat\":\"Orchideeenlaan\",\"huisNr\":null,\"huisNrToev\":null,\"postcode\":\"1820\",\"plaats\":\"Steenokkerzeel\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100201\",\"type\":5,\"guid\":\"BVBL100201\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE21B\",\"pouleNaam\":\"2e Prov. Heren Vlaams-Brabant B\",\"gespeeld\":\"G\",\"uitslag\":\" 49- 72\",\"beginTijd\":\"14.30\",\"wedOff\":[\"Ferre Peeters\",\"Michail Al\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"22-09-2024 16:07\",\"key\":\"4BVBL24259140VBHSE21BBG\",\"type\":4,\"guid\":\"BVBL24259140VBHSE21BBG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "279db3c7-72cb-46d8-9e92-54e296ad8fea",
+  "persistent" : true,
+  "scenarioName" : "scenario-468-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "scenario-468-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 1881
+}

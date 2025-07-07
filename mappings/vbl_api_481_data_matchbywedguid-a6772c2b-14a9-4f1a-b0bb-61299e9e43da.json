@@ -1,0 +1,33 @@
+{
+  "id" : "a6772c2b-14a9-4f1a-b0bb-61299e9e43da",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BGH"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BGH25\",\"teamThuisGUID\":\"BVBL1229HSE  1\",\"teamThuisNaam\":\"Olicsa Antwerpen HSE A\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1277HSE  1\",\"teamUitNaam\":\"BC Cobras Schoten-Brasschaat HSE A\",\"teamUitKleur\":\"#ffa500\",\"datumString\":\"03-05-2025\",\"jsDTCode\":1746298800000,\"accommGUID\":\"BVBL500373\",\"accommodatieDoc\":{\"naam\":\"Sporthal St-Ludgardis\",\"adres\":{\"straat\":\"Begijnenstraat\",\"huisNr\":\"49\",\"huisNrToev\":null,\"postcode\":\"2000\",\"plaats\":\"Antwerpen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL500373\",\"type\":5,\"guid\":\"BVBL500373\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 69- 62\",\"beginTijd\":\"19.00\",\"wedOff\":[\"René Van Sanden\",\"Samir Dehni\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"03-05-2025 20:42\",\"key\":\"4BVBL24259110ANHSE21BGH\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BGH\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:17 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a6772c2b-14a9-4f1a-b0bb-61299e9e43da",
+  "persistent" : true,
+  "insertionIndex" : 1406
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "5ccb5962-7946-4bb0-995f-5851c140988b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL98696"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"65230\",\"vnaam\":\"Jo\",\"anaam\":\"Gielis\",\"sGebDat\":\"19-10-1982\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1081\"],\"orgStam3\":[\"853\"],\"orgLMS3\":[\"BVBLAL, 30-09-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1081\",\"orgNaam\":\"KBBC Zolder vzw\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"30-09-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1132\",\"orgNaam\":\"BBC ING Heusden\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"05-10-1992\",\"datTotM\":\"30-06-2000\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL98696\",\"type\":1,\"guid\":\"BVBL98696\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:48 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5ccb5962-7946-4bb0-995f-5851c140988b",
+  "persistent" : true,
+  "insertionIndex" : 3086
+}

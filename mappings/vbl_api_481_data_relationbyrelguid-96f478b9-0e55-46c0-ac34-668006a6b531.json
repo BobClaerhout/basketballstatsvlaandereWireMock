@@ -1,0 +1,38 @@
+{
+  "id" : "96f478b9-0e55-46c0-ac34-668006a6b531",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL137361"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"29223\",\"vnaam\":\"Christophe\",\"anaam\":\"Cumps\",\"sGebDat\":\"17-04-1979\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1261\"],\"orgStam3\":[\"1916\"],\"orgLMS3\":[\"BVBLAL, 26-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1261\",\"orgNaam\":\"BBC Haacht\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"26-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"11-09-1987\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"31-07-2017\",\"datTotM\":\"30-06-2020\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL137361\",\"type\":1,\"guid\":\"BVBL137361\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:54 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "96f478b9-0e55-46c0-ac34-668006a6b531",
+  "persistent" : true,
+  "insertionIndex" : 2877
+}

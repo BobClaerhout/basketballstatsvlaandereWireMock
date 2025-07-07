@@ -1,0 +1,38 @@
+{
+  "id" : "f7dd9643-a7f6-4775-9ca8-e026ede7a22f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL59630"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"219001\",\"vnaam\":\"Philippe\",\"anaam\":\"Smetcoren\",\"sGebDat\":\"19-06-1984\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0619\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1511\"],\"orgStam3\":[\"5042\"],\"orgLMS3\":[\"BVBLSL, 22-07-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1511\",\"orgNaam\":\"Strombeek Beavers Wemmel Basket Club\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"22-07-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1072\",\"orgNaam\":\"Scarlet Vilvoorde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"08-03-1997\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1257\",\"orgNaam\":\"BC Grimbergen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1236\",\"orgNaam\":\"Os.Machelen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2006\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1199\",\"orgNaam\":\"Jets Basket Zaventem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"12-08-2013\",\"datTotM\":\"30-06-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1416\",\"orgNaam\":\"KYD Kortenberg Young Devils\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2017\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1386\",\"orgNaam\":\"De Rode Leeuwen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"06-08-2018\",\"datTotM\":\"30-06-2019\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0496/65 85 23\",\"email\":\"philippe.smetcoren@basketbal.vlaanderen\",\"key\":\"1BVBL59630\",\"type\":1,\"guid\":\"BVBL59630\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:57 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f7dd9643-a7f6-4775-9ca8-e026ede7a22f",
+  "persistent" : true,
+  "insertionIndex" : 683
+}

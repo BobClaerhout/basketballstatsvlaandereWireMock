@@ -1,0 +1,33 @@
+{
+  "id" : "b1641be6-148d-4af5-8894-b4865d6b0e67",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1041GCB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1041GCB10\",\"teamThuisGUID\":\"BVBL1163G10  1\",\"teamThuisNaam\":\"L.S.V. Basket Landen G10 B\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1053G10  2\",\"teamUitNaam\":\"2B|SAFE Tienen G10 B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"23-11-2024\",\"jsDTCode\":1732370400000,\"accommGUID\":\"BVBL100168\",\"accommodatieDoc\":{\"naam\":\"Sporthal Landen (stedelijke stadshal)\",\"adres\":{\"straat\":\"Sportlaan\",\"huisNr\":\"1\",\"huisNrToev\":null,\"postcode\":\"3400\",\"plaats\":\"Landen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100168\",\"type\":5,\"guid\":\"BVBL100168\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1041G\",\"pouleNaam\":\"U10 Niveau 4 B17\",\"gespeeld\":\"G\",\"uitslag\":\"  1-  1\",\"beginTijd\":\"14.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":8,\"duurPeriode\":300,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":99,\"aantSpelerOpVeld\":4,\"scores\":\"12\",\"aantOfficials\":2,\"dwfPdf\":\"U10\",\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":0,\"minLeeftijd\":5,\"sMinGebDat\":\"20150101\",\"sMaxGebDat\":\"20181231\",\"speelNivo\":801040},\"sDatMut\":\"23-11-2024 15:29\",\"key\":\"4BVBL24259170ING1041GCB\",\"type\":4,\"guid\":\"BVBL24259170ING1041GCB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:25 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b1641be6-148d-4af5-8894-b4865d6b0e67",
+  "persistent" : true,
+  "insertionIndex" : 5710
+}

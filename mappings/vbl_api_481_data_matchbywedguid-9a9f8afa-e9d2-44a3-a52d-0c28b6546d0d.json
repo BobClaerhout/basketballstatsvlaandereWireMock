@@ -1,0 +1,33 @@
+{
+  "id" : "9a9f8afa-e9d2-44a3-a52d-0c28b6546d0d",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE21BJG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE21BJG01\",\"teamThuisGUID\":\"BVBL1466HSE  1\",\"teamThuisNaam\":\"WIZ Basket Leuven HSE A\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1053HSE  2\",\"teamUitNaam\":\"2B|SAFE Tienen HSE B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"09-03-2025\",\"jsDTCode\":1741536000000,\"accommGUID\":\"BVBL600024\",\"accommodatieDoc\":{\"naam\":\"Sportoase Wilsele\",\"adres\":{\"straat\":\"Pastoor Eralystraat\",\"huisNr\":\"2\",\"huisNrToev\":null,\"postcode\":\"3012\",\"plaats\":\"Leuven\",\"land\":\"BE\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL600024\",\"type\":5,\"guid\":\"BVBL600024\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE21B\",\"pouleNaam\":\"2e Prov. Heren Vlaams-Brabant B\",\"gespeeld\":\"G\",\"uitslag\":\" 59- 66\",\"beginTijd\":\"16.00\",\"wedOff\":[\"Mustafa MÜEZZINOGLU\",\"Yousri Kossih\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"09-03-2025 17:56\",\"key\":\"4BVBL24259140VBHSE21BJG\",\"type\":4,\"guid\":\"BVBL24259140VBHSE21BJG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:20 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9a9f8afa-e9d2-44a3-a52d-0c28b6546d0d",
+  "persistent" : true,
+  "insertionIndex" : 5853
+}

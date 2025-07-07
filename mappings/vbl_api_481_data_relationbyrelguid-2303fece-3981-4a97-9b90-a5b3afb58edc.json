@@ -1,0 +1,38 @@
+{
+  "id" : "2303fece-3981-4a97-9b90-a5b3afb58edc",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL725920"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"725920\",\"vnaam\":\"Chems\",\"anaam\":\"Benayyoub\",\"sGebDat\":\"12-04-2002\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1234\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1349\"],\"orgStam3\":[\"2423\"],\"orgLMS3\":[\"BVBLSL, 11-11-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1349\",\"orgNaam\":\"Merchtem Eagles\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"11-11-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1349\",\"orgNaam\":\"Merchtem Eagles\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"10-09-2019\",\"datTotM\":\"30-06-2020\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1349HSE  2\",\"naam\":\"Merchtem Eagles HSE B\",\"info\":\"Speler\",\"speelNivo\":1200}],\"macthesAccepted\":null,\"telefoon\":\"0489085371\",\"email\":\"chems88benayyoub@hotmail.com\",\"key\":\"1BVBL725920\",\"type\":1,\"guid\":\"BVBL725920\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:52 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2303fece-3981-4a97-9b90-a5b3afb58edc",
+  "persistent" : true,
+  "insertionIndex" : 2959
+}

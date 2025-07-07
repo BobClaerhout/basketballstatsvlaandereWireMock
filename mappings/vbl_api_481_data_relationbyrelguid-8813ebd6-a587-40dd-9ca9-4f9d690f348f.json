@@ -1,0 +1,38 @@
+{
+  "id" : "8813ebd6-a587-40dd-9ca9-4f9d690f348f",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL743563"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"743563\",\"vnaam\":\"Camilo\",\"anaam\":\"Scotto Cueto\",\"sGebDat\":\"28-10-2008\",\"mvo\":\"M\",\"cat\":\"J18\",\"pincode\":\"3005\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1386\"],\"orgStam3\":[\"2515\"],\"orgLMS3\":[\"BVBLSL, 20-10-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1386\",\"orgNaam\":\"De Rode Leeuwen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"20-10-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1185\",\"orgNaam\":\"BBC Alsemberg\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"27-04-2022\",\"datTotM\":\"19-10-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1386J18  1\",\"naam\":\"De Rode Leeuwen J18 A\",\"info\":\"Speler\",\"speelNivo\":641830}],\"macthesAccepted\":null,\"telefoon\":\"0479846703\",\"email\":\"scottocuetocamilo@gmail.com\",\"key\":\"1BVBL743563\",\"type\":1,\"guid\":\"BVBL743563\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:09 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "8813ebd6-a587-40dd-9ca9-4f9d690f348f",
+  "persistent" : true,
+  "insertionIndex" : 2665
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "38795999-05c5-4139-8b06-0fffd8cff0c9",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL29602"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"156296\",\"vnaam\":\"Steffen\",\"anaam\":\"Vanneste\",\"sGebDat\":\"15-12-1979\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1215\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1289\"],\"orgStam3\":[\"2089\"],\"orgLMS3\":[\"BVBLSL, 01-07-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1289\",\"orgNaam\":\"BBC Wildcats Gavere\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1030\",\"orgNaam\":\"Digipass Olbak Bissegem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"17-07-1993\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1082\",\"orgNaam\":\"B.T. Power Wevelgem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"14-07-2000\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1030\",\"orgNaam\":\"Digipass Olbak Bissegem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2006\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1228\",\"orgNaam\":\"Zedelgem Lions\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2019\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0475/20.06.97\",\"email\":\"steffen.vanneste@ugent.be\",\"key\":\"1BVBL29602\",\"type\":1,\"guid\":\"BVBL29602\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "38795999-05c5-4139-8b06-0fffd8cff0c9",
+  "persistent" : true,
+  "insertionIndex" : 583
+}

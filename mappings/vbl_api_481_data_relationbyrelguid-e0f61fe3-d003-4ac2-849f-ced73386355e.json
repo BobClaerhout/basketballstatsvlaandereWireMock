@@ -1,0 +1,40 @@
+{
+  "id" : "e0f61fe3-d003-4ac2-849f-ced73386355e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL703226"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"703226\",\"vnaam\":\"Peter\",\"anaam\":\"Stevens\",\"sGebDat\":\"20-01-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1006\"],\"orgStam3\":[\"77\"],\"orgLMS3\":[\"BVBLAL, 01-07-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1006\",\"orgNaam\":\"Mercurius BBC Berchem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1006\",\"orgNaam\":\"Mercurius BBC Berchem\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"09-10-2015\",\"datTotM\":\"26-11-2017\",\"commStatus\":null},{\"orgGuid\":\"BVBL1006\",\"orgNaam\":\"Mercurius BBC Berchem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"27-11-2017\",\"datTotM\":\"30-06-2019\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL703226\",\"type\":1,\"guid\":\"BVBL703226\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:14 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e0f61fe3-d003-4ac2-849f-ced73386355e",
+  "persistent" : true,
+  "scenarioName" : "scenario-122-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-122-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 467
+}

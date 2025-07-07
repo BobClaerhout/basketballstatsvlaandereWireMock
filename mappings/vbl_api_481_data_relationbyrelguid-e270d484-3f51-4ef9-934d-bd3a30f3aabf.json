@@ -1,0 +1,38 @@
+{
+  "id" : "e270d484-3f51-4ef9-934d-bd3a30f3aabf",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL700369"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"700369\",\"vnaam\":\"Björn\",\"anaam\":\"Lambrecht\",\"sGebDat\":\"07-08-1978\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1432\"],\"orgStam3\":[\"2626\"],\"orgLMS3\":[\"BVBLAL, 24-08-2015\"],\"lms\":[{\"orgGuid\":\"BVBL1432\",\"orgNaam\":\"Carrefour Market Basket Blankenberge\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"24-08-2015\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL700369\",\"type\":1,\"guid\":\"BVBL700369\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:42 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e270d484-3f51-4ef9-934d-bd3a30f3aabf",
+  "persistent" : true,
+  "insertionIndex" : 3251
+}

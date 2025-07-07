@@ -1,0 +1,38 @@
+{
+  "id" : "a8c4eedc-cc3d-4e89-a7ae-c152b00a690d",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL629108"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"629111\",\"vnaam\":\"Kenneth\",\"anaam\":\"Quanten\",\"sGebDat\":\"22-12-1994\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1466\"],\"orgStam3\":[\"5036\"],\"orgLMS3\":[\"BVBLSL, 04-08-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1466\",\"orgNaam\":\"WIZ Basket Leuven\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"04-08-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1196\",\"orgNaam\":\"Dynamo Bertem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"06-10-2007\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1466HSE  2\",\"naam\":\"WIZ Basket Leuven HSE B\",\"info\":\"Speler\",\"speelNivo\":1300}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL629108\",\"type\":1,\"guid\":\"BVBL629108\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:51 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a8c4eedc-cc3d-4e89-a7ae-c152b00a690d",
+  "persistent" : true,
+  "insertionIndex" : 3000
+}

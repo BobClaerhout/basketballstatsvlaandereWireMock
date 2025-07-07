@@ -1,0 +1,38 @@
+{
+  "id" : "bdc83e14-7b32-4515-837e-f794bb28549b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL118475"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"28957\",\"vnaam\":\"Eddy\",\"anaam\":\"Crombez\",\"sGebDat\":\"31-01-1968\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1051\"],\"orgStam3\":[\"592\"],\"orgLMS3\":[\"BVBLSL, 07-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1051\",\"orgNaam\":\"KBGO Finexa Basket@Sea\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"07-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1144\",\"orgNaam\":\"BBC BOSO Oostende\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1994\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1164\",\"orgNaam\":\"Basket Damme\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"30-06-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1162\",\"orgNaam\":\"e5 Sgolba Aalter\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1997\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1084\",\"orgNaam\":\"BC Digiresto Knokke-Heist\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2000\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1074\",\"orgNaam\":\"Rapid Raptors Langemark\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2002\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1144\",\"orgNaam\":\"BBC BOSO Oostende\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1159\",\"orgNaam\":\"BBC De West-Hoek Zwevezele\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2005\",\"commStatus\":null},{\"orgGuid\":\"BVBL1276\",\"orgNaam\":\"Basket Midwest All-in Garden Tielt\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2005\",\"datTotM\":\"30-06-2007\",\"commStatus\":null},{\"orgGuid\":\"BVBL1114\",\"orgNaam\":\"Basket Sijsele\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"16-08-2007\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1022\",\"orgNaam\":\"BC Oostende\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"17-08-2010\",\"datTotM\":\"30-06-2022\",\"commStatus\":null},{\"orgGuid\":\"BVBL1051\",\"orgNaam\":\"KBGO Finexa Basket@Sea\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-08-2022\",\"datTotM\":\"06-09-2023\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"01-01-1999\",\"sKMDatEind\":\"01-01-1999\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1051G12  3\",\"naam\":\"KBGO Finexa Basket@Sea G12 C\",\"info\":\"Coach\",\"speelNivo\":761230}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL118475\",\"type\":1,\"guid\":\"BVBL118475\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:43 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "bdc83e14-7b32-4515-837e-f794bb28549b",
+  "persistent" : true,
+  "insertionIndex" : 3202
+}

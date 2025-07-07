@@ -1,0 +1,38 @@
+{
+  "id" : "87db657c-565b-4468-ac16-daf728abcc1e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL759904"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"759904\",\"vnaam\":\"Cédric\",\"anaam\":\"Savels\",\"sGebDat\":\"22-06-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1172\"],\"orgStam3\":[\"1419\"],\"orgLMS3\":[\"BVBLAL, 23-12-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1172\",\"orgNaam\":\"Betekom Bullets\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"23-12-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL759904\",\"type\":1,\"guid\":\"BVBL759904\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:53 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "87db657c-565b-4468-ac16-daf728abcc1e",
+  "persistent" : true,
+  "insertionIndex" : 2912
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "cb6d9ab1-b487-4fb1-a372-1120002e4067",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL737751"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"737751\",\"vnaam\":\"Rhune\",\"anaam\":\"Schierhout\",\"sGebDat\":\"16-07-2010\",\"mvo\":\"M\",\"cat\":\"J16\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1125\"],\"orgStam3\":[\"1210\"],\"orgLMS3\":[\"BVBLSL, 16-09-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1125\",\"orgNaam\":\"Stella Artois Leuven Bears\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"16-09-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1125J16  3\",\"naam\":\"Stella Artois Leuven Bears J16 C\",\"info\":\"Speler\",\"speelNivo\":681630}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"rhuneschierhout@icloud.com\",\"key\":\"1BVBL737751\",\"type\":1,\"guid\":\"BVBL737751\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:45 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "cb6d9ab1-b487-4fb1-a372-1120002e4067",
+  "persistent" : true,
+  "scenarioName" : "scenario-575-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-575-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3155
+}

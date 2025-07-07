@@ -1,0 +1,41 @@
+{
+  "id" : "42975b47-8222-4ece-a0f7-83e0122eaa63",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL633715"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"633718\",\"vnaam\":\"Salih\",\"anaam\":\"Cakmak\",\"sGebDat\":\"03-06-2000\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1905\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1406\"],\"orgStam3\":[\"2580\"],\"orgLMS3\":[\"BVBLSL, 01-07-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1406\",\"orgNaam\":\"Dino Brussels\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1406\",\"orgNaam\":\"Dino Brussels\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"11-09-2008\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1199\",\"orgNaam\":\"Jets Basket Zaventem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"19-07-2018\",\"datTotM\":\"30-06-2019\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0483/50.27.52\",\"email\":\"salih.ckmk1@outlook.com\",\"key\":\"1BVBL633715\",\"type\":1,\"guid\":\"BVBL633715\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "42975b47-8222-4ece-a0f7-83e0122eaa63",
+  "persistent" : true,
+  "scenarioName" : "scenario-567-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-567-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3093
+}

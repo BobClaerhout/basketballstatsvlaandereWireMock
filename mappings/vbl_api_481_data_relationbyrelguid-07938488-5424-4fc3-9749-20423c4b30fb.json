@@ -1,0 +1,38 @@
+{
+  "id" : "07938488-5424-4fc3-9749-20423c4b30fb",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL720814"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"720814\",\"vnaam\":\"Chris\",\"anaam\":\"Weygaerts\",\"sGebDat\":\"24-10-1979\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1149\"],\"orgStam3\":[\"1310\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1149\",\"orgNaam\":\"Titans Basketball Bonheiden\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1172\",\"orgNaam\":\"Betekom Bullets\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"05-10-2018\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1172\",\"orgNaam\":\"Betekom Bullets\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"23-07-2021\",\"sKMDatEind\":\"23-07-2021\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMASTB2\",\"sKMDatInv\":\"17-07-2024\",\"sKMDatEind\":\"17-07-2024\"}],\"teams\":[{\"teamGuid\":\"BVBL1149G14  2\",\"naam\":\"Titans Basketball Bonheiden G14 B\",\"info\":\"Coach\",\"speelNivo\":721440},{\"teamGuid\":\"BVBL1149HSE  3\",\"naam\":\"Titans Basketball Bonheiden HSE C\",\"info\":\"Coach\",\"speelNivo\":1400},{\"teamGuid\":\"BVBL1149J16  1\",\"naam\":\"Titans Basketball Bonheiden J16 A\",\"info\":\"Coach\",\"speelNivo\":681620}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL720814\",\"type\":1,\"guid\":\"BVBL720814\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:51 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "07938488-5424-4fc3-9749-20423c4b30fb",
+  "persistent" : true,
+  "insertionIndex" : 2984
+}

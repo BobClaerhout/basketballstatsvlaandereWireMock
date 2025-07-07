@@ -1,0 +1,33 @@
+{
+  "id" : "a108b360-0f4f-4e25-899c-6946070a6a6c",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170ING1242JDE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ING1242JDE03\",\"teamThuisGUID\":\"BVBL1294G12  2\",\"teamThuisNaam\":\"BasKet Tongeren G12 B\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1053G12  1\",\"teamUitNaam\":\"2B|SAFE Tienen G12 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"25-01-2025\",\"jsDTCode\":1737810000000,\"accommGUID\":\"BVBL100650\",\"accommodatieDoc\":{\"naam\":\"Pibo\",\"adres\":{\"straat\":\"Kruissteenweg\",\"huisNr\":\"323\",\"huisNrToev\":null,\"postcode\":\"3700\",\"plaats\":\"Tongeren-Borgloon\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100650\",\"type\":5,\"guid\":\"BVBL100650\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170ING1242J\",\"pouleNaam\":\"U12 Niveau 4 R2 B16\",\"gespeeld\":\"G\",\"uitslag\":\" 37- 59\",\"beginTijd\":\"13.00\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":7,\"sMinGebDat\":\"20130101\",\"sMaxGebDat\":\"20161231\",\"speelNivo\":761240},\"sDatMut\":\"25-01-2025 14:41\",\"key\":\"4BVBL24259170ING1242JDE\",\"type\":4,\"guid\":\"BVBL24259170ING1242JDE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "a108b360-0f4f-4e25-899c-6946070a6a6c",
+  "persistent" : true,
+  "insertionIndex" : 5788
+}

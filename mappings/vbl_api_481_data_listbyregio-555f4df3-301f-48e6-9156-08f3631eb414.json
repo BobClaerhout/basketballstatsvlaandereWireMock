@@ -1,0 +1,36 @@
+{
+  "id" : "555f4df3-301f-48e6-9156-08f3631eb414",
+  "name" : "vbl_api_481_data_listbyregio",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/ListByRegio",
+    "method" : "GET",
+    "queryParameters" : {
+      "IssRegioguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL9160"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"guid\":\"BVBL24259160BRBHS01A\",\"naam\":\"Beker van Vlaanderen Poule A\",\"categorie\":\"R Basket\",\"sort\":\"BRBHS01A\"},{\"guid\":\"BVBL24259160BRBHS01B\",\"naam\":\"Beker van Vlaanderen Poule B\",\"categorie\":\"R Basket\",\"sort\":\"BRBHS01B\"},{\"guid\":\"BVBL24259160BRBHS1\",\"naam\":\"Beker van België Finale\",\"categorie\":\"R Basket\",\"sort\":\"BRBHS1\"},{\"guid\":\"BVBL24259160BRBHS11A\",\"naam\":\"Beker van België Voorronde\",\"categorie\":\"R Basket\",\"sort\":\"BRBHS11A\"},{\"guid\":\"BVBL24259160BRBHS2\",\"naam\":\"Beker van België 1/2 finales\",\"categorie\":\"R Basket\",\"sort\":\"BRBHS2\"},{\"guid\":\"BVBL24259160BRBHSF\",\"naam\":\"Beker van Vlaanderen Finale\",\"categorie\":\"R Basket\",\"sort\":\"BRBHSF\"},{\"guid\":\"BVBL24259160BRBHSHF1\",\"naam\":\"Beker van Vlaanderen 1/2 finale\",\"categorie\":\"R Basket\",\"sort\":\"BRBHSHF1\"},{\"guid\":\"BVBL24259160ORRBAB\",\"naam\":\"R-BAB OEFEN\",\"categorie\":\"R Basket\",\"sort\":\"ORRBAB\"},{\"guid\":\"BVBL24259160RBHSE11A\",\"naam\":\"Reguliere competitie\",\"categorie\":\"R Basket\",\"sort\":\"RBHSE11A\"},{\"guid\":\"BVBL24259160RBHSE21A\",\"naam\":\"Toernooi competitie\",\"categorie\":\"R Basket\",\"sort\":\"RBHSE21A\"},{\"guid\":\"BVBL24259160RBHSE31A\",\"naam\":\"BeNe competitie\",\"categorie\":\"R Basket\",\"sort\":\"RBHSE31A\"},{\"guid\":\"BVBL24259160RBHSE35A\",\"naam\":\"BeNe competitie finaledag\",\"categorie\":\"R Basket\",\"sort\":\"RBHSE35A\"}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 21:22:32 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "555f4df3-301f-48e6-9156-08f3631eb414",
+  "persistent" : true,
+  "scenarioName" : "scenario-7-VBL_API_481-data-ListByRegio",
+  "requiredScenarioState" : "scenario-7-VBL_API_481-data-ListByRegio-15",
+  "newScenarioState" : "scenario-7-VBL_API_481-data-ListByRegio-16",
+  "insertionIndex" : 6395
+}

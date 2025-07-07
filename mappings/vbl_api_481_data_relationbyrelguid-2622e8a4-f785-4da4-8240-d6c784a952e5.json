@@ -1,0 +1,41 @@
+{
+  "id" : "2622e8a4-f785-4da4-8240-d6c784a952e5",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL748611"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"748611\",\"vnaam\":\"Christoph\",\"anaam\":\"Meyer\",\"sGebDat\":\"24-03-1985\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0324\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1029\"],\"orgStam3\":[\"296\"],\"orgLMS3\":[\"BVBLAL, 08-10-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1029\",\"orgNaam\":\"Koninklijke Sint-Niklase Condors\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"08-10-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":\"christophmeyer_001@hotmail.com\",\"key\":\"1BVBL748611\",\"type\":1,\"guid\":\"BVBL748611\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:15 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "2622e8a4-f785-4da4-8240-d6c784a952e5",
+  "persistent" : true,
+  "scenarioName" : "scenario-40-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-40-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-40-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 424
+}

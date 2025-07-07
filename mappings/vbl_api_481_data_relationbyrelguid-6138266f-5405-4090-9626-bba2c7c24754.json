@@ -1,0 +1,41 @@
+{
+  "id" : "6138266f-5405-4090-9626-bba2c7c24754",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL146586"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"257076\",\"vnaam\":\"Jeroen\",\"anaam\":\"Wouters\",\"sGebDat\":\"06-10-1989\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1006\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1176\"],\"orgStam3\":[\"1438\"],\"orgLMS3\":[\"BVBLSL, 12-05-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1176\",\"orgNaam\":\"Basket Lummen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"12-05-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1209\",\"orgNaam\":\"Fellows Ekeren BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"29-09-1999\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1181\",\"orgNaam\":\"BBC Makeba Mariaburg Brasschaat\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2009\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"15-05-2023\",\"sKMDatEind\":\"15-05-2023\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMASTB2\",\"sKMDatInv\":\"21-08-2024\",\"sKMDatEind\":\"21-08-2024\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAINSB\",\"sKMDatInv\":\"29-01-2025\",\"sKMDatEind\":\"29-01-2025\"}],\"teams\":[{\"teamGuid\":\"BVBL1176G14  2\",\"naam\":\"Basket Lummen G14 B\",\"info\":\"Coach\",\"speelNivo\":721440},{\"teamGuid\":\"BVBL1176G14  3\",\"naam\":\"Basket Lummen G14 C\",\"info\":\"Coach\",\"speelNivo\":721440},{\"teamGuid\":\"BVBL1176G14  1\",\"naam\":\"Basket Lummen G14 A\",\"info\":\"Coach\",\"speelNivo\":721430}],\"macthesAccepted\":null,\"telefoon\":\"0474015360\",\"email\":\"jeroenwouters2@hotmail.com\",\"key\":\"1BVBL146586\",\"type\":1,\"guid\":\"BVBL146586\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:59 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "6138266f-5405-4090-9626-bba2c7c24754",
+  "persistent" : true,
+  "scenarioName" : "scenario-509-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-509-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2727
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "fb6fb2a4-a791-4772-845f-97095e6bc18f",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259100BLAHSEPFAB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"BLAHSEPFAB01\",\"teamThuisGUID\":\"BVBL1414HSE  1\",\"teamThuisNaam\":\"Amon Jeugd Gentson HSE A\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1053HSE  1\",\"teamUitNaam\":\"2B|SAFE Tienen HSE A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"24-08-2024\",\"jsDTCode\":1724530500000,\"accommGUID\":\"BVBL600033\",\"accommodatieDoc\":{\"naam\":\"Provinciale Sporthal Henleykaai\",\"adres\":{\"straat\":\"Henleykaai\",\"huisNr\":\"83\",\"huisNrToev\":null,\"postcode\":\"9000\",\"plaats\":\"Gent\",\"land\":\"BE\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9106\",\"key\":\"5BVBL600033\",\"type\":5,\"guid\":\"BVBL600033\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259100BLAHSEPF\",\"pouleNaam\":\"Beker van Vlaanderen Heren Poule F\",\"gespeeld\":\"G\",\"uitslag\":\"106- 62\",\"beginTijd\":\"20.15\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":null,\"maxSpelersAndereCat\":0,\"minLeeftijd\":0,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"24-08-2024 22:00\",\"key\":\"4BVBL24259100BLAHSEPFAB\",\"type\":4,\"guid\":\"BVBL24259100BLAHSEPFAB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:29 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "fb6fb2a4-a791-4772-845f-97095e6bc18f",
+  "persistent" : true,
+  "insertionIndex" : 5574
+}

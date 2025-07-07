@@ -1,0 +1,36 @@
+{
+  "id" : "34625400-efc9-437f-b985-5ea127bb6401",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1831KBE"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1831KBE07\",\"teamThuisGUID\":\"BVBL1416J18  1\",\"teamThuisNaam\":\"KYD Kortenberg Young Devils J18 A\",\"teamThuisKleur\":\"#0000ff\",\"teamUitGUID\":\"BVBL1053J18  1\",\"teamUitNaam\":\"2B|SAFE Tienen J18 A\",\"teamUitKleur\":\"#ff0000\",\"datumString\":\"14-09-2024\",\"jsDTCode\":1726318800000,\"accommGUID\":\"BVBL100396\",\"accommodatieDoc\":{\"naam\":\"Sporthal Erps-Kwerps\",\"adres\":{\"straat\":\"Oudebaan\",\"huisNr\":\"31\",\"huisNrToev\":null,\"postcode\":\"3071\",\"plaats\":\"Erps-Kwerps\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100396\",\"type\":5,\"guid\":\"BVBL100396\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1831K\",\"pouleNaam\":\"U18 Niveau 3 K\",\"gespeeld\":\"G\",\"uitslag\":\" 41-102\",\"beginTijd\":\"13.00\",\"wedOff\":[\"Reno Gielen\",\"Bruno Jaubin\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20090101\",\"sMaxGebDat\":\"20101231\",\"speelNivo\":641830},\"sDatMut\":\"14-09-2024 14:49\",\"key\":\"4BVBL24259170INJ1831KBE\",\"type\":4,\"guid\":\"BVBL24259170INJ1831KBE\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:29 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "34625400-efc9-437f-b985-5ea127bb6401",
+  "persistent" : true,
+  "scenarioName" : "scenario-454-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-454-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 5599
+}

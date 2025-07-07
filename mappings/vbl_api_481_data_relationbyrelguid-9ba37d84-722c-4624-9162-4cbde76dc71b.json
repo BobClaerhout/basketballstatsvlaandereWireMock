@@ -1,0 +1,41 @@
+{
+  "id" : "9ba37d84-722c-4624-9162-4cbde76dc71b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL149587"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"147776\",\"vnaam\":\"Kenneth\",\"anaam\":\"Van De Perre\",\"sGebDat\":\"25-06-1976\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1437\"],\"orgStam3\":[\"5005\"],\"orgLMS3\":[\"BVBLAL, 22-10-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"22-10-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1071\",\"orgNaam\":\"Panters Vilvoorde - B\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"19-09-1988\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1215\",\"orgNaam\":\"B.K.Weerde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1212\",\"orgNaam\":\"S.K.Eternit Kapelle o/d Bos\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"04-09-2014\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1212\",\"orgNaam\":\"S.K.Eternit Kapelle o/d Bos\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"30-06-2018\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL149587\",\"type\":1,\"guid\":\"BVBL149587\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9ba37d84-722c-4624-9162-4cbde76dc71b",
+  "persistent" : true,
+  "scenarioName" : "scenario-511-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-511-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-511-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 2608
+}

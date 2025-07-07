@@ -1,0 +1,33 @@
+{
+  "id" : "cce05049-d0d6-4213-9ffc-5b6c4f097d28",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BBM"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BBM07\",\"teamThuisGUID\":\"BVBL1434HSE  1\",\"teamThuisNaam\":\"Willibies Antwerpen HSE A\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1173HSE  2\",\"teamUitNaam\":\"Basket Willebroek HSE B\",\"teamUitKleur\":\"#000000\",\"datumString\":\"19-10-2024\",\"jsDTCode\":1729368000000,\"accommGUID\":\"BVBL100354\",\"accommodatieDoc\":{\"naam\":\"Sporthal Het Rooi\",\"adres\":{\"straat\":\"Berchemstadionstraat\",\"huisNr\":\"73\",\"huisNrToev\":null,\"postcode\":\"2600\",\"plaats\":\"Berchem (Ant)\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL100354\",\"type\":5,\"guid\":\"BVBL100354\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 66- 84\",\"beginTijd\":\"20.00\",\"wedOff\":[\"Erik Willocx\",\"Joos Vermost\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"19-10-2024 21:33\",\"key\":\"4BVBL24259110ANHSE21BBM\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BBM\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "cce05049-d0d6-4213-9ffc-5b6c4f097d28",
+  "persistent" : true,
+  "insertionIndex" : 1288
+}

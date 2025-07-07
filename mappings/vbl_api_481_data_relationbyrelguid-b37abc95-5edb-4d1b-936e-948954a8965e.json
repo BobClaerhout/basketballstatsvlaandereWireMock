@@ -1,0 +1,38 @@
+{
+  "id" : "b37abc95-5edb-4d1b-936e-948954a8965e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL759005"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"759005\",\"vnaam\":\"Laurens\",\"anaam\":\"De Staelen\",\"sGebDat\":\"21-12-1990\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"1221\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1163\"],\"orgStam3\":[\"1372\"],\"orgLMS3\":[\"BVBLSL, 20-11-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"20-11-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"10-11-2023\",\"datTotM\":\"19-11-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0471509246\",\"email\":\"laurensdestaelen@hotmail.com\",\"key\":\"1BVBL759005\",\"type\":1,\"guid\":\"BVBL759005\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:55 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "b37abc95-5edb-4d1b-936e-948954a8965e",
+  "persistent" : true,
+  "insertionIndex" : 2866
+}

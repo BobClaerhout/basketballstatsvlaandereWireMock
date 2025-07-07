@@ -1,0 +1,41 @@
+{
+  "id" : "81a3a246-28cc-4cd1-8d78-cf34b1a43548",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL665942"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"665949\",\"vnaam\":\"Olivier\",\"anaam\":\"Berode\",\"sGebDat\":\"01-02-1971\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1053\"],\"orgStam3\":[\"660\"],\"orgLMS3\":[\"BVBLAL, 09-09-2024\"],\"lms\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"09-09-2024\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1053\",\"orgNaam\":\"2B|SAFE Tienen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"29-01-2014\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1171\",\"orgNaam\":\"Clem Scherpenheuvel\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"31-08-2021\",\"datTotM\":\"30-06-2024\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"+32477972542\",\"email\":\"olivier@berode.be\",\"key\":\"1BVBL665942\",\"type\":1,\"guid\":\"BVBL665942\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:27 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "81a3a246-28cc-4cd1-8d78-cf34b1a43548",
+  "persistent" : true,
+  "scenarioName" : "scenario-184-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-184-VBL_API_481-data-RelationByrelGuid-24",
+  "newScenarioState" : "scenario-184-VBL_API_481-data-RelationByrelGuid-25",
+  "insertionIndex" : 2282
+}

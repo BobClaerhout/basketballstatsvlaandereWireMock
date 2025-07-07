@@ -1,0 +1,41 @@
+{
+  "id" : "f027c4a2-301d-40c6-a39a-ba3a221923d7",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL724774"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"724774\",\"vnaam\":\"Dieter\",\"anaam\":\"Sterkendries\",\"sGebDat\":\"30-06-1986\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1163\"],\"orgStam3\":[\"1372\"],\"orgLMS3\":[\"BVBLAL, 24-08-2019\"],\"lms\":[{\"orgGuid\":\"BVBL1163\",\"orgNaam\":\"L.S.V. Basket Landen\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"24-08-2019\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL724774\",\"type\":1,\"guid\":\"BVBL724774\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "f027c4a2-301d-40c6-a39a-ba3a221923d7",
+  "persistent" : true,
+  "scenarioName" : "scenario-190-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-190-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-190-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 1523
+}

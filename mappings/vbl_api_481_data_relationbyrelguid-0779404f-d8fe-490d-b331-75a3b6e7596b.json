@@ -1,0 +1,38 @@
+{
+  "id" : "0779404f-d8fe-490d-b331-75a3b6e7596b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL738622"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"738622\",\"vnaam\":\"Martijn\",\"anaam\":\"Vasquez Aranda\",\"sGebDat\":\"09-03-2012\",\"mvo\":\"M\",\"cat\":\"J14\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1406\"],\"orgStam3\":[\"2580\"],\"orgLMS3\":[\"BVBLSL, 23-09-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1406\",\"orgNaam\":\"Dino Brussels\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"23-09-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1406G14  1\",\"naam\":\"Dino Brussels G14 A\",\"info\":\"Speler\",\"speelNivo\":721430}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL738622\",\"type\":1,\"guid\":\"BVBL738622\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:57 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0779404f-d8fe-490d-b331-75a3b6e7596b",
+  "persistent" : true,
+  "insertionIndex" : 2775
+}

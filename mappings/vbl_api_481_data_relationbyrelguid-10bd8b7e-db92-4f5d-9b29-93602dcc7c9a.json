@@ -1,0 +1,40 @@
+{
+  "id" : "10bd8b7e-db92-4f5d-9b29-93602dcc7c9a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL755138"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"755138\",\"vnaam\":\"Valérie\",\"anaam\":\"Nolens\",\"sGebDat\":\"18-02-1977\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1049\"],\"orgStam3\":[\"570\"],\"orgLMS3\":[\"BVBLAL, 13-09-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1049\",\"orgNaam\":\"Orly Hasselt\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"13-09-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL755138\",\"type\":1,\"guid\":\"BVBL755138\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:27 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "10bd8b7e-db92-4f5d-9b29-93602dcc7c9a",
+  "persistent" : true,
+  "scenarioName" : "scenario-524-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-524-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2250
+}

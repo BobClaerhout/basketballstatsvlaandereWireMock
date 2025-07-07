@@ -1,0 +1,40 @@
+{
+  "id" : "9784bf93-dc1e-4b92-a945-18116f85e945",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL133614"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"34565\",\"vnaam\":\"Frank\",\"anaam\":\"De Coninck\",\"sGebDat\":\"26-06-1946\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0626\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1147\"],\"orgStam3\":[\"1304\"],\"orgLMS3\":[\"BVBLSL, 01-07-2005\"],\"lms\":[{\"orgGuid\":\"BVBL1147\",\"orgNaam\":\"Red Vic Wilrijk\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2005\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1044\",\"orgNaam\":\"Brabo - Dc - Antwerpen - Antw\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"13-08-1992\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1147\",\"orgNaam\":\"Red Vic Wilrijk\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1995\",\"datTotM\":\"08-08-1998\",\"commStatus\":null},{\"orgGuid\":\"BVBL1188\",\"orgNaam\":\"Nieuw Brabo Antwerpen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"09-08-1998\",\"datTotM\":\"30-06-2000\",\"commStatus\":null},{\"orgGuid\":\"BVBL1271\",\"orgNaam\":\"BBC Lyra Nila Nijlen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2000\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1321\",\"orgNaam\":\"BBC Coveco Niel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2005\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATBVTS\",\"sKMDatInv\":\"01-01-1985\",\"sKMDatEind\":\"01-01-1985\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"03/272 02 61\",\"email\":\"deconinck.frank@skynet.be\",\"key\":\"1BVBL133614\",\"type\":1,\"guid\":\"BVBL133614\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:02 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "9784bf93-dc1e-4b92-a945-18116f85e945",
+  "persistent" : true,
+  "scenarioName" : "scenario-143-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-143-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 559
+}

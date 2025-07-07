@@ -1,0 +1,36 @@
+{
+  "id" : "0399c9c8-8c44-4f67-9db2-eaa705e47358",
+  "name" : "vbl_api_481_data_listbyregio",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/ListByRegio",
+    "method" : "GET",
+    "queryParameters" : {
+      "IssRegioguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL9180"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"guid\":\"BVBL24259180BNADSE02\",\"naam\":\"Beker van België Dames 1/2 Finale\",\"categorie\":\"Dames Senioren\",\"sort\":\"A02BNADSE02\"},{\"guid\":\"BVBL24259180BNADSE04\",\"naam\":\"Beker van België Dames 1/4 finale\",\"categorie\":\"Dames Senioren\",\"sort\":\"A02BNADSE04\"},{\"guid\":\"BVBL24259180BNADSE08\",\"naam\":\"Beker van België Dames 1/8 finale\",\"categorie\":\"Dames Senioren\",\"sort\":\"A02BNADSE08\"},{\"guid\":\"BVBL24259180BNADSE12\",\"naam\":\"Beker van België Dames Finale\",\"categorie\":\"Dames Senioren\",\"sort\":\"A02BNADSE12\"},{\"guid\":\"BVBL24259180BNADSER\",\"naam\":\"Beker van België Dames Voorronde 2\",\"categorie\":\"Dames Senioren\",\"sort\":\"A02BNADSER\"},{\"guid\":\"BVBL24259180BNADSEVR\",\"naam\":\"Beker van België Dames Voorronde 1\",\"categorie\":\"Dames Senioren\",\"sort\":\"A02BNADSEVR\"},{\"guid\":\"BVBL24259180BNAHSE08\",\"naam\":\"Beker van België Heren 1/8ste finale\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSE08\"},{\"guid\":\"BVBL24259180BNAHSEPA\",\"naam\":\"Beker van België Heren Poule A\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPA\"},{\"guid\":\"BVBL24259180BNAHSEPB\",\"naam\":\"Beker van België Heren Poule B\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPB\"},{\"guid\":\"BVBL24259180BNAHSEPC\",\"naam\":\"Beker van België Heren Poule C\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPC\"},{\"guid\":\"BVBL24259180BNAHSEPD\",\"naam\":\"Beker van België Heren Poule D\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPD\"},{\"guid\":\"BVBL24259180BNAHSEPE\",\"naam\":\"Beker van België Heren Poule E\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPE\"},{\"guid\":\"BVBL24259180BNAHSEPF\",\"naam\":\"Beker van België Heren Poule F\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPF\"},{\"guid\":\"BVBL24259180BNAHSEPG\",\"naam\":\"Beker van België Heren Poule G\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPG\"},{\"guid\":\"BVBL24259180BNAHSEPH\",\"naam\":\"Beker van België Heren Poule H\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPH\"},{\"guid\":\"BVBL24259180BNAHSEPI\",\"naam\":\"Beker van België Heren Poule I\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPI\"},{\"guid\":\"BVBL24259180BNAHSEPJ\",\"naam\":\"Beker van België Heren Poule J\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEPJ\"},{\"guid\":\"BVBL24259180BNAHSEVR\",\"naam\":\"Beker van België Heren Ronde 2\",\"categorie\":\"Heren Senioren\",\"sort\":\"A01BNAHSEVR\"},{\"guid\":\"BVBL24259180NADSE11A\",\"naam\":\"Top Division Women Regular Season\",\"categorie\":\"Dames Senioren\",\"sort\":\"102NADSE11A\"},{\"guid\":\"BVBL24259180NADSE151\",\"naam\":\"Top Division Women PLAYOFFS Finale\",\"categorie\":\"Dames Senioren\",\"sort\":\"102NADSE151\"},{\"guid\":\"BVBL24259180NADSE152\",\"naam\":\"Top Division Women PLAYOFFS Halve finale\",\"categorie\":\"Dames Senioren\",\"sort\":\"102NADSE152\"},{\"guid\":\"BVBL24259180NADSE153\",\"naam\":\"Top Division Women PLAYOFFS kwartfinale\",\"categorie\":\"Dames Senioren\",\"sort\":\"102NADSE153\"},{\"guid\":\"BVBL24259180NADSE181\",\"naam\":\"Top Division Women PLAYDOWNS\",\"categorie\":\"Dames Senioren\",\"sort\":\"102NADSE181\"},{\"guid\":\"BVBL24259180NAHSE11A\",\"naam\":\"Top Division Men 1 Regular Season\",\"categorie\":\"Heren Senioren\",\"sort\":\"101NAHSE11A\"},{\"guid\":\"BVBL24259180NAHSE12B\",\"naam\":\"Top Division Men 1 Play-down\",\"categorie\":\"Heren Senioren\",\"sort\":\"NAHSE12B\"},{\"guid\":\"BVBL24259180NAHSE151\",\"naam\":\"Top Division Men 1 PLAYOFFS Finals\",\"categorie\":\"Heren Senioren\",\"sort\":\"105NAHSE151\"},{\"guid\":\"BVBL24259180NAHSE152\",\"naam\":\"Top Division Men 1 PLAYOFFS Semi Finals\",\"categorie\":\"Heren Senioren\",\"sort\":\"105NAHSE152\"},{\"guid\":\"BVBL24259180NAHSE153\",\"naam\":\"Top Division Men 1 PLAYOFFS Quarter Finals\",\"categorie\":\"Heren Senioren\",\"sort\":\"105NAHSE153\"},{\"guid\":\"BVBL24259180NAHSE154\",\"naam\":\"Top Division Men 1 Play-in\",\"categorie\":\"Heren Senioren\",\"sort\":\"105NAHSE154\"},{\"guid\":\"BVBL24259180NAHSE21A\",\"naam\":\"Top Division Men 2A\",\"categorie\":\"Heren Senioren\",\"sort\":\"101NAHSE21A\"},{\"guid\":\"BVBL24259180NAHSE21B\",\"naam\":\"Top Division Men 2B\",\"categorie\":\"Heren Senioren\",\"sort\":\"101NAHSE21B\"},{\"guid\":\"BVBL24259180NAHSE251\",\"naam\":\"Top Division Men 2 PLAYOFFS Finals\",\"categorie\":\"Heren Senioren\",\"sort\":\"105NAHSE251\"},{\"guid\":\"BVBL24259180NAHSE252\",\"naam\":\"Top Division Men 2 PLAYOFFS Semi Finals\",\"categorie\":\"Heren Senioren\",\"sort\":\"105NAHSE252\"},{\"guid\":\"BVBL24259180NAHSE253\",\"naam\":\"Top Division Men 2 PLAYOFFS Quarter Finals\",\"categorie\":\"Heren Senioren\",\"sort\":\"105NAHSE253\"},{\"guid\":\"BVBL24259180NAHSE3DD\",\"naam\":\"Top Division Men 2 EINDRONDE \",\"categorie\":\"Heren Senioren\",\"sort\":\"105NAHSE3DD\"},{\"guid\":\"BVBL24259180ORBBSH\",\"naam\":\"Basket Belgium OEFENW. Men\",\"categorie\":\"Heren Senioren\",\"sort\":\"ORBBSH\"},{\"guid\":\"BVBL24259180ORBBSW\",\"naam\":\"Basket Belgium OEFENW Women\",\"categorie\":\"Dames Senioren\",\"sort\":\"ORBBSW\"}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0399c9c8-8c44-4f67-9db2-eaa705e47358",
+  "persistent" : true,
+  "scenarioName" : "scenario-165-VBL_API_481-data-ListByRegio",
+  "requiredScenarioState" : "scenario-165-VBL_API_481-data-ListByRegio-2",
+  "newScenarioState" : "scenario-165-VBL_API_481-data-ListByRegio-3",
+  "insertionIndex" : 1432
+}

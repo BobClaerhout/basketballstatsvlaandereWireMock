@@ -1,0 +1,41 @@
+{
+  "id" : "5434406a-87bc-45ef-86fe-09019770074e",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL666818"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"666825\",\"vnaam\":\"Jean-Claude\",\"anaam\":\"Ancion\",\"sGebDat\":\"11-04-1955\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"5962\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1271\"],\"orgStam3\":[\"2002\"],\"orgLMS3\":[\"BVBLSL, 08-07-2014\"],\"lms\":[{\"orgGuid\":\"BVBL1271\",\"orgNaam\":\"BBC Lyra Nila Nijlen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"08-07-2014\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0473/28.10.21\",\"email\":\"jeanclaudeancion@gmail.com\",\"key\":\"1BVBL666818\",\"type\":1,\"guid\":\"BVBL666818\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:51 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5434406a-87bc-45ef-86fe-09019770074e",
+  "persistent" : true,
+  "scenarioName" : "scenario-17-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-17-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 2988
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "80631aa4-6b03-4de7-8e2f-f4128f69478a",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL717489"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"717489\",\"vnaam\":\"Mohamed\",\"anaam\":\"Dari\",\"sGebDat\":\"26-07-1979\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1538\"],\"orgStam3\":[\"5055\"],\"orgLMS3\":[\"BVBLAL, 09-02-2018\"],\"lms\":[{\"orgGuid\":\"BVBL1538\",\"orgNaam\":\"BC Lions Genk\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"09-02-2018\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0485/43.40.13\",\"email\":\"ondervoorzitter@bclionsgenk.be\",\"key\":\"1BVBL717489\",\"type\":1,\"guid\":\"BVBL717489\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:49 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "80631aa4-6b03-4de7-8e2f-f4128f69478a",
+  "persistent" : true,
+  "scenarioName" : "scenario-555-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-555-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 3045
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "098a2413-27e8-4760-a3ca-c2f372b5f9be",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BLC"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BLC07\",\"teamThuisGUID\":\"BVBL1122HSE  1\",\"teamThuisNaam\":\"Sint-Amands HSE A\",\"teamThuisKleur\":\"#ff0000\",\"teamUitGUID\":\"BVBL1458HSE  1\",\"teamUitNaam\":\"Elite Academy Antwerp HSE A\",\"teamUitKleur\":\"#8b0000\",\"datumString\":\"19-10-2024\",\"jsDTCode\":1729366200000,\"accommGUID\":\"BVBL100389\",\"accommodatieDoc\":{\"naam\":\"Gemeentelijke Sporthal Sint-Amands\",\"adres\":{\"straat\":\"sportlaan\",\"huisNr\":\"7\",\"huisNrToev\":null,\"postcode\":\"2890\",\"plaats\":\"Sint-Amands\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL100389\",\"type\":5,\"guid\":\"BVBL100389\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 91- 86\",\"beginTijd\":\"19.30\",\"wedOff\":[\"Ronny Silverans\",\"Hugo Willems\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"19-10-2024 21:43\",\"key\":\"4BVBL24259110ANHSE21BLC\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BLC\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "098a2413-27e8-4760-a3ca-c2f372b5f9be",
+  "persistent" : true,
+  "insertionIndex" : 1291
+}

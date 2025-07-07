@@ -1,0 +1,33 @@
+{
+  "id" : "5b07c2db-d584-485d-8de8-3c69aeb29652",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259140VBHSE91RKG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"VBHSE91RKG20\",\"teamThuisGUID\":\"BVBL1365HSE  2\",\"teamThuisNaam\":\"Londerzeelse Dunkers HSE R\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1053HSE  3\",\"teamUitNaam\":\"2B|SAFE Tienen HSE R\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"15-03-2025\",\"jsDTCode\":1742061600000,\"accommGUID\":\"BVBL500077\",\"accommodatieDoc\":{\"naam\":\"Sporthal Verma Malderen\",\"adres\":{\"straat\":\"Karreveld\",\"huisNr\":\"3\",\"huisNrToev\":null,\"postcode\":\"1840\",\"plaats\":\"Malderen\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL500077\",\"type\":5,\"guid\":\"BVBL500077\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259140VBHSE91R\",\"pouleNaam\":\"Recreatie Heren Vlaams-Brabant\",\"gespeeld\":\"G\",\"uitslag\":\" 57- 56\",\"beginTijd\":\"18.00\",\"wedOff\":[\"Julien Peeters\",\"Ahmet Kurt\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"N\",\"maxSpelersAndereCat\":12,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":-1},\"sDatMut\":\"15-03-2025 19:47\",\"key\":\"4BVBL24259140VBHSE91RKG\",\"type\":4,\"guid\":\"BVBL24259140VBHSE91RKG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:20 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5b07c2db-d584-485d-8de8-3c69aeb29652",
+  "persistent" : true,
+  "insertionIndex" : 5860
+}

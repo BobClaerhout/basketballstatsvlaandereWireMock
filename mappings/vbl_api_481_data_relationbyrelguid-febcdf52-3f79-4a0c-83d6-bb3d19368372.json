@@ -1,0 +1,41 @@
+{
+  "id" : "febcdf52-3f79-4a0c-83d6-bb3d19368372",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL641577"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"641581\",\"vnaam\":\"Anna\",\"anaam\":\"Vercauteren\",\"sGebDat\":\"29-04-2003\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":\"6514\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1579\"],\"orgStam3\":[\"5071\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1579\",\"orgNaam\":\"Neteland Basket Ladies\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1231\",\"orgNaam\":\"BBC Berlaar\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"22-10-2009\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1271\",\"orgNaam\":\"BBC Lyra Nila Nijlen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"30-06-2020\",\"commStatus\":null},{\"orgGuid\":\"BVBL1309\",\"orgNaam\":\"Kangoeroes Basket Mechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2020\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1277\",\"orgNaam\":\"BC Cobras Schoten-Brasschaat\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1579DSE  1\",\"naam\":\"Neteland Basket Ladies DSE A\",\"info\":\"Speler\",\"speelNivo\":510}],\"macthesAccepted\":null,\"telefoon\":\"0471077674\",\"email\":\"anna.vercauteren@outlook.be\",\"key\":\"1BVBL641577\",\"type\":1,\"guid\":\"BVBL641577\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:54:13 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "febcdf52-3f79-4a0c-83d6-bb3d19368372",
+  "persistent" : true,
+  "scenarioName" : "scenario-60-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-60-VBL_API_481-data-RelationByrelGuid-2",
+  "newScenarioState" : "scenario-60-VBL_API_481-data-RelationByrelGuid-3",
+  "insertionIndex" : 487
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "75896663-20e0-4f4f-b4f2-923274c827df",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1622CBG"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1622CBG03\",\"teamThuisGUID\":\"BVBL1217J16  1\",\"teamThuisNaam\":\"Hades Kiewit BBC J16 A\",\"teamThuisKleur\":\"#00ff00\",\"teamUitGUID\":\"BVBL1053J16  1\",\"teamUitNaam\":\"2B|SAFE Tienen J16 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"05-04-2025\",\"jsDTCode\":1743860700000,\"accommGUID\":\"BVBL100637\",\"accommodatieDoc\":{\"naam\":\"Kiewit\",\"adres\":{\"straat\":\"Tulpinstraat\",\"huisNr\":\"40\",\"huisNrToev\":null,\"postcode\":\"3500\",\"plaats\":\"Hasselt\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100637\",\"type\":5,\"guid\":\"BVBL100637\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1622C\",\"pouleNaam\":\"U16 Niveau 2 R2 C\",\"gespeeld\":\"G\",\"uitslag\":\" 48- 73\",\"beginTijd\":\"13.45\",\"wedOff\":[\"Patrick Henrioulle\",\"Marnick Verding\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681620},\"sDatMut\":\"05-04-2025 15:18\",\"key\":\"4BVBL24259170INJ1622CBG\",\"type\":4,\"guid\":\"BVBL24259170INJ1622CBG\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "75896663-20e0-4f4f-b4f2-923274c827df",
+  "persistent" : true,
+  "insertionIndex" : 5913
+}

@@ -1,0 +1,41 @@
+{
+  "id" : "730af27a-0851-4b13-bd36-6e35e7b84276",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL152218"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"21382\",\"vnaam\":\"Joeri\",\"anaam\":\"Ceulemans\",\"sGebDat\":\"08-08-1977\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0808\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1231\"],\"orgStam3\":[\"1692\"],\"orgLMS3\":[\"BVBLSL, 20-10-2015\"],\"lms\":[{\"orgGuid\":\"BVBL1231\",\"orgNaam\":\"BBC Berlaar\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"20-10-2015\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"17-10-1988\",\"datTotM\":\"15-12-1999\",\"commStatus\":null},{\"orgGuid\":\"BVBL1013\",\"orgNaam\":\"BBC Lyra Nijlen\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"26-07-2000\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1231\",\"orgNaam\":\"BBC Berlaar\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"10-09-2003\",\"datTotM\":\"30-06-2015\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"31-12-2007\",\"sKMDatEind\":\"31-12-2007\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0472/26.50.27\",\"email\":\"jokke_jordan@hotmail.com\",\"key\":\"1BVBL152218\",\"type\":1,\"guid\":\"BVBL152218\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:57 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "730af27a-0851-4b13-bd36-6e35e7b84276",
+  "persistent" : true,
+  "scenarioName" : "scenario-31-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "Started",
+  "newScenarioState" : "scenario-31-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 688
+}

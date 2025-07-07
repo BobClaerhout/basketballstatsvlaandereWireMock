@@ -1,0 +1,38 @@
+{
+  "id" : "c97de1ab-e4ea-4c27-99c4-2490ee0fa363",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL54132"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"177880\",\"vnaam\":\"Wouter\",\"anaam\":\"Van Hoorne\",\"sGebDat\":\"01-06-1983\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"5804\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1180\"],\"orgStam3\":[\"1450\"],\"orgLMS3\":[\"BVBLSL, 01-07-2023\"],\"lms\":[{\"orgGuid\":\"BVBL1180\",\"orgNaam\":\"Jumbo Elektrooghe Gembas Knesselare\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2023\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL9000\",\"orgNaam\":\"VBL Bond\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"16-08-1994\",\"datTotM\":\"30-06-1995\",\"commStatus\":null},{\"orgGuid\":\"BVBL1206\",\"orgNaam\":\"KBBC Racing Brugge\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"18-08-1995\",\"datTotM\":\"30-06-1997\",\"commStatus\":null},{\"orgGuid\":\"BVBL1060\",\"orgNaam\":\"Berchmans Blankenberge - Wv\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-1997\",\"datTotM\":\"30-06-2001\",\"commStatus\":null},{\"orgGuid\":\"BVBL1075\",\"orgNaam\":\"Koninklijke BBC Oostkamp\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2001\",\"datTotM\":\"30-06-2003\",\"commStatus\":null},{\"orgGuid\":\"BVBL1065\",\"orgNaam\":\"BBC Concordia Brugge\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2003\",\"datTotM\":\"30-06-2004\",\"commStatus\":null},{\"orgGuid\":\"BVBL1206\",\"orgNaam\":\"KBBC Racing Brugge\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2004\",\"datTotM\":\"30-06-2006\",\"commStatus\":null},{\"orgGuid\":\"BVBL1159\",\"orgNaam\":\"BBC De West-Hoek Zwevezele\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2006\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1206\",\"orgNaam\":\"KBBC Racing Brugge\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2008\",\"datTotM\":\"30-06-2009\",\"commStatus\":null},{\"orgGuid\":\"BVBL1422\",\"orgNaam\":\"Basket Team Holstra Wevelgem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2009\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1135\",\"orgNaam\":\"Wibac BBC Sint-Eloois-Winkel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2010\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1030\",\"orgNaam\":\"Digipass Olbak Bissegem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1075\",\"orgNaam\":\"Koninklijke BBC Oostkamp\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1135\",\"orgNaam\":\"Wibac BBC Sint-Eloois-Winkel\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1101\",\"orgNaam\":\"BBC Gullegem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2019\",\"commStatus\":null},{\"orgGuid\":\"BVBL1127\",\"orgNaam\":\"House Of Talents Kortrijk Spurs\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2019\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMATAVTS\",\"sKMDatInv\":\"01-07-2005\",\"sKMDatEind\":\"01-07-2005\"}],\"teams\":[{\"teamGuid\":\"BVBL1180M19  2\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare M19 B\",\"info\":\"Coach\",\"speelNivo\":621920},{\"teamGuid\":\"BVBL1180DSE  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare DSE A\",\"info\":\"Coach\",\"speelNivo\":510},{\"teamGuid\":\"BVBL1180DSE  2\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare DSE B\",\"info\":\"Coach\",\"speelNivo\":520},{\"teamGuid\":\"BVBL1180DSE  3\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare DSE C\",\"info\":\"Coach\",\"speelNivo\":1200},{\"teamGuid\":\"BVBL1180G08  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G08 A\",\"info\":\"Coach\",\"speelNivo\":840840},{\"teamGuid\":\"BVBL1180G10  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G10 A\",\"info\":\"Coach\",\"speelNivo\":801030},{\"teamGuid\":\"BVBL1180G10  2\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G10 B\",\"info\":\"Coach\",\"speelNivo\":801040},{\"teamGuid\":\"BVBL1180G12  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G12 A\",\"info\":\"Coach\",\"speelNivo\":761230},{\"teamGuid\":\"BVBL1180G12  2\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G12 B\",\"info\":\"Coach\",\"speelNivo\":761230},{\"teamGuid\":\"BVBL1180G12  3\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G12 C\",\"info\":\"Coach\",\"speelNivo\":761240},{\"teamGuid\":\"BVBL1180G14  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G14 A\",\"info\":\"Coach\",\"speelNivo\":721410},{\"teamGuid\":\"BVBL1180G14  2\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G14 B\",\"info\":\"Coach\",\"speelNivo\":721420},{\"teamGuid\":\"BVBL1180G14  3\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G14 C\",\"info\":\"Coach\",\"speelNivo\":721440},{\"teamGuid\":\"BVBL1180HSE  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare HSE A\",\"info\":\"Coach\",\"speelNivo\":520},{\"teamGuid\":\"BVBL1180HSE  2\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare HSE B\",\"info\":\"Coach\",\"speelNivo\":1200},{\"teamGuid\":\"BVBL1180HSE  3\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare HSE C\",\"info\":\"Coach\",\"speelNivo\":1300},{\"teamGuid\":\"BVBL1180J16  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare J16 A\",\"info\":\"Coach\",\"speelNivo\":681610},{\"teamGuid\":\"BVBL1180J16  2\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare J16 B\",\"info\":\"Coach\",\"speelNivo\":681630},{\"teamGuid\":\"BVBL1180J16  3\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare J16 C\",\"info\":\"Coach\",\"speelNivo\":681640},{\"teamGuid\":\"BVBL1180J18  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare J18 A\",\"info\":\"Coach\",\"speelNivo\":641830},{\"teamGuid\":\"BVBL1180M12  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare M12 A\",\"info\":\"Coach\",\"speelNivo\":761240},{\"teamGuid\":\"BVBL1180M14  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare M14 A\",\"info\":\"Coach\",\"speelNivo\":721410},{\"teamGuid\":\"BVBL1180M16  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare M16 A\",\"info\":\"Coach\",\"speelNivo\":681610},{\"teamGuid\":\"BVBL1180M16  2\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare M16 B\",\"info\":\"Coach\",\"speelNivo\":681620},{\"teamGuid\":\"BVBL1180M19  1\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare M19 A\",\"info\":\"Coach\",\"speelNivo\":621910},{\"teamGuid\":\"BVBL1180G12  4\",\"naam\":\"Jumbo Elektrooghe Gembas Knesselare G12 D\",\"info\":\"Coach\",\"speelNivo\":761240}],\"macthesAccepted\":null,\"telefoon\":\"0474933248\",\"email\":\"wouter.vanhoorne@basketbal.vlaanderen\",\"key\":\"1BVBL54132\",\"type\":1,\"guid\":\"BVBL54132\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:56 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "c97de1ab-e4ea-4c27-99c4-2490ee0fa363",
+  "persistent" : true,
+  "insertionIndex" : 714
+}

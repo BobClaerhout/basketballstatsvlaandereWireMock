@@ -1,0 +1,33 @@
+{
+  "id" : "5fc992d2-d904-41ab-8f4e-31d4b9525fc6",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ2132LFB"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ2132LFB04\",\"teamThuisGUID\":\"BVBL1081J21  1\",\"teamThuisNaam\":\"KBBC Zolder vzw J21 A\",\"teamThuisKleur\":\"#00ff00\",\"teamUitGUID\":\"BVBL1053J21  1\",\"teamUitNaam\":\"2B|SAFE Tienen J21 A\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"29-03-2025\",\"jsDTCode\":1743251400000,\"accommGUID\":\"BVBL100658\",\"accommodatieDoc\":{\"naam\":\"Sporthal Bolderberg\",\"adres\":{\"straat\":\"Vrunstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3550\",\"plaats\":\"Heusden-Zolder\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL100658\",\"type\":5,\"guid\":\"BVBL100658\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ2132L\",\"pouleNaam\":\"U21 Niveau 3 R2 L\",\"gespeeld\":\"G\",\"uitslag\":\" 58- 62\",\"beginTijd\":\"12.30\",\"wedOff\":[\"Rody Van Roey\",\"Griet Lux\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20070101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":582130},\"sDatMut\":\"29-03-2025 14:07\",\"key\":\"4BVBL24259170INJ2132LFB\",\"type\":4,\"guid\":\"BVBL24259170INJ2132LFB\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:19 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "5fc992d2-d904-41ab-8f4e-31d4b9525fc6",
+  "persistent" : true,
+  "insertionIndex" : 5900
+}

@@ -1,0 +1,38 @@
+{
+  "id" : "26b84b76-4bb9-48f5-9c74-fcf15bf28002",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL740959"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"740959\",\"vnaam\":\"Kobe\",\"anaam\":\"Pustjens\",\"sGebDat\":\"02-02-2011\",\"mvo\":\"M\",\"cat\":\"J14\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1131\"],\"orgStam3\":[\"1223\"],\"orgLMS3\":[\"BVBLSL, 23-10-2021\"],\"lms\":[{\"orgGuid\":\"BVBL1131\",\"orgNaam\":\"BC Maasmechelen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"23-10-2021\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[{\"teamGuid\":\"BVBL1131G14  1\",\"naam\":\"BC Maasmechelen G14 A\",\"info\":\"Speler\",\"speelNivo\":721430}],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL740959\",\"type\":1,\"guid\":\"BVBL740959\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:44 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "26b84b76-4bb9-48f5-9c74-fcf15bf28002",
+  "persistent" : true,
+  "insertionIndex" : 3189
+}

@@ -1,0 +1,33 @@
+{
+  "id" : "e6b4ae77-d2ce-4ab5-991c-331d58fa69fc",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259110ANHSE21BKD"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"ANHSE21BKD06\",\"teamThuisGUID\":\"BVBL1321HSE  1\",\"teamThuisNaam\":\"BBC Coveco Niel HSE A\",\"teamThuisKleur\":\"#ffff00\",\"teamUitGUID\":\"BVBL1102HSE  2\",\"teamUitNaam\":\"Geranimo Bornem Basket HSE B\",\"teamUitKleur\":\"#ffffff\",\"datumString\":\"27-10-2024\",\"jsDTCode\":1730044800000,\"accommGUID\":\"BVBL100360\",\"accommodatieDoc\":{\"naam\":\"Gemeentelijke Sporthal Niel\",\"adres\":{\"straat\":\"Landbouwstraat\",\"huisNr\":\"145\",\"huisNrToev\":null,\"postcode\":\"2845\",\"plaats\":\"Niel\",\"land\":\"Belgie\"},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9107\",\"key\":\"5BVBL100360\",\"type\":5,\"guid\":\"BVBL100360\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259110ANHSE21B\",\"pouleNaam\":\"2e Prov. Heren Antwerpen B\",\"gespeeld\":\"G\",\"uitslag\":\" 64- 79\",\"beginTijd\":\"16.00\",\"wedOff\":[\"Sami Al\",\"Zita Claes\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":15,\"sMinGebDat\":\"20040101\",\"sMaxGebDat\":\"20100701\",\"speelNivo\":1200},\"sDatMut\":\"27-10-2024 17:34\",\"key\":\"4BVBL24259110ANHSE21BKD\",\"type\":4,\"guid\":\"BVBL24259110ANHSE21BKD\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:53:22 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "e6b4ae77-d2ce-4ab5-991c-331d58fa69fc",
+  "persistent" : true,
+  "insertionIndex" : 1298
+}

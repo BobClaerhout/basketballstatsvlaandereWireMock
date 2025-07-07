@@ -1,0 +1,35 @@
+{
+  "id" : "6f5c5ba3-539c-49a1-9de0-9c58acc34625",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1621DEF"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1621DEF06\",\"teamThuisGUID\":\"BVBL1053J16  1\",\"teamThuisNaam\":\"2B|SAFE Tienen J16 A\",\"teamThuisKleur\":\"#ffffff\",\"teamUitGUID\":\"BVBL1104J16  1\",\"teamUitNaam\":\"BBC Optima Tessenderlo J16 A\",\"teamUitKleur\":\"#0000ff\",\"datumString\":\"07-09-2024\",\"jsDTCode\":1725719400000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1621D\",\"pouleNaam\":\"U16 Niveau 2 D\",\"gespeeld\":\"G\",\"uitslag\":\" 71- 80\",\"beginTijd\":\"14.30\",\"wedOff\":null,\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20110101\",\"sMaxGebDat\":\"20121231\",\"speelNivo\":681620},\"sDatMut\":\"07-09-2024 16:19\",\"key\":\"4BVBL24259170INJ1621DEF\",\"type\":4,\"guid\":\"BVBL24259170INJ1621DEF\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:46 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "6f5c5ba3-539c-49a1-9de0-9c58acc34625",
+  "persistent" : true,
+  "scenarioName" : "scenario-443-VBL_API_481-data-MatchByWedGuid",
+  "requiredScenarioState" : "scenario-443-VBL_API_481-data-MatchByWedGuid-2",
+  "insertionIndex" : 1856
+}

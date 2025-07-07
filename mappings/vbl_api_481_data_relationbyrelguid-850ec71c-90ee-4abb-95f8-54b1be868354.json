@@ -1,0 +1,40 @@
+{
+  "id" : "850ec71c-90ee-4abb-95f8-54b1be868354",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL611652"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"611652\",\"vnaam\":\"Victor\",\"anaam\":\"Van Iersel\",\"sGebDat\":\"26-10-1995\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0000\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1299\"],\"orgStam3\":[\"2200\"],\"orgLMS3\":[\"BVBLSL, 01-08-2022\"],\"lms\":[{\"orgGuid\":\"BVBL1299\",\"orgNaam\":\"BC Streek Inn Vilvoorde\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-08-2022\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1299\",\"orgNaam\":\"BC Streek Inn Vilvoorde\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"30-08-2004\",\"datTotM\":\"30-06-2008\",\"commStatus\":null},{\"orgGuid\":\"BVBL1456\",\"orgNaam\":\"BC Houtem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"19-08-2009\",\"datTotM\":\"30-06-2010\",\"commStatus\":null},{\"orgGuid\":\"BVBL1437\",\"orgNaam\":\"Basket Groot Zemst\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2010\",\"datTotM\":\"30-06-2012\",\"commStatus\":null},{\"orgGuid\":\"BVBL1258\",\"orgNaam\":\"Spm Boskanters Steenokkerzeel\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2012\",\"datTotM\":\"30-06-2013\",\"commStatus\":null},{\"orgGuid\":\"BVBL1050\",\"orgNaam\":\"Strombeek BBC\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2013\",\"datTotM\":\"30-06-2014\",\"commStatus\":null},{\"orgGuid\":\"BVBL1199\",\"orgNaam\":\"Jets Basket Zaventem\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"01-07-2014\",\"datTotM\":\"30-06-2015\",\"commStatus\":null},{\"orgGuid\":\"BVBL1261\",\"orgNaam\":\"BBC Haacht\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2015\",\"datTotM\":\"30-06-2016\",\"commStatus\":null},{\"orgGuid\":\"BVBL1511\",\"orgNaam\":\"Strombeek Beavers Wemmel Basket Club\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2016\",\"datTotM\":\"30-06-2018\",\"commStatus\":null},{\"orgGuid\":\"BVBL1005\",\"orgNaam\":\"BC Machelen-Diegem\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2018\",\"datTotM\":\"30-06-2021\",\"commStatus\":null},{\"orgGuid\":\"BVBL1322\",\"orgNaam\":\"Notre Dame Blue Tigers Leuven\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"01-07-2021\",\"datTotM\":\"30-06-2022\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"0487606481\",\"email\":\"victor.vaniersel@hotmail.com\",\"key\":\"1BVBL611652\",\"type\":1,\"guid\":\"BVBL611652\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:52:00 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "850ec71c-90ee-4abb-95f8-54b1be868354",
+  "persistent" : true,
+  "scenarioName" : "scenario-243-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-243-VBL_API_481-data-RelationByrelGuid-2",
+  "insertionIndex" : 1612
+}

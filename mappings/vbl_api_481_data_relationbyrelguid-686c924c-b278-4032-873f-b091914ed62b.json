@@ -1,0 +1,38 @@
+{
+  "id" : "686c924c-b278-4032-873f-b091914ed62b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL712691"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"712691\",\"vnaam\":\"Willy\",\"anaam\":\"Sonck\",\"sGebDat\":\"15-07-1951\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1376\"],\"orgStam3\":[\"2492\"],\"orgLMS3\":[\"BVBLAL, 28-08-2017\"],\"lms\":[{\"orgGuid\":\"BVBL1376\",\"orgNaam\":\"BBC CSS Outdoor Living Ninove\",\"catGuid\":\"BVBLAL\",\"datVanaf\":\"28-08-2017\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL712691\",\"type\":1,\"guid\":\"BVBL712691\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:50:58 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "686c924c-b278-4032-873f-b091914ed62b",
+  "persistent" : true,
+  "insertionIndex" : 2749
+}

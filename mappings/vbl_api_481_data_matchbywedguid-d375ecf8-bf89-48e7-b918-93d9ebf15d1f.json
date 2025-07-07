@@ -1,0 +1,33 @@
+{
+  "id" : "d375ecf8-bf89-48e7-b918-93d9ebf15d1f",
+  "name" : "vbl_api_481_data_matchbywedguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/MatchByWedGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "issguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL24259170INJ1842GED"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"wedID\":\"INJ1842GED10\",\"teamThuisGUID\":\"BVBL1053J18  2\",\"teamThuisNaam\":\"2B|SAFE Tienen J18 B\",\"teamThuisKleur\":null,\"teamUitGUID\":\"BVBL1125J18  4\",\"teamUitNaam\":\"Stella Artois Leuven Bears J18 D\",\"teamUitKleur\":\"#000000\",\"datumString\":\"18-01-2025\",\"jsDTCode\":1737190800000,\"accommGUID\":\"BVBL660092\",\"accommodatieDoc\":{\"naam\":\"Sportschuur Tienen Hal 3\",\"adres\":{\"straat\":\"Sporthalstraat\",\"huisNr\":\"30\",\"huisNrToev\":null,\"postcode\":\"3300\",\"plaats\":\"Tienen\",\"land\":null},\"telefoon\":null,\"website\":null,\"zone\":\"BVBL9105\",\"key\":\"5BVBL660092\",\"type\":5,\"guid\":\"BVBL660092\"},\"accommOmschr\":null,\"pouleGUID\":\"BVBL24259170INJ1842G\",\"pouleNaam\":\"U18 Niveau 4 R2 G\",\"gespeeld\":\"G\",\"uitslag\":\" 62- 48\",\"beginTijd\":\"09.00\",\"wedOff\":[\"Gunther Sablon\",\"Delphin Kayitare Rwego\"],\"dwfStatus\":\"N\",\"dwfI4Match\":{\"aantPeriodes\":4,\"duurPeriode\":600,\"duurTO\":60,\"aantTO\":2,\"maxAantFoutenPeriode\":4,\"aantSpelerOpVeld\":5,\"scores\":\"123\",\"aantOfficials\":2,\"dwfPdf\":null,\"dwfTafel\":null,\"dwfInfo\":null},\"dwfI4Speler\":{\"stijgenDalen\":\"Y\",\"maxSpelersAndereCat\":2,\"minLeeftijd\":0,\"sMinGebDat\":\"20090101\",\"sMaxGebDat\":\"20101231\",\"speelNivo\":641840},\"sDatMut\":\"18-01-2025 10:56\",\"key\":\"4BVBL24259170INJ1842GED\",\"type\":4,\"guid\":\"BVBL24259170INJ1842GED\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:48:23 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "d375ecf8-bf89-48e7-b918-93d9ebf15d1f",
+  "persistent" : true,
+  "insertionIndex" : 5777
+}

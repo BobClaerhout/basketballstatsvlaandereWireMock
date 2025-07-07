@@ -1,0 +1,38 @@
+{
+  "id" : "7f735296-8ac5-42be-95a9-dab645df19ad",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL641851"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"641855\",\"vnaam\":\"Hannelore\",\"anaam\":\"Maes\",\"sGebDat\":\"30-10-2001\",\"mvo\":\"V\",\"cat\":\"DSE\",\"pincode\":null,\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[],\"orgStam3\":[],\"orgLMS3\":[],\"lms\":[],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1386\",\"orgNaam\":\"De Rode Leeuwen\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"29-10-2009\",\"datTotM\":\"30-06-2023\",\"commStatus\":null}],\"kms\":[],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":null,\"email\":null,\"key\":\"1BVBL641851\",\"type\":1,\"guid\":\"BVBL641851\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:03 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "7f735296-8ac5-42be-95a9-dab645df19ad",
+  "persistent" : true,
+  "insertionIndex" : 2681
+}

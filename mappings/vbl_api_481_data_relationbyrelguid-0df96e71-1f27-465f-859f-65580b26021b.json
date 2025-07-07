@@ -1,0 +1,41 @@
+{
+  "id" : "0df96e71-1f27-465f-859f-65580b26021b",
+  "name" : "vbl_api_481_data_relationbyrelguid",
+  "request" : {
+    "urlPath" : "/VBL_API_481/data/RelationByrelGuid",
+    "method" : "GET",
+    "queryParameters" : {
+      "relguid" : {
+        "hasExactly" : [ {
+          "equalTo" : "BVBL29691"
+        } ]
+      },
+      "test" : {
+        "hasExactly" : [ {
+          "equalTo" : "abcd"
+        } ]
+      }
+    }
+  },
+  "response" : {
+    "status" : 200,
+    "body" : "[{\"doc\":{\"lidNr\":\"67620\",\"vnaam\":\"Michaël\",\"anaam\":\"Goorts\",\"sGebDat\":\"10-01-1973\",\"mvo\":\"M\",\"cat\":\"HSE\",\"pincode\":\"0110\",\"maBond\":null,\"maOrg\":null,\"spNivo\":null,\"orgGUID3\":[\"BVBL1294\"],\"orgStam3\":[\"2174\"],\"orgLMS3\":[\"BVBLSL, 12-12-2011\"],\"lms\":[{\"orgGuid\":\"BVBL1294\",\"orgNaam\":\"BasKet Tongeren\",\"catGuid\":\"BVBLSL\",\"datVanaf\":\"12-12-2011\",\"datTotM\":\"\",\"commStatus\":null}],\"lmsHistorie\":[{\"orgGuid\":\"BVBL1031\",\"orgNaam\":\"Excelsior Hasselt - Lim\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"12-11-1991\",\"datTotM\":\"30-06-2002\",\"commStatus\":null},{\"orgGuid\":\"BVBL1294\",\"orgNaam\":\"BasKet Tongeren\",\"catGuid\":\"BVBLIN\",\"datVanaf\":\"20-11-2002\",\"datTotM\":\"30-06-2004\",\"commStatus\":null}],\"kms\":[{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSL\",\"sKMDatInv\":\"29-06-2014\",\"sKMDatEind\":\"29-06-2014\"},{\"kMgroepGuid\":\"DIPLOMA\",\"kmGuid\":\"BVBL9000DIPLOMAIVTSH\",\"sKMDatInv\":\"01-07-2024\",\"sKMDatEind\":\"01-07-2024\"}],\"teams\":[],\"macthesAccepted\":null,\"telefoon\":\"012/21.31.59\",\"email\":\"michael.goorts@telenet.be\",\"key\":\"1BVBL29691\",\"type\":1,\"guid\":\"BVBL29691\"}}]",
+    "headers" : {
+      "Server" : "Microsoft-IIS/10.0",
+      "Cache-Control" : "no-cache",
+      "Access-Control-Allow-Origin" : "*",
+      "X-AspNet-Version" : "4.0.30319",
+      "Expires" : "-1",
+      "Pragma" : "no-cache",
+      "Date" : "Fri, 16 May 2025 20:51:35 GMT",
+      "X-Powered-By" : "ASP.NET",
+      "Content-Type" : "application/json; charset=utf-8"
+    }
+  },
+  "uuid" : "0df96e71-1f27-465f-859f-65580b26021b",
+  "persistent" : true,
+  "scenarioName" : "scenario-202-VBL_API_481-data-RelationByrelGuid",
+  "requiredScenarioState" : "scenario-202-VBL_API_481-data-RelationByrelGuid-4",
+  "newScenarioState" : "scenario-202-VBL_API_481-data-RelationByrelGuid-5",
+  "insertionIndex" : 1995
+}
