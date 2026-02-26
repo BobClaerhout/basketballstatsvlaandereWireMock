@@ -5,7 +5,7 @@
     "url" : "/VBL_API_481/data/DwfVgngByWedGuid",
     "method" : "PUT",
     "bodyPatterns" : [ {
-      "equalToJson" : "{\"AuthHeader\":\"Basic NTdmOTg2NTgtOTMxMy00ODhkLTgyZjctMDZiOWJhNmJlNjliOnB3YTp1NjQ=\",\"WQVer\":\"v.5b\",\"WedGUID\":\"BVBL24259170ING1431NCE\",\"CRUD\":\"R\",\"RelNr\":\"v.5b\"}",
+      "equalToJson" : "{\"WQVer\":\"v.5b\",\"WedGUID\":\"BVBL24259170ING1431NCE\",\"CRUD\":\"R\",\"RelNr\":\"v.5b\"}",
       "ignoreArrayOrder" : true,
       "ignoreExtraElements" : true
     } ]
